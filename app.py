@@ -5,6 +5,7 @@ from pathlib import Path
 import streamlit as st
 
 from src.dashboard_data import PROJECT_ROOT, load_dashboard_data
+from src.dashboard_styles import inject_global_styles, render_sidebar_brand
 from src.dashboard_views import (
     render_alert_center,
     render_alert_detail,
@@ -40,20 +41,16 @@ def main():
         layout="wide",
         initial_sidebar_state="expanded",
     )
-    st.markdown(
-        """<style>
-        .block-container {padding-top: 1.8rem; padding-bottom: 2rem;}
-        [data-testid="stMetric"] {border: 1px solid #d9dee7; border-radius: 0.5rem; padding: 0.7rem;}
-        </style>""",
-        unsafe_allow_html=True,
-    )
+    inject_global_styles()
     if "next_page" in st.session_state:
         st.session_state["navigation"] = st.session_state.pop("next_page")
 
-    st.sidebar.title("SecCopilot")
-    st.sidebar.caption("V1.1 Read-only Demo")
-    page = st.sidebar.radio("导航", list(PAGES), key="navigation")
-    st.sidebar.info("只读展示：不会重新检测、评分、编辑或处置告警。")
+    render_sidebar_brand()
+    page = st.sidebar.radio("导航", list(PAGES), key="navigation", label_visibility="collapsed")
+    st.sidebar.markdown(
+        '<div class="sc-readonly-note">展示层只读取已验证产物，不重新检测、评分、编辑或处置告警。</div>',
+        unsafe_allow_html=True,
+    )
 
     bundle = cached_dashboard_data(str(PROJECT_ROOT))
     if bundle.errors:
