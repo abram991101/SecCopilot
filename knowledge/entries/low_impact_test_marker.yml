@@ -1,0 +1,14 @@
+knowledge_id: KB-PS-LOW-IMPACT-MARKER
+title: 明确的低影响测试标记
+category: test_context
+summary: 只有脱敏证据仍明确保留 Atomic Red Team 测试标记或等价低影响标记时，才提示可能的测试上下文。
+applicable_rule_ids: [SC-PS-001, SC-PS-004]
+behavior_tags: [low_impact_test_marker]
+keywords: [atomic red team, low impact test marker, test marker]
+observable_indicators: [atomic_test_marker]
+risk_meaning: 测试标记可降低行为影响判断，但不能替代授权工单核验，也不应自动改写系统风险分。
+possible_benign_causes: [授权 Atomic Red Team 测试, 低影响功能验证]
+investigation_steps: [核验测试工单与执行时间, 核验测试人员和目标主机, 核验父进程及账户, 检查是否存在测试范围外行为]
+response_considerations: [如确认属于授权测试，记录工单后完成人工复核, 如确认未经授权，按实际证据提升调查优先级]
+uncertainties: [文本标记可能被仿冒, 仍需确认测试授权]
+references: [T1059.001, third_party/attack_data/datasets/attack_techniques/T1059.001/atomic_red_team/atomic_red_team.yml]

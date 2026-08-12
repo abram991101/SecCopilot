@@ -1,0 +1,290 @@
+[
+  {
+    "fixture_record_index": 4,
+    "category": "download_only",
+    "alert": {
+      "alert_id": "a7408dd0-1489-5a92-a6af-be776cd7dbba",
+      "alert_time": "2021-03-01T22:53:21.497798+00:00",
+      "title": "PowerShell 可疑命令需要人工复核",
+      "source_event_id": "921e737d-04a8-5a2b-8463-2bcd0e929eeb",
+      "computer": "fixture-host",
+      "account_name": "LAB\\fixture_user",
+      "process_name": "powershell.exe",
+      "process_image": "C:\\Fixture\\powershell.exe",
+      "command_line_summary": "sha256:cea18f4e0205d8df;length:96",
+      "parent_process_name": "cmd.exe",
+      "mitre_technique": "T1059.001",
+      "matched_rules": [
+        {
+          "rule_id": "SC-PS-004",
+          "rule_name": "PowerShell 下载或内存执行迹象",
+          "rule_description": "PowerShell进程命令行包含下载或内存执行指标，需要人工复核，不表示攻击成功。",
+          "base_severity": "medium",
+          "matched_indicators": [
+            "download_string",
+            "iex",
+            "web_client"
+          ],
+          "evidence": {
+            "process_name": "powershell.exe",
+            "matched_indicators": [
+              "download_string",
+              "iex",
+              "web_client"
+            ],
+            "command_line_summary": "sha256:cea18f4e0205d8df;length:96",
+            "parent_process_name": "cmd.exe",
+            "original_record_index": 4
+          },
+          "false_positive_notes": "管理员下载脚本、软件更新和测试代码可能使用相同 API。"
+        }
+      ],
+      "evidence": {
+        "matched_rule_ids": [
+          "SC-PS-004"
+        ],
+        "matched_indicators": [
+          "download_string",
+          "iex",
+          "web_client"
+        ],
+        "source_record_index": 4,
+        "note": "规则命中表示可疑迹象，需要人工确认，不表示攻击成功。"
+      },
+      "source_file": "sysmon_event_id_1_samples.xml",
+      "source_record_index": 4,
+      "status": "needs_review"
+    }
+  },
+  {
+    "fixture_record_index": 6,
+    "category": "download_only",
+    "alert": {
+      "alert_id": "6a7f57aa-ff38-5877-bd8c-7e1581928c1c",
+      "alert_time": "2021-03-01T22:53:27.638275+00:00",
+      "title": "PowerShell 可疑命令需要人工复核",
+      "source_event_id": "400faab3-49ea-5d66-a0d6-4e027e2581eb",
+      "computer": "fixture-host",
+      "account_name": "LAB\\fixture_user",
+      "process_name": "powershell.exe",
+      "process_image": "C:\\Fixture\\powershell.exe",
+      "command_line_summary": "sha256:cea18f4e0205d8df;length:96",
+      "parent_process_name": "powershell.exe",
+      "mitre_technique": "T1059.001",
+      "matched_rules": [
+        {
+          "rule_id": "SC-PS-004",
+          "rule_name": "PowerShell 下载或内存执行迹象",
+          "rule_description": "PowerShell进程命令行包含下载或内存执行指标，需要人工复核，不表示攻击成功。",
+          "base_severity": "medium",
+          "matched_indicators": [
+            "download_string",
+            "iex",
+            "web_client"
+          ],
+          "evidence": {
+            "process_name": "powershell.exe",
+            "matched_indicators": [
+              "download_string",
+              "iex",
+              "web_client"
+            ],
+            "command_line_summary": "sha256:cea18f4e0205d8df;length:96",
+            "parent_process_name": "powershell.exe",
+            "original_record_index": 6
+          },
+          "false_positive_notes": "管理员下载脚本、软件更新和测试代码可能使用相同 API。"
+        }
+      ],
+      "evidence": {
+        "matched_rule_ids": [
+          "SC-PS-004"
+        ],
+        "matched_indicators": [
+          "download_string",
+          "iex",
+          "web_client"
+        ],
+        "source_record_index": 6,
+        "note": "规则命中表示可疑迹象，需要人工确认，不表示攻击成功。"
+      },
+      "source_file": "sysmon_event_id_1_samples.xml",
+      "source_record_index": 6,
+      "status": "needs_review"
+    }
+  },
+  {
+    "fixture_record_index": 7,
+    "category": "both_rules",
+    "alert": {
+      "alert_id": "897bd1f9-9cfb-54ec-88be-f88af0ee09d0",
+      "alert_time": "2021-03-01T22:55:40.373540+00:00",
+      "title": "PowerShell 可疑命令需要人工复核",
+      "source_event_id": "e9b1ce51-ec72-5c81-b454-41b56a79a1e1",
+      "computer": "fixture-host",
+      "account_name": "LAB\\fixture_user",
+      "process_name": "powershell.exe",
+      "process_image": "C:\\Fixture\\powershell.exe",
+      "command_line_summary": "sha256:ac46eaf359707ebd;length:67",
+      "parent_process_name": "powershell.exe",
+      "mitre_technique": "T1059.001",
+      "matched_rules": [
+        {
+          "rule_id": "SC-PS-001",
+          "rule_name": "PowerShell 编码命令",
+          "rule_description": "PowerShell进程命令行包含编码执行指标，需要人工复核，不表示攻击成功。",
+          "base_severity": "medium",
+          "matched_indicators": [
+            "from_base64_string"
+          ],
+          "evidence": {
+            "process_name": "powershell.exe",
+            "matched_indicators": [
+              "from_base64_string"
+            ],
+            "command_line_summary": "sha256:ac46eaf359707ebd;length:67",
+            "parent_process_name": "powershell.exe",
+            "original_record_index": 7
+          },
+          "false_positive_notes": "编码参数也可能用于合法自动化、软件部署或测试。"
+        },
+        {
+          "rule_id": "SC-PS-004",
+          "rule_name": "PowerShell 下载或内存执行迹象",
+          "rule_description": "PowerShell进程命令行包含下载或内存执行指标，需要人工复核，不表示攻击成功。",
+          "base_severity": "medium",
+          "matched_indicators": [
+            "iex"
+          ],
+          "evidence": {
+            "process_name": "powershell.exe",
+            "matched_indicators": [
+              "iex"
+            ],
+            "command_line_summary": "sha256:ac46eaf359707ebd;length:67",
+            "parent_process_name": "powershell.exe",
+            "original_record_index": 7
+          },
+          "false_positive_notes": "管理员下载脚本、软件更新和测试代码可能使用相同 API。"
+        }
+      ],
+      "evidence": {
+        "matched_rule_ids": [
+          "SC-PS-001",
+          "SC-PS-004"
+        ],
+        "matched_indicators": [
+          "from_base64_string",
+          "iex"
+        ],
+        "source_record_index": 7,
+        "note": "规则命中表示可疑迹象，需要人工确认，不表示攻击成功。"
+      },
+      "source_file": "sysmon_event_id_1_samples.xml",
+      "source_record_index": 7,
+      "status": "needs_review"
+    }
+  },
+  {
+    "fixture_record_index": 9,
+    "category": "encoded_only",
+    "alert": {
+      "alert_id": "1e7bfa58-6e46-5d06-b74f-5cd5c2b2ef3d",
+      "alert_time": "2021-03-02T16:52:20.287878+00:00",
+      "title": "PowerShell 可疑命令需要人工复核",
+      "source_event_id": "f1514988-7e59-5c0c-ae31-4860e45b98ea",
+      "computer": "fixture-host",
+      "account_name": "LAB\\fixture_user",
+      "process_name": "powershell.exe",
+      "process_image": "C:\\Fixture\\powershell.exe",
+      "command_line_summary": "sha256:243e14fdf9e21c73;length:48",
+      "parent_process_name": "powershell.exe",
+      "mitre_technique": "T1059.001",
+      "matched_rules": [
+        {
+          "rule_id": "SC-PS-001",
+          "rule_name": "PowerShell 编码命令",
+          "rule_description": "PowerShell进程命令行包含编码执行指标，需要人工复核，不表示攻击成功。",
+          "base_severity": "medium",
+          "matched_indicators": [
+            "encoded_command_short"
+          ],
+          "evidence": {
+            "process_name": "powershell.exe",
+            "matched_indicators": [
+              "encoded_command_short"
+            ],
+            "command_line_summary": "sha256:243e14fdf9e21c73;length:48",
+            "parent_process_name": "powershell.exe",
+            "original_record_index": 9
+          },
+          "false_positive_notes": "编码参数也可能用于合法自动化、软件部署或测试。"
+        }
+      ],
+      "evidence": {
+        "matched_rule_ids": [
+          "SC-PS-001"
+        ],
+        "matched_indicators": [
+          "encoded_command_short"
+        ],
+        "source_record_index": 9,
+        "note": "规则命中表示可疑迹象，需要人工确认，不表示攻击成功。"
+      },
+      "source_file": "sysmon_event_id_1_samples.xml",
+      "source_record_index": 9,
+      "status": "needs_review"
+    }
+  },
+  {
+    "fixture_record_index": 10,
+    "category": "encoded_only",
+    "alert": {
+      "alert_id": "9e3952d1-dcb3-5da3-886a-c518dab555c7",
+      "alert_time": "2021-03-02T16:52:23.509808+00:00",
+      "title": "PowerShell 可疑命令需要人工复核",
+      "source_event_id": "1ab8c3ea-faee-57aa-b297-97d0abf7360e",
+      "computer": "fixture-host",
+      "account_name": "LAB\\fixture_user",
+      "process_name": "powershell.exe",
+      "process_image": "C:\\Fixture\\powershell.exe",
+      "command_line_summary": "sha256:25723cd480fd294d;length:59",
+      "parent_process_name": "powershell.exe",
+      "mitre_technique": "T1059.001",
+      "matched_rules": [
+        {
+          "rule_id": "SC-PS-001",
+          "rule_name": "PowerShell 编码命令",
+          "rule_description": "PowerShell进程命令行包含编码执行指标，需要人工复核，不表示攻击成功。",
+          "base_severity": "medium",
+          "matched_indicators": [
+            "encoded_command"
+          ],
+          "evidence": {
+            "process_name": "powershell.exe",
+            "matched_indicators": [
+              "encoded_command"
+            ],
+            "command_line_summary": "sha256:25723cd480fd294d;length:59",
+            "parent_process_name": "powershell.exe",
+            "original_record_index": 10
+          },
+          "false_positive_notes": "编码参数也可能用于合法自动化、软件部署或测试。"
+        }
+      ],
+      "evidence": {
+        "matched_rule_ids": [
+          "SC-PS-001"
+        ],
+        "matched_indicators": [
+          "encoded_command"
+        ],
+        "source_record_index": 10,
+        "note": "规则命中表示可疑迹象，需要人工确认，不表示攻击成功。"
+      },
+      "source_file": "sysmon_event_id_1_samples.xml",
+      "source_record_index": 10,
+      "status": "needs_review"
+    }
+  }
+]

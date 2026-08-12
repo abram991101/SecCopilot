@@ -1,0 +1,3 @@
+﻿rule_id,alert_count,likely_true_positive_count,likely_benign_count,unclear_count,low_count,medium_count,high_count,critical_count,average_system_score,main_review_findings
+SC-PS-001,7,5,0,2,0,5,2,0,62.29,atomic_marker_encoded_iex:3; encoded_payload_unknown:2; wmi_encoded_execution:2
+SC-PS-004,25,25,0,0,0,3,17,5,50.32,webclient_download_execute:4; credential_dump_mimikatz:3; domain_recon_sharphound:3; registry_script_execution:3; app_path_bypass:3; server_xml_http_download_execute:3; atomic_marker_encoded_iex:3; reverse_shell_channel:2; ntfs_alternate_data_stream:1

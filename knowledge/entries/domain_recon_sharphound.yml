@@ -1,0 +1,14 @@
+knowledge_id: KB-PS-DOMAIN-RECON
+title: SharpHound 域环境侦察迹象
+category: domain_recon_context
+summary: 仅当证据明确出现 SharpHound 时，标记域环境侦察语义，并核验采集范围和授权。
+applicable_rule_ids: [SC-PS-004]
+behavior_tags: [domain_recon]
+keywords: [sharphound]
+observable_indicators: [sharphound]
+risk_meaning: 域关系收集可能暴露高价值路径，但工具名称本身不能证明后续利用。
+possible_benign_causes: [经批准的域安全评估, 实验室攻击模拟]
+investigation_steps: [核验测试或评估工单, 核验启动账户和父进程, 检查输出文件及访问范围, 检查同主机相邻事件]
+response_considerations: [如确认未经授权，限制相关账户并保留采集证据, 在完成业务影响评估后，检查域内异常访问]
+uncertainties: [当前事件不展示采集结果, 无法确认行为是否得到授权]
+references: [T1059.001, config/selected_detection_rules.yml, docs/detection_validation.md]

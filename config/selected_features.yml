@@ -1,0 +1,50 @@
+version: 1
+scope:
+  event_ids:
+  - 1
+  source_type: XmlWinEventLog
+  dataset_id: splunk_attack_data_t1059_001_atomic_red_team_windows_sysmon
+core_fields:
+- internal_event_id
+- timestamp
+- computer
+- event_id
+- event_type
+- source_type
+- dataset_id
+- mitre_technique
+- original_file_name
+- original_record_index
+- system_event_process_id
+event_id_1_optional_fields:
+- account_name
+- account_sid
+- process_guid
+- process_id
+- process_image
+- command_line
+- current_directory
+- integrity_level
+- file_hashes
+- parent_process_guid
+- parent_process_id
+- parent_process_image
+- parent_command_line
+derived_fields:
+- process_name
+- parent_process_name
+- command_line_length
+- is_powershell
+- is_remote_management_host
+- has_encoded_command
+- has_hidden_window
+- has_execution_policy_bypass
+- has_download_behavior
+- has_no_profile
+- matched_indicators
+- event_category
+deferred_fields:
+  network_and_dns_context: 方案 A 未选上下文事件；待第二类数据验证后启用
+  raw_xml: 避免复制大型原始记录并降低敏感信息暴露
+  source_and_target_process_fields: Event ID 10 暂不在 V1 范围
+  all_other_sysmon_fields: 未达到首版检测、展示或解释必要性

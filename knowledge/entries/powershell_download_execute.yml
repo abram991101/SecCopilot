@@ -1,0 +1,14 @@
+knowledge_id: KB-PS-DOWNLOAD-EXECUTE
+title: PowerShell 下载或内存执行迹象
+category: download_execution
+summary: 下载 API 或内存执行关键字表明命令可能获取或直接执行内容，需要核验来源、哈希和业务授权。
+applicable_rule_ids: [SC-PS-004]
+behavior_tags: [download_execute, memory_execution]
+keywords: [download_string, download_file, invoke_expression, iex, web_client, invoke_web_request, iwr]
+observable_indicators: [download_string, download_file, invoke_expression, iex, web_client, invoke_web_request, iwr]
+risk_meaning: 下载与执行组合会提高调查优先级，但单个 API 也可能用于正常运维或安装。
+possible_benign_causes: [软件安装或更新, 管理员自动化, 合法测试与部署]
+investigation_steps: [核验下载来源和脚本授权, 核验文件哈希与数字签名, 核验父进程和启动用户, 检查相邻网络与文件事件]
+response_considerations: [如确认未经授权，限制相关脚本继续运行并保留证据, 在完成业务影响评估后，再考虑隔离主机]
+uncertainties: [当前缺少网络连接详情, 规则命中不证明下载或执行成功]
+references: [T1059.001, config/selected_detection_rules.yml, docs/detection_validation.md]

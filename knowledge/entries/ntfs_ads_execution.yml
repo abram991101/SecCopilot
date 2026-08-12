@@ -1,0 +1,14 @@
+knowledge_id: KB-PS-NTFS-ADS
+title: NTFS 备用数据流执行语义
+category: file_execution_context
+summary: 当证据明确出现备用数据流路径或 ADS 名称时，核验实际文件、流内容及创建来源。
+applicable_rule_ids: [SC-PS-001, SC-PS-004]
+behavior_tags: [ntfs_ads_execution]
+keywords: [alternate data stream, ntfs ads, ":$data"]
+observable_indicators: [ntfs_ads_execution]
+risk_meaning: 备用数据流可隐藏内容，也可由合法工具使用；需结合文件事件和来源判断。
+possible_benign_causes: [软件元数据, 经批准的安全测试]
+investigation_steps: [核验涉及文件及备用流, 核验文件哈希和签名, 检查相邻文件创建事件, 核验启动账户和授权]
+response_considerations: [如确认未经授权，保留文件及备用流取证副本, 在完成业务影响评估后，再考虑清理相关内容]
+uncertainties: [当前事件可能不包含实际流内容, 无法确认内容是否被执行]
+references: [T1059.001, config/selected_detection_rules.yml, docs/alert_schema.md]

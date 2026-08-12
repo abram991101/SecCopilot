@@ -1,0 +1,181 @@
+version: 1
+rules:
+- rule_id: SC-PS-001
+  rule_name: PowerShell 编码命令
+  rule_description: PowerShell进程命令行包含编码执行指标，需要人工复核，不表示攻击成功。
+  base_severity: medium
+  purpose: 识别命令行中的编码命令迹象，不代表攻击成功
+  required_fields:
+  - event_id
+  - process_image
+  - command_line
+  target_field_coverage:
+    process_image: 1.0
+    command_line: 1.0
+  matching_condition_draft: Event ID=1，Image 文件名属于已定义 PowerShell 宿主，且命令行命中 encoded_command
+    的边界安全模式
+  actual_hit_count: 7
+  feature_hit_count_all_processes: 7
+  powershell_hit_count: 7
+  non_powershell_hit_count: 0
+  redacted_samples:
+  - original_record_index: 2843
+    process_name: powershell.exe
+    matched_reasons:
+    - FromBase64String
+    redacted_command_line: '[REDACTED:a6a7799950]'
+  - original_record_index: 4425
+    process_name: powershell.exe
+    matched_reasons:
+    - -enc
+    redacted_command_line: '[REDACTED:996a28cbdc]'
+  - original_record_index: 4590
+    process_name: powershell.exe
+    matched_reasons:
+    - -EncodedCommand
+    redacted_command_line: '[REDACTED:37a0cd6b11]'
+  possible_false_positives: 编码参数也可能用于合法自动化、软件部署或测试。
+  easy_to_explain: true
+  suitable_for_v1: true
+  selected: true
+- rule_id: SC-PS-002
+  rule_name: PowerShell 隐藏窗口执行
+  purpose: 识别命令行中的隐藏窗口执行迹象，不代表攻击成功
+  required_fields:
+  - event_id
+  - process_image
+  - command_line
+  target_field_coverage:
+    process_image: 1.0
+    command_line: 1.0
+  matching_condition_draft: Event ID=1，Image 文件名属于已定义 PowerShell 宿主，且命令行命中 hidden_window
+    的边界安全模式
+  actual_hit_count: 0
+  feature_hit_count_all_processes: 0
+  powershell_hit_count: 0
+  non_powershell_hit_count: 0
+  redacted_samples: []
+  possible_false_positives: 隐藏窗口可用于合法后台任务，需结合父进程、账户和来源判断。
+  easy_to_explain: true
+  suitable_for_v1: false
+  selected: false
+- rule_id: SC-PS-003
+  rule_name: PowerShell 执行策略绕过
+  purpose: 识别命令行中的执行策略绕过迹象，不代表攻击成功
+  required_fields:
+  - event_id
+  - process_image
+  - command_line
+  target_field_coverage:
+    process_image: 1.0
+    command_line: 1.0
+  matching_condition_draft: Event ID=1，Image 文件名属于已定义 PowerShell 宿主，且命令行命中 execution_policy_bypass
+    的边界安全模式
+  actual_hit_count: 0
+  feature_hit_count_all_processes: 0
+  powershell_hit_count: 0
+  non_powershell_hit_count: 0
+  redacted_samples: []
+  possible_false_positives: 运维脚本和安装程序可能临时绕过执行策略。
+  easy_to_explain: true
+  suitable_for_v1: false
+  selected: false
+- rule_id: SC-PS-004
+  rule_name: PowerShell 下载或内存执行迹象
+  rule_description: PowerShell进程命令行包含下载或内存执行指标，需要人工复核，不表示攻击成功。
+  base_severity: medium
+  purpose: 识别命令行中的下载或内存执行迹象迹象，不代表攻击成功
+  required_fields:
+  - event_id
+  - process_image
+  - command_line
+  target_field_coverage:
+    process_image: 1.0
+    command_line: 1.0
+  matching_condition_draft: Event ID=1，Image 文件名属于已定义 PowerShell 宿主，且命令行命中 download_or_memory
+    的边界安全模式
+  actual_hit_count: 25
+  feature_hit_count_all_processes: 34
+  powershell_hit_count: 25
+  non_powershell_hit_count: 9
+  redacted_samples:
+  - original_record_index: 1120
+    process_name: powershell.exe
+    matched_reasons:
+    - IEX
+    - DownloadString
+    - WebClient
+    redacted_command_line: '[REDACTED:d34e3a93a5]'
+  - original_record_index: 1129
+    process_name: cmd.exe
+    matched_reasons:
+    - IEX
+    - DownloadString
+    - WebClient
+    redacted_command_line: '[REDACTED:1c9e381a69]'
+  - original_record_index: 1189
+    process_name: powershell.exe
+    matched_reasons:
+    - IEX
+    - DownloadString
+    - WebClient
+    redacted_command_line: '[REDACTED:05129a9bc9]'
+  possible_false_positives: 管理员下载脚本、软件更新和测试代码可能使用相同 API。
+  easy_to_explain: true
+  suitable_for_v1: true
+  selected: true
+- rule_id: SC-PS-005
+  rule_name: PowerShell NoProfile 参数
+  purpose: 识别命令行中的NoProfile 参数迹象，不代表攻击成功
+  required_fields:
+  - event_id
+  - process_image
+  - command_line
+  target_field_coverage:
+    process_image: 1.0
+    command_line: 1.0
+  matching_condition_draft: Event ID=1，Image 文件名属于已定义 PowerShell 宿主，且命令行命中 no_profile
+    的边界安全模式
+  actual_hit_count: 57
+  feature_hit_count_all_processes: 63
+  powershell_hit_count: 57
+  non_powershell_hit_count: 6
+  redacted_samples:
+  - original_record_index: 1429
+    process_name: powershell.exe
+    matched_reasons:
+    - -NoProfile
+    redacted_command_line: '[REDACTED:ae638c55ea]'
+  - original_record_index: 1438
+    process_name: cmd.exe
+    matched_reasons:
+    - -NoProfile
+    redacted_command_line: '[REDACTED:446636bf72]'
+  - original_record_index: 1461
+    process_name: powershell.exe
+    matched_reasons:
+    - -NoProfile
+    redacted_command_line: '[REDACTED:c0f29a4f26]'
+  possible_false_positives: -NoProfile/-nop 常用于提升启动速度，本身风险指示性较弱。
+  easy_to_explain: true
+  suitable_for_v1: true
+  selected: false
+- rule_id: SC-PROC-006
+  rule_name: 可疑父子进程关系
+  purpose: 识别异常父子进程组合
+  required_fields:
+  - parent_process_image
+  - process_image
+  target_field_coverage:
+    parent_process_image: 1.0
+    process_image: 1.0
+  matching_condition_draft: null
+  actual_hit_count: null
+  feature_hit_count_all_processes: null
+  powershell_hit_count: null
+  non_powershell_hit_count: null
+  redacted_samples: []
+  possible_false_positives: 当前只有攻击模拟数据且没有正常基线，无法仅凭频次定义异常组合。
+  easy_to_explain: false
+  suitable_for_v1: false
+  selected: false

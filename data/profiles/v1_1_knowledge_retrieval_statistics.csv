@@ -1,0 +1,10 @@
+﻿behavior_tag,knowledge_id,gold_expected,v1_top1,v1_top3,v1_1_top1,v1_1_top3
+credential_dumping,KB-PS-CREDENTIAL-DUMP,3,0,0,3,3
+domain_recon,KB-PS-DOMAIN-RECON,3,0,0,3,3
+reverse_shell,KB-PS-REVERSE-SHELL,2,0,0,2,2
+app_path_bypass,KB-PS-APP-PATH-BYPASS,3,0,0,3,3
+registry_script_execution,KB-PS-REGISTRY-EXECUTION,3,0,0,3,3
+ntfs_ads_execution,KB-PS-NTFS-ADS,1,0,0,1,1
+wmi_parent_execution,KB-PS-WMI-PARENT,2,0,2,2,2
+low_impact_test_marker,KB-PS-LOW-IMPACT-MARKER,3,0,0,3,3
+encoded_payload_unknown,KB-PS-ENCODED-CONTEXT-LIMIT,2,2,2,2,2

@@ -1,0 +1,150 @@
+{
+  "event_id_1_to_3": {
+    "relationship": "Event 1 ProcessGuid = Event 3 ProcessGuid",
+    "context_event_count": 979,
+    "guid_present": 979,
+    "guid_only_match_count": 10,
+    "guid_and_computer_match_count": 10,
+    "unmatched_count": 969,
+    "pid_and_computer_match_count": 33,
+    "pid_match_without_guid_match_count": 23,
+    "context_after_creation_count": 0,
+    "within_5_minutes_count": 0,
+    "within_30_minutes_count": 0,
+    "within_60_minutes_count": 0,
+    "guid_and_computer_success_ratio": 0.010215,
+    "unmatched_ratio": 0.989785,
+    "time_delta_summary_seconds": {
+      "minimum": -8.559,
+      "maximum": -1.833,
+      "median": -6.303,
+      "average": -5.859
+    }
+  },
+  "event_id_1_to_22": {
+    "relationship": "Event 1 ProcessGuid = Event 22 ProcessGuid",
+    "context_event_count": 49,
+    "guid_present": 49,
+    "guid_only_match_count": 13,
+    "guid_and_computer_match_count": 13,
+    "unmatched_count": 36,
+    "pid_and_computer_match_count": 34,
+    "pid_match_without_guid_match_count": 21,
+    "context_after_creation_count": 0,
+    "within_5_minutes_count": 0,
+    "within_30_minutes_count": 0,
+    "within_60_minutes_count": 0,
+    "guid_and_computer_success_ratio": 0.265306,
+    "unmatched_ratio": 0.734694,
+    "time_delta_summary_seconds": {
+      "minimum": -8.56,
+      "maximum": -1.828,
+      "median": -6.095,
+      "average": -5.651
+    }
+  },
+  "event_id_1_to_11": {
+    "relationship": "Event 1 ProcessGuid = Event 11 ProcessGuid",
+    "context_event_count": 243,
+    "guid_present": 243,
+    "guid_only_match_count": 182,
+    "guid_and_computer_match_count": 182,
+    "unmatched_count": 61,
+    "pid_and_computer_match_count": 182,
+    "pid_match_without_guid_match_count": 0,
+    "context_after_creation_count": 182,
+    "within_5_minutes_count": 182,
+    "within_30_minutes_count": 182,
+    "within_60_minutes_count": 182,
+    "guid_and_computer_success_ratio": 0.748971,
+    "unmatched_ratio": 0.251029,
+    "time_delta_summary_seconds": {
+      "minimum": 0.025,
+      "maximum": 172.208,
+      "median": 0.098,
+      "average": 18.614
+    }
+  },
+  "event_id_1_to_23": {
+    "relationship": "Event 1 ProcessGuid = Event 23 ProcessGuid",
+    "context_event_count": 3846,
+    "guid_present": 3846,
+    "guid_only_match_count": 439,
+    "guid_and_computer_match_count": 439,
+    "unmatched_count": 3407,
+    "pid_and_computer_match_count": 439,
+    "pid_match_without_guid_match_count": 0,
+    "context_after_creation_count": 436,
+    "within_5_minutes_count": 436,
+    "within_30_minutes_count": 436,
+    "within_60_minutes_count": 436,
+    "guid_and_computer_success_ratio": 0.114145,
+    "unmatched_ratio": 0.885855,
+    "time_delta_summary_seconds": {
+      "minimum": -0.002,
+      "maximum": 173.192,
+      "median": 0.126,
+      "average": 4.422
+    }
+  },
+  "event_id_1_to_10_source": {
+    "relationship": "Event 1 ProcessGuid = Event 10 SourceProcessGUID",
+    "context_event_count": 16150,
+    "guid_present": 16150,
+    "guid_only_match_count": 499,
+    "guid_and_computer_match_count": 499,
+    "unmatched_count": 15651,
+    "pid_and_computer_match_count": 504,
+    "pid_match_without_guid_match_count": 5,
+    "context_after_creation_count": 492,
+    "within_5_minutes_count": 492,
+    "within_30_minutes_count": 492,
+    "within_60_minutes_count": 492,
+    "guid_and_computer_success_ratio": 0.030898,
+    "unmatched_ratio": 0.969102,
+    "time_delta_summary_seconds": {
+      "minimum": -0.007,
+      "maximum": 172.208,
+      "median": 0.331,
+      "average": 7.832
+    }
+  },
+  "event_id_1_to_10_target": {
+    "relationship": "Event 1 ProcessGuid = Event 10 TargetProcessGUID",
+    "context_event_count": 16150,
+    "guid_present": 16150,
+    "guid_only_match_count": 2378,
+    "guid_and_computer_match_count": 2378,
+    "unmatched_count": 13772,
+    "pid_and_computer_match_count": 2670,
+    "pid_match_without_guid_match_count": 292,
+    "context_after_creation_count": 1413,
+    "within_5_minutes_count": 1413,
+    "within_30_minutes_count": 1413,
+    "within_60_minutes_count": 1413,
+    "guid_and_computer_success_ratio": 0.147245,
+    "unmatched_ratio": 0.852755,
+    "time_delta_summary_seconds": {
+      "minimum": -0.02,
+      "maximum": 173.004,
+      "median": 0.005,
+      "average": 7.597
+    }
+  },
+  "event_10_any_side_summary": {
+    "context_event_count": 16150,
+    "source_only_match_count": 424,
+    "target_only_match_count": 2303,
+    "both_sides_match_count": 75,
+    "either_side_match_count": 2802,
+    "unmatched_count": 13348,
+    "either_side_success_ratio": 0.173498
+  },
+  "event_id_1_to_10_note": "源与目标 GUID 语义不同，分别统计；不能把两个字段合并为同一 ProcessGuid。任何一侧的精确并集需保留逐事件标识，当前报告不以两个计数简单相加。",
+  "simplest_recommended_relationship": "event_id_1_to_11",
+  "computer_required": true,
+  "recommended_time_window_seconds": 3600,
+  "pid_only_warning": "PID 会重复使用；必须至少附加 Computer 和时间窗口，优先使用 ProcessGuid。",
+  "event_10_source_matches": 499,
+  "event_10_target_matches": 2378
+}

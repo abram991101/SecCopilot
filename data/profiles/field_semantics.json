@@ -1,0 +1,307 @@
+{
+  "fields": [
+    {
+      "raw_field_path": "System.Execution.@ProcessID",
+      "chinese_name": "事件记录进程 PID",
+      "data_types": {
+        "integer": 21926
+      },
+      "event_ids": [
+        1,
+        3,
+        7,
+        10,
+        11,
+        13,
+        17,
+        22,
+        23
+      ],
+      "meaning": "Windows Event System/Execution 中的记录执行进程，不是默认的行为进程",
+      "suitable_for_display": true,
+      "suitable_for_correlation": false,
+      "included_in_v1_schema": true,
+      "usage_notes": "展示时必须标为 system_event_process_id"
+    },
+    {
+      "raw_field_path": "EventData.ProcessId",
+      "chinese_name": "行为进程 PID",
+      "data_types": {
+        "integer": 5776
+      },
+      "event_ids": [
+        1,
+        3,
+        7,
+        11,
+        13,
+        17,
+        22,
+        23
+      ],
+      "meaning": "Sysmon 事件载荷中的实际行为进程 PID",
+      "suitable_for_display": true,
+      "suitable_for_correlation": true,
+      "included_in_v1_schema": true,
+      "usage_notes": "与 ProcessGuid、Computer、时间共同使用"
+    },
+    {
+      "raw_field_path": "EventData.SourceProcessId",
+      "chinese_name": "源进程 PID",
+      "data_types": {
+        "integer": 16150
+      },
+      "event_ids": [
+        10
+      ],
+      "meaning": "Event ID 10 中发起进程访问的源进程 PID",
+      "suitable_for_display": true,
+      "suitable_for_correlation": true,
+      "included_in_v1_schema": false,
+      "usage_notes": "仅 Event ID 10；不能当作通用 process_id"
+    },
+    {
+      "raw_field_path": "EventData.TargetProcessId",
+      "chinese_name": "目标进程 PID",
+      "data_types": {
+        "integer": 16150
+      },
+      "event_ids": [
+        10
+      ],
+      "meaning": "Event ID 10 中被访问进程的目标 PID",
+      "suitable_for_display": true,
+      "suitable_for_correlation": true,
+      "included_in_v1_schema": false,
+      "usage_notes": "仅 Event ID 10；不能当作通用 process_id"
+    },
+    {
+      "raw_field_path": "EventData.ParentProcessId",
+      "chinese_name": "父进程 PID",
+      "data_types": {
+        "integer": 406
+      },
+      "event_ids": [
+        1
+      ],
+      "meaning": "Event ID 1 中新建进程的父进程 PID",
+      "suitable_for_display": true,
+      "suitable_for_correlation": true,
+      "included_in_v1_schema": true,
+      "usage_notes": "PID 有复用风险，优先 ParentProcessGuid"
+    },
+    {
+      "raw_field_path": "System.Security.@UserID",
+      "chinese_name": "事件记录主体 SID",
+      "data_types": {
+        "string": 21926
+      },
+      "event_ids": [
+        1,
+        3,
+        7,
+        10,
+        11,
+        13,
+        17,
+        22,
+        23
+      ],
+      "meaning": "System/Security 中的 SID，表示事件记录安全上下文",
+      "suitable_for_display": true,
+      "suitable_for_correlation": false,
+      "included_in_v1_schema": true,
+      "usage_notes": "不能替代 EventData.User 的账户名称语义"
+    },
+    {
+      "raw_field_path": "EventData.User",
+      "chinese_name": "行为账户名称",
+      "data_types": {
+        "string": 5231
+      },
+      "event_ids": [
+        1,
+        3,
+        23
+      ],
+      "meaning": "Sysmon EventData 中与实际行为相关的账户名称",
+      "suitable_for_display": true,
+      "suitable_for_correlation": false,
+      "included_in_v1_schema": true,
+      "usage_notes": "缺失时保留 account_name=null，并展示 account_sid"
+    },
+    {
+      "raw_field_path": "EventData.SourceUser",
+      "chinese_name": "源账户名称",
+      "data_types": {},
+      "event_ids": [],
+      "meaning": "候选源进程账户字段；当前日志未发现",
+      "suitable_for_display": false,
+      "suitable_for_correlation": false,
+      "included_in_v1_schema": false,
+      "usage_notes": "当前日志无此字段"
+    },
+    {
+      "raw_field_path": "EventData.TargetUser",
+      "chinese_name": "目标账户名称",
+      "data_types": {},
+      "event_ids": [],
+      "meaning": "候选目标进程账户字段；当前日志未发现",
+      "suitable_for_display": false,
+      "suitable_for_correlation": false,
+      "included_in_v1_schema": false,
+      "usage_notes": "当前日志无此字段"
+    },
+    {
+      "raw_field_path": "System.TimeCreated.@SystemTime",
+      "chinese_name": "系统事件时间",
+      "data_types": {
+        "string": 21926
+      },
+      "event_ids": [
+        1,
+        3,
+        7,
+        10,
+        11,
+        13,
+        17,
+        22,
+        23
+      ],
+      "meaning": "Windows Event System 中带 UTC 偏移的事件生成时间",
+      "suitable_for_display": true,
+      "suitable_for_correlation": true,
+      "included_in_v1_schema": true,
+      "usage_notes": "第一版主时间；统一为带时区 UTC datetime"
+    },
+    {
+      "raw_field_path": "EventData.UtcTime",
+      "chinese_name": "Sysmon 行为时间",
+      "data_types": {
+        "datetime": 21926
+      },
+      "event_ids": [
+        1,
+        3,
+        7,
+        10,
+        11,
+        13,
+        17,
+        22,
+        23
+      ],
+      "meaning": "Sysmon EventData 中记录的 UTC 行为时间",
+      "suitable_for_display": true,
+      "suitable_for_correlation": true,
+      "included_in_v1_schema": true,
+      "usage_notes": "第一备用并用于交叉校验；原值无显式 Z，按 UTC 解释"
+    },
+    {
+      "raw_field_path": "EventData.CreationUtcTime",
+      "chinese_name": "文件创建时间",
+      "data_types": {
+        "datetime": 243
+      },
+      "event_ids": [
+        11
+      ],
+      "meaning": "Event ID 11 中目标文件的创建时间",
+      "suitable_for_display": true,
+      "suitable_for_correlation": false,
+      "included_in_v1_schema": false,
+      "usage_notes": "对象属性时间，不应覆盖事件 timestamp"
+    },
+    {
+      "raw_field_path": "System.Computer",
+      "chinese_name": "主机",
+      "data_types": {
+        "string": 21926
+      },
+      "event_ids": [
+        1,
+        3,
+        7,
+        10,
+        11,
+        13,
+        17,
+        22,
+        23
+      ],
+      "meaning": "产生事件的 Windows 计算机名称",
+      "suitable_for_display": true,
+      "suitable_for_correlation": true,
+      "included_in_v1_schema": true,
+      "usage_notes": "可作为统一 computer；关联时与 GUID/PID 一起使用"
+    },
+    {
+      "raw_field_path": "EventData.ProcessGuid",
+      "chinese_name": "行为进程 GUID",
+      "data_types": {
+        "guid": 5776
+      },
+      "event_ids": [
+        1,
+        3,
+        7,
+        11,
+        13,
+        17,
+        22,
+        23
+      ],
+      "meaning": "Sysmon 为行为进程分配的标识，可跨相关事件关联",
+      "suitable_for_display": true,
+      "suitable_for_correlation": true,
+      "included_in_v1_schema": true,
+      "usage_notes": "需与 Computer 和时间窗口共同校验"
+    },
+    {
+      "raw_field_path": "EventData.ParentProcessGuid",
+      "chinese_name": "父进程 GUID",
+      "data_types": {
+        "guid": 406
+      },
+      "event_ids": [
+        1
+      ],
+      "meaning": "Event ID 1 中父进程的 Sysmon GUID",
+      "suitable_for_display": true,
+      "suitable_for_correlation": true,
+      "included_in_v1_schema": true,
+      "usage_notes": "用于父子进程关联"
+    },
+    {
+      "raw_field_path": "EventData.SourceProcessGUID",
+      "chinese_name": "源进程 GUID",
+      "data_types": {
+        "guid": 16150
+      },
+      "event_ids": [
+        10
+      ],
+      "meaning": "Event ID 10 中发起访问的源进程 GUID",
+      "suitable_for_display": true,
+      "suitable_for_correlation": true,
+      "included_in_v1_schema": false,
+      "usage_notes": "与 TargetProcessGUID 语义不同"
+    },
+    {
+      "raw_field_path": "EventData.TargetProcessGUID",
+      "chinese_name": "目标进程 GUID",
+      "data_types": {
+        "guid": 16150
+      },
+      "event_ids": [
+        10
+      ],
+      "meaning": "Event ID 10 中被访问进程 GUID",
+      "suitable_for_display": true,
+      "suitable_for_correlation": true,
+      "included_in_v1_schema": false,
+      "usage_notes": "与 SourceProcessGUID 语义不同"
+    }
+  ]
+}

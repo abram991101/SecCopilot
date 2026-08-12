@@ -1,0 +1,4 @@
+PyYAML>=5.3.1,<7.0
+Pydantic>=1.10,<3.0
+Pandas>=2.0,<3.0
+Streamlit>=1.32,<2.0

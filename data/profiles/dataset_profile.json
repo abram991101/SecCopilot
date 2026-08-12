@@ -1,0 +1,1045 @@
+{
+  "input_file": "D:\\Codex\\SecCopilot\\third_party\\attack_data\\datasets\\attack_techniques\\T1059.001\\atomic_red_team\\windows-sysmon.log",
+  "file_size_bytes": 38928903,
+  "detected_format": "xml",
+  "is_lfs_pointer": false,
+  "record_count": 21926,
+  "parsed_records": 21926,
+  "failed_records": 0,
+  "parse_success_ratio": 1.0,
+  "event_type_field": "Event ID（若存在，否则尝试通用类型字段）",
+  "event_type_distribution": {
+    "10": 16150,
+    "23": 3846,
+    "3": 979,
+    "1": 406,
+    "11": 243,
+    "13": 124,
+    "17": 118,
+    "22": 49,
+    "7": 11
+  },
+  "fields": [
+    {
+      "field": "EventData.Archived",
+      "records_present": 3846,
+      "value_occurrences": 3846,
+      "nonempty_records": 3846,
+      "presence_ratio": 0.175408,
+      "nonempty_ratio": 0.175408
+    },
+    {
+      "field": "EventData.CallTrace",
+      "records_present": 16150,
+      "value_occurrences": 16150,
+      "nonempty_records": 16150,
+      "presence_ratio": 0.736568,
+      "nonempty_ratio": 0.736568
+    },
+    {
+      "field": "EventData.CommandLine",
+      "records_present": 406,
+      "value_occurrences": 406,
+      "nonempty_records": 406,
+      "presence_ratio": 0.018517,
+      "nonempty_ratio": 0.018517
+    },
+    {
+      "field": "EventData.Company",
+      "records_present": 417,
+      "value_occurrences": 417,
+      "nonempty_records": 417,
+      "presence_ratio": 0.019019,
+      "nonempty_ratio": 0.019019
+    },
+    {
+      "field": "EventData.CreationUtcTime",
+      "records_present": 243,
+      "value_occurrences": 243,
+      "nonempty_records": 243,
+      "presence_ratio": 0.011083,
+      "nonempty_ratio": 0.011083
+    },
+    {
+      "field": "EventData.CurrentDirectory",
+      "records_present": 406,
+      "value_occurrences": 406,
+      "nonempty_records": 406,
+      "presence_ratio": 0.018517,
+      "nonempty_ratio": 0.018517
+    },
+    {
+      "field": "EventData.Description",
+      "records_present": 417,
+      "value_occurrences": 417,
+      "nonempty_records": 417,
+      "presence_ratio": 0.019019,
+      "nonempty_ratio": 0.019019
+    },
+    {
+      "field": "EventData.DestinationHostname",
+      "records_present": 979,
+      "value_occurrences": 979,
+      "nonempty_records": 979,
+      "presence_ratio": 0.04465,
+      "nonempty_ratio": 0.04465
+    },
+    {
+      "field": "EventData.DestinationIp",
+      "records_present": 979,
+      "value_occurrences": 979,
+      "nonempty_records": 979,
+      "presence_ratio": 0.04465,
+      "nonempty_ratio": 0.04465
+    },
+    {
+      "field": "EventData.DestinationIsIpv6",
+      "records_present": 979,
+      "value_occurrences": 979,
+      "nonempty_records": 979,
+      "presence_ratio": 0.04465,
+      "nonempty_ratio": 0.04465
+    },
+    {
+      "field": "EventData.DestinationPort",
+      "records_present": 979,
+      "value_occurrences": 979,
+      "nonempty_records": 979,
+      "presence_ratio": 0.04465,
+      "nonempty_ratio": 0.04465
+    },
+    {
+      "field": "EventData.DestinationPortName",
+      "records_present": 979,
+      "value_occurrences": 979,
+      "nonempty_records": 979,
+      "presence_ratio": 0.04465,
+      "nonempty_ratio": 0.04465
+    },
+    {
+      "field": "EventData.Details",
+      "records_present": 124,
+      "value_occurrences": 124,
+      "nonempty_records": 124,
+      "presence_ratio": 0.005655,
+      "nonempty_ratio": 0.005655
+    },
+    {
+      "field": "EventData.EventType",
+      "records_present": 242,
+      "value_occurrences": 242,
+      "nonempty_records": 242,
+      "presence_ratio": 0.011037,
+      "nonempty_ratio": 0.011037
+    },
+    {
+      "field": "EventData.FileVersion",
+      "records_present": 417,
+      "value_occurrences": 417,
+      "nonempty_records": 417,
+      "presence_ratio": 0.019019,
+      "nonempty_ratio": 0.019019
+    },
+    {
+      "field": "EventData.GrantedAccess",
+      "records_present": 16150,
+      "value_occurrences": 16150,
+      "nonempty_records": 16150,
+      "presence_ratio": 0.736568,
+      "nonempty_ratio": 0.736568
+    },
+    {
+      "field": "EventData.Hashes",
+      "records_present": 4263,
+      "value_occurrences": 4263,
+      "nonempty_records": 4263,
+      "presence_ratio": 0.194427,
+      "nonempty_ratio": 0.194427
+    },
+    {
+      "field": "EventData.Image",
+      "records_present": 5776,
+      "value_occurrences": 5776,
+      "nonempty_records": 5776,
+      "presence_ratio": 0.263432,
+      "nonempty_ratio": 0.263432
+    },
+    {
+      "field": "EventData.ImageLoaded",
+      "records_present": 11,
+      "value_occurrences": 11,
+      "nonempty_records": 11,
+      "presence_ratio": 0.000502,
+      "nonempty_ratio": 0.000502
+    },
+    {
+      "field": "EventData.Initiated",
+      "records_present": 979,
+      "value_occurrences": 979,
+      "nonempty_records": 979,
+      "presence_ratio": 0.04465,
+      "nonempty_ratio": 0.04465
+    },
+    {
+      "field": "EventData.IntegrityLevel",
+      "records_present": 406,
+      "value_occurrences": 406,
+      "nonempty_records": 406,
+      "presence_ratio": 0.018517,
+      "nonempty_ratio": 0.018517
+    },
+    {
+      "field": "EventData.IsExecutable",
+      "records_present": 3846,
+      "value_occurrences": 3846,
+      "nonempty_records": 3846,
+      "presence_ratio": 0.175408,
+      "nonempty_ratio": 0.175408
+    },
+    {
+      "field": "EventData.LogonGuid",
+      "records_present": 406,
+      "value_occurrences": 406,
+      "nonempty_records": 406,
+      "presence_ratio": 0.018517,
+      "nonempty_ratio": 0.018517
+    },
+    {
+      "field": "EventData.LogonId",
+      "records_present": 406,
+      "value_occurrences": 406,
+      "nonempty_records": 406,
+      "presence_ratio": 0.018517,
+      "nonempty_ratio": 0.018517
+    },
+    {
+      "field": "EventData.OriginalFileName",
+      "records_present": 417,
+      "value_occurrences": 417,
+      "nonempty_records": 417,
+      "presence_ratio": 0.019019,
+      "nonempty_ratio": 0.019019
+    },
+    {
+      "field": "EventData.ParentCommandLine",
+      "records_present": 406,
+      "value_occurrences": 406,
+      "nonempty_records": 406,
+      "presence_ratio": 0.018517,
+      "nonempty_ratio": 0.018517
+    },
+    {
+      "field": "EventData.ParentImage",
+      "records_present": 406,
+      "value_occurrences": 406,
+      "nonempty_records": 406,
+      "presence_ratio": 0.018517,
+      "nonempty_ratio": 0.018517
+    },
+    {
+      "field": "EventData.ParentProcessGuid",
+      "records_present": 406,
+      "value_occurrences": 406,
+      "nonempty_records": 406,
+      "presence_ratio": 0.018517,
+      "nonempty_ratio": 0.018517
+    },
+    {
+      "field": "EventData.ParentProcessId",
+      "records_present": 406,
+      "value_occurrences": 406,
+      "nonempty_records": 406,
+      "presence_ratio": 0.018517,
+      "nonempty_ratio": 0.018517
+    },
+    {
+      "field": "EventData.PipeName",
+      "records_present": 118,
+      "value_occurrences": 118,
+      "nonempty_records": 118,
+      "presence_ratio": 0.005382,
+      "nonempty_ratio": 0.005382
+    },
+    {
+      "field": "EventData.ProcessGuid",
+      "records_present": 5776,
+      "value_occurrences": 5776,
+      "nonempty_records": 5776,
+      "presence_ratio": 0.263432,
+      "nonempty_ratio": 0.263432
+    },
+    {
+      "field": "EventData.ProcessId",
+      "records_present": 5776,
+      "value_occurrences": 5776,
+      "nonempty_records": 5776,
+      "presence_ratio": 0.263432,
+      "nonempty_ratio": 0.263432
+    },
+    {
+      "field": "EventData.Product",
+      "records_present": 417,
+      "value_occurrences": 417,
+      "nonempty_records": 417,
+      "presence_ratio": 0.019019,
+      "nonempty_ratio": 0.019019
+    },
+    {
+      "field": "EventData.Protocol",
+      "records_present": 979,
+      "value_occurrences": 979,
+      "nonempty_records": 979,
+      "presence_ratio": 0.04465,
+      "nonempty_ratio": 0.04465
+    },
+    {
+      "field": "EventData.QueryName",
+      "records_present": 49,
+      "value_occurrences": 49,
+      "nonempty_records": 49,
+      "presence_ratio": 0.002235,
+      "nonempty_ratio": 0.002235
+    },
+    {
+      "field": "EventData.QueryResults",
+      "records_present": 49,
+      "value_occurrences": 49,
+      "nonempty_records": 49,
+      "presence_ratio": 0.002235,
+      "nonempty_ratio": 0.002235
+    },
+    {
+      "field": "EventData.QueryStatus",
+      "records_present": 49,
+      "value_occurrences": 49,
+      "nonempty_records": 49,
+      "presence_ratio": 0.002235,
+      "nonempty_ratio": 0.002235
+    },
+    {
+      "field": "EventData.RuleName",
+      "records_present": 21926,
+      "value_occurrences": 21926,
+      "nonempty_records": 21926,
+      "presence_ratio": 1.0,
+      "nonempty_ratio": 1.0
+    },
+    {
+      "field": "EventData.Signature",
+      "records_present": 11,
+      "value_occurrences": 11,
+      "nonempty_records": 11,
+      "presence_ratio": 0.000502,
+      "nonempty_ratio": 0.000502
+    },
+    {
+      "field": "EventData.SignatureStatus",
+      "records_present": 11,
+      "value_occurrences": 11,
+      "nonempty_records": 11,
+      "presence_ratio": 0.000502,
+      "nonempty_ratio": 0.000502
+    },
+    {
+      "field": "EventData.Signed",
+      "records_present": 11,
+      "value_occurrences": 11,
+      "nonempty_records": 11,
+      "presence_ratio": 0.000502,
+      "nonempty_ratio": 0.000502
+    },
+    {
+      "field": "EventData.SourceHostname",
+      "records_present": 979,
+      "value_occurrences": 979,
+      "nonempty_records": 979,
+      "presence_ratio": 0.04465,
+      "nonempty_ratio": 0.04465
+    },
+    {
+      "field": "EventData.SourceImage",
+      "records_present": 16150,
+      "value_occurrences": 16150,
+      "nonempty_records": 16150,
+      "presence_ratio": 0.736568,
+      "nonempty_ratio": 0.736568
+    },
+    {
+      "field": "EventData.SourceIp",
+      "records_present": 979,
+      "value_occurrences": 979,
+      "nonempty_records": 979,
+      "presence_ratio": 0.04465,
+      "nonempty_ratio": 0.04465
+    },
+    {
+      "field": "EventData.SourceIsIpv6",
+      "records_present": 979,
+      "value_occurrences": 979,
+      "nonempty_records": 979,
+      "presence_ratio": 0.04465,
+      "nonempty_ratio": 0.04465
+    },
+    {
+      "field": "EventData.SourcePort",
+      "records_present": 979,
+      "value_occurrences": 979,
+      "nonempty_records": 979,
+      "presence_ratio": 0.04465,
+      "nonempty_ratio": 0.04465
+    },
+    {
+      "field": "EventData.SourcePortName",
+      "records_present": 979,
+      "value_occurrences": 979,
+      "nonempty_records": 979,
+      "presence_ratio": 0.04465,
+      "nonempty_ratio": 0.04465
+    },
+    {
+      "field": "EventData.SourceProcessGUID",
+      "records_present": 16150,
+      "value_occurrences": 16150,
+      "nonempty_records": 16150,
+      "presence_ratio": 0.736568,
+      "nonempty_ratio": 0.736568
+    },
+    {
+      "field": "EventData.SourceProcessId",
+      "records_present": 16150,
+      "value_occurrences": 16150,
+      "nonempty_records": 16150,
+      "presence_ratio": 0.736568,
+      "nonempty_ratio": 0.736568
+    },
+    {
+      "field": "EventData.SourceThreadId",
+      "records_present": 16150,
+      "value_occurrences": 16150,
+      "nonempty_records": 16150,
+      "presence_ratio": 0.736568,
+      "nonempty_ratio": 0.736568
+    },
+    {
+      "field": "EventData.TargetFilename",
+      "records_present": 4089,
+      "value_occurrences": 4089,
+      "nonempty_records": 4089,
+      "presence_ratio": 0.186491,
+      "nonempty_ratio": 0.186491
+    },
+    {
+      "field": "EventData.TargetImage",
+      "records_present": 16150,
+      "value_occurrences": 16150,
+      "nonempty_records": 16150,
+      "presence_ratio": 0.736568,
+      "nonempty_ratio": 0.736568
+    },
+    {
+      "field": "EventData.TargetObject",
+      "records_present": 124,
+      "value_occurrences": 124,
+      "nonempty_records": 124,
+      "presence_ratio": 0.005655,
+      "nonempty_ratio": 0.005655
+    },
+    {
+      "field": "EventData.TargetProcessGUID",
+      "records_present": 16150,
+      "value_occurrences": 16150,
+      "nonempty_records": 16150,
+      "presence_ratio": 0.736568,
+      "nonempty_ratio": 0.736568
+    },
+    {
+      "field": "EventData.TargetProcessId",
+      "records_present": 16150,
+      "value_occurrences": 16150,
+      "nonempty_records": 16150,
+      "presence_ratio": 0.736568,
+      "nonempty_ratio": 0.736568
+    },
+    {
+      "field": "EventData.TerminalSessionId",
+      "records_present": 406,
+      "value_occurrences": 406,
+      "nonempty_records": 406,
+      "presence_ratio": 0.018517,
+      "nonempty_ratio": 0.018517
+    },
+    {
+      "field": "EventData.User",
+      "records_present": 5231,
+      "value_occurrences": 5231,
+      "nonempty_records": 5231,
+      "presence_ratio": 0.238575,
+      "nonempty_ratio": 0.238575
+    },
+    {
+      "field": "EventData.UtcTime",
+      "records_present": 21926,
+      "value_occurrences": 21926,
+      "nonempty_records": 21926,
+      "presence_ratio": 1.0,
+      "nonempty_ratio": 1.0
+    },
+    {
+      "field": "System.Channel",
+      "records_present": 21926,
+      "value_occurrences": 21926,
+      "nonempty_records": 21926,
+      "presence_ratio": 1.0,
+      "nonempty_ratio": 1.0
+    },
+    {
+      "field": "System.Computer",
+      "records_present": 21926,
+      "value_occurrences": 21926,
+      "nonempty_records": 21926,
+      "presence_ratio": 1.0,
+      "nonempty_ratio": 1.0
+    },
+    {
+      "field": "System.Correlation",
+      "records_present": 21926,
+      "value_occurrences": 21926,
+      "nonempty_records": 0,
+      "presence_ratio": 1.0,
+      "nonempty_ratio": 0.0
+    },
+    {
+      "field": "System.EventID",
+      "records_present": 21926,
+      "value_occurrences": 21926,
+      "nonempty_records": 21926,
+      "presence_ratio": 1.0,
+      "nonempty_ratio": 1.0
+    },
+    {
+      "field": "System.EventRecordID",
+      "records_present": 21926,
+      "value_occurrences": 21926,
+      "nonempty_records": 21926,
+      "presence_ratio": 1.0,
+      "nonempty_ratio": 1.0
+    },
+    {
+      "field": "System.Execution",
+      "records_present": 21926,
+      "value_occurrences": 21926,
+      "nonempty_records": 0,
+      "presence_ratio": 1.0,
+      "nonempty_ratio": 0.0
+    },
+    {
+      "field": "System.Execution.@ProcessID",
+      "records_present": 21926,
+      "value_occurrences": 21926,
+      "nonempty_records": 21926,
+      "presence_ratio": 1.0,
+      "nonempty_ratio": 1.0
+    },
+    {
+      "field": "System.Execution.@ThreadID",
+      "records_present": 21926,
+      "value_occurrences": 21926,
+      "nonempty_records": 21926,
+      "presence_ratio": 1.0,
+      "nonempty_ratio": 1.0
+    },
+    {
+      "field": "System.Keywords",
+      "records_present": 21926,
+      "value_occurrences": 21926,
+      "nonempty_records": 21926,
+      "presence_ratio": 1.0,
+      "nonempty_ratio": 1.0
+    },
+    {
+      "field": "System.Level",
+      "records_present": 21926,
+      "value_occurrences": 21926,
+      "nonempty_records": 21926,
+      "presence_ratio": 1.0,
+      "nonempty_ratio": 1.0
+    },
+    {
+      "field": "System.Opcode",
+      "records_present": 21926,
+      "value_occurrences": 21926,
+      "nonempty_records": 21926,
+      "presence_ratio": 1.0,
+      "nonempty_ratio": 1.0
+    },
+    {
+      "field": "System.Provider",
+      "records_present": 21926,
+      "value_occurrences": 21926,
+      "nonempty_records": 0,
+      "presence_ratio": 1.0,
+      "nonempty_ratio": 0.0
+    },
+    {
+      "field": "System.Provider.@Guid",
+      "records_present": 21926,
+      "value_occurrences": 21926,
+      "nonempty_records": 21926,
+      "presence_ratio": 1.0,
+      "nonempty_ratio": 1.0
+    },
+    {
+      "field": "System.Provider.@Name",
+      "records_present": 21926,
+      "value_occurrences": 21926,
+      "nonempty_records": 21926,
+      "presence_ratio": 1.0,
+      "nonempty_ratio": 1.0
+    },
+    {
+      "field": "System.Security",
+      "records_present": 21926,
+      "value_occurrences": 21926,
+      "nonempty_records": 0,
+      "presence_ratio": 1.0,
+      "nonempty_ratio": 0.0
+    },
+    {
+      "field": "System.Security.@UserID",
+      "records_present": 21926,
+      "value_occurrences": 21926,
+      "nonempty_records": 21926,
+      "presence_ratio": 1.0,
+      "nonempty_ratio": 1.0
+    },
+    {
+      "field": "System.Task",
+      "records_present": 21926,
+      "value_occurrences": 21926,
+      "nonempty_records": 21926,
+      "presence_ratio": 1.0,
+      "nonempty_ratio": 1.0
+    },
+    {
+      "field": "System.TimeCreated",
+      "records_present": 21926,
+      "value_occurrences": 21926,
+      "nonempty_records": 0,
+      "presence_ratio": 1.0,
+      "nonempty_ratio": 0.0
+    },
+    {
+      "field": "System.TimeCreated.@SystemTime",
+      "records_present": 21926,
+      "value_occurrences": 21926,
+      "nonempty_records": 21926,
+      "presence_ratio": 1.0,
+      "nonempty_ratio": 1.0
+    },
+    {
+      "field": "System.Version",
+      "records_present": 21926,
+      "value_occurrences": 21926,
+      "nonempty_records": 21926,
+      "presence_ratio": 1.0,
+      "nonempty_ratio": 1.0
+    }
+  ],
+  "candidate_fields": [
+    {
+      "candidate": "时间",
+      "status": "已确认存在",
+      "records_present": 21926,
+      "coverage_ratio": 1.0,
+      "checked_fields": [
+        "System.TimeCreated.@SystemTime",
+        "EventData.UtcTime",
+        "timestamp",
+        "time",
+        "@timestamp"
+      ]
+    },
+    {
+      "candidate": "主机",
+      "status": "已确认存在",
+      "records_present": 21926,
+      "coverage_ratio": 1.0,
+      "checked_fields": [
+        "System.Computer",
+        "host",
+        "hostname",
+        "computer"
+      ]
+    },
+    {
+      "candidate": "用户",
+      "status": "已确认存在",
+      "records_present": 21926,
+      "coverage_ratio": 1.0,
+      "checked_fields": [
+        "EventData.User",
+        "EventData.TargetUserName",
+        "EventData.SubjectUserName",
+        "System.Security.@UserID",
+        "user"
+      ]
+    },
+    {
+      "candidate": "Event ID",
+      "status": "已确认存在",
+      "records_present": 21926,
+      "coverage_ratio": 1.0,
+      "checked_fields": [
+        "System.EventID",
+        "EventID",
+        "event_id",
+        "event.code"
+      ]
+    },
+    {
+      "candidate": "provider",
+      "status": "已确认存在",
+      "records_present": 21926,
+      "coverage_ratio": 1.0,
+      "checked_fields": [
+        "System.Provider.@Name",
+        "provider",
+        "ProviderName"
+      ]
+    },
+    {
+      "candidate": "channel",
+      "status": "已确认存在",
+      "records_present": 21926,
+      "coverage_ratio": 1.0,
+      "checked_fields": [
+        "System.Channel",
+        "channel"
+      ]
+    },
+    {
+      "candidate": "process image",
+      "status": "仅部分事件存在",
+      "records_present": 5776,
+      "coverage_ratio": 0.263432,
+      "checked_fields": [
+        "EventData.Image",
+        "process.image",
+        "process_image"
+      ]
+    },
+    {
+      "candidate": "parent process image",
+      "status": "仅部分事件存在",
+      "records_present": 406,
+      "coverage_ratio": 0.018517,
+      "checked_fields": [
+        "EventData.ParentImage",
+        "process.parent.image",
+        "parent_process_image"
+      ]
+    },
+    {
+      "candidate": "command line",
+      "status": "仅部分事件存在",
+      "records_present": 406,
+      "coverage_ratio": 0.018517,
+      "checked_fields": [
+        "EventData.CommandLine",
+        "process.command_line",
+        "command_line"
+      ]
+    },
+    {
+      "candidate": "process ID",
+      "status": "已确认存在",
+      "records_present": 21926,
+      "coverage_ratio": 1.0,
+      "checked_fields": [
+        "EventData.ProcessId",
+        "System.Execution.@ProcessID",
+        "process.pid",
+        "process_id"
+      ]
+    },
+    {
+      "candidate": "process GUID",
+      "status": "仅部分事件存在",
+      "records_present": 5776,
+      "coverage_ratio": 0.263432,
+      "checked_fields": [
+        "EventData.ProcessGuid",
+        "process.entity_id",
+        "process_guid"
+      ]
+    },
+    {
+      "candidate": "source IP",
+      "status": "仅部分事件存在",
+      "records_present": 979,
+      "coverage_ratio": 0.04465,
+      "checked_fields": [
+        "EventData.SourceIp",
+        "source.ip",
+        "src_ip",
+        "source_ip"
+      ]
+    },
+    {
+      "candidate": "destination IP",
+      "status": "仅部分事件存在",
+      "records_present": 979,
+      "coverage_ratio": 0.04465,
+      "checked_fields": [
+        "EventData.DestinationIp",
+        "destination.ip",
+        "dest_ip",
+        "destination_ip"
+      ]
+    },
+    {
+      "candidate": "destination port",
+      "status": "仅部分事件存在",
+      "records_present": 979,
+      "coverage_ratio": 0.04465,
+      "checked_fields": [
+        "EventData.DestinationPort",
+        "destination.port",
+        "dest_port",
+        "destination_port"
+      ]
+    },
+    {
+      "candidate": "file path",
+      "status": "仅部分事件存在",
+      "records_present": 4100,
+      "coverage_ratio": 0.186993,
+      "checked_fields": [
+        "EventData.TargetFilename",
+        "EventData.ImageLoaded",
+        "file.path",
+        "file_path"
+      ]
+    },
+    {
+      "candidate": "file hash",
+      "status": "仅部分事件存在",
+      "records_present": 4263,
+      "coverage_ratio": 0.194427,
+      "checked_fields": [
+        "EventData.Hashes",
+        "EventData.Hash",
+        "file.hash",
+        "file_hash"
+      ]
+    },
+    {
+      "candidate": "DNS query",
+      "status": "仅部分事件存在",
+      "records_present": 49,
+      "coverage_ratio": 0.002235,
+      "checked_fields": [
+        "EventData.QueryName",
+        "dns.question.name",
+        "dns_query"
+      ]
+    },
+    {
+      "candidate": "raw event",
+      "status": "不存在",
+      "records_present": 0,
+      "coverage_ratio": 0.0,
+      "checked_fields": [
+        "_raw",
+        "raw",
+        "event.original",
+        "raw_event"
+      ]
+    }
+  ],
+  "parse_failure_examples": [],
+  "redacted_samples": [
+    {
+      "record_number": 1,
+      "event_type": "23",
+      "fields": {
+        "EventData.Archived": "true",
+        "EventData.Hashes": "[REDACTED:b03324f004]",
+        "EventData.Image": "[REDACTED:fae11edd28]",
+        "EventData.IsExecutable": "false",
+        "EventData.ProcessGuid": "[REDACTED:2b2ee29a59]",
+        "EventData.ProcessId": "4328",
+        "EventData.RuleName": "-",
+        "EventData.TargetFilename": "[REDACTED:de551d51d6]",
+        "EventData.User": "[REDACTED:08c7070d6a]",
+        "EventData.UtcTime": "2021-03-01 22:52:47.379",
+        "System.Channel": "Microsoft-Windows-Sysmon/Operational",
+        "System.Computer": "[REDACTED:71f7fb8e77]",
+        "System.Correlation": "",
+        "System.EventID": "23",
+        "System.EventRecordID": "1694339",
+        "System.Execution": "",
+        "System.Execution.@ProcessID": "1936",
+        "System.Execution.@ThreadID": "3184",
+        "System.Keywords": "0x8000000000000000",
+        "System.Level": "4",
+        "System.Opcode": "0",
+        "System.Provider": "",
+        "System.Provider.@Guid": "[REDACTED:259563d761]",
+        "System.Provider.@Name": "Microsoft-Windows-Sysmon",
+        "System.Security": "",
+        "System.Security.@UserID": "[REDACTED:593347bdfc]",
+        "System.Task": "23",
+        "System.TimeCreated": "",
+        "System.TimeCreated.@SystemTime": "2021-03-01T22:52:47.382490200Z",
+        "System.Version": "5"
+      }
+    },
+    {
+      "record_number": 2,
+      "event_type": "23",
+      "fields": {
+        "EventData.Archived": "true",
+        "EventData.Hashes": "[REDACTED:ad5f6ee501]",
+        "EventData.Image": "[REDACTED:fae11edd28]",
+        "EventData.IsExecutable": "false",
+        "EventData.ProcessGuid": "[REDACTED:2b2ee29a59]",
+        "EventData.ProcessId": "4328",
+        "EventData.RuleName": "-",
+        "EventData.TargetFilename": "[REDACTED:5a7a037cfa]",
+        "EventData.User": "[REDACTED:08c7070d6a]",
+        "EventData.UtcTime": "2021-03-01 22:52:48.952",
+        "System.Channel": "Microsoft-Windows-Sysmon/Operational",
+        "System.Computer": "[REDACTED:71f7fb8e77]",
+        "System.Correlation": "",
+        "System.EventID": "23",
+        "System.EventRecordID": "1694341",
+        "System.Execution": "",
+        "System.Execution.@ProcessID": "1936",
+        "System.Execution.@ThreadID": "3184",
+        "System.Keywords": "0x8000000000000000",
+        "System.Level": "4",
+        "System.Opcode": "0",
+        "System.Provider": "",
+        "System.Provider.@Guid": "[REDACTED:259563d761]",
+        "System.Provider.@Name": "Microsoft-Windows-Sysmon",
+        "System.Security": "",
+        "System.Security.@UserID": "[REDACTED:593347bdfc]",
+        "System.Task": "23",
+        "System.TimeCreated": "",
+        "System.TimeCreated.@SystemTime": "2021-03-01T22:52:48.957594900Z",
+        "System.Version": "5"
+      }
+    },
+    {
+      "record_number": 3,
+      "event_type": "23",
+      "fields": {
+        "EventData.Archived": "true",
+        "EventData.Hashes": "[REDACTED:921bac159c]",
+        "EventData.Image": "[REDACTED:fae11edd28]",
+        "EventData.IsExecutable": "false",
+        "EventData.ProcessGuid": "[REDACTED:2b2ee29a59]",
+        "EventData.ProcessId": "4328",
+        "EventData.RuleName": "-",
+        "EventData.TargetFilename": "[REDACTED:de551d51d6]",
+        "EventData.User": "[REDACTED:08c7070d6a]",
+        "EventData.UtcTime": "2021-03-01 22:52:48.444",
+        "System.Channel": "Microsoft-Windows-Sysmon/Operational",
+        "System.Computer": "[REDACTED:71f7fb8e77]",
+        "System.Correlation": "",
+        "System.EventID": "23",
+        "System.EventRecordID": "1694340",
+        "System.Execution": "",
+        "System.Execution.@ProcessID": "1936",
+        "System.Execution.@ThreadID": "3184",
+        "System.Keywords": "0x8000000000000000",
+        "System.Level": "4",
+        "System.Opcode": "0",
+        "System.Provider": "",
+        "System.Provider.@Guid": "[REDACTED:259563d761]",
+        "System.Provider.@Name": "Microsoft-Windows-Sysmon",
+        "System.Security": "",
+        "System.Security.@UserID": "[REDACTED:593347bdfc]",
+        "System.Task": "23",
+        "System.TimeCreated": "",
+        "System.TimeCreated.@SystemTime": "2021-03-01T22:52:48.445000700Z",
+        "System.Version": "5"
+      }
+    }
+  ],
+  "source_metadata": {
+    "author": "Command and Scripting Interpreter: PowerShell",
+    "description": "Invoke-atomictest T1059.001 of all Atomic Red Team T1059.001 PowerShell tests.",
+    "mitre_technique": [
+      "T1059.001"
+    ],
+    "datasets": [
+      {
+        "name": "captcha_windows-sysmon",
+        "path": "/datasets/attack_techniques/T1059.001/atomic_red_team/captcha_windows-sysmon.log",
+        "sourcetype": "XmlWinEventLog",
+        "source": "XmlWinEventLog:Microsoft-Windows-Sysmon/Operational",
+        "candidate_size_bytes": 2153,
+        "size_source": "Git LFS pointer"
+      },
+      {
+        "name": "get_ciminstance_windows-powershell",
+        "path": "/datasets/attack_techniques/T1059.001/atomic_red_team/get_ciminstance_windows-powershell.log",
+        "sourcetype": "XmlWinEventLog",
+        "source": "XmlWinEventLog:Microsoft-Windows-PowerShell/Operational",
+        "candidate_size_bytes": 5946,
+        "size_source": "Git LFS pointer"
+      },
+      {
+        "name": "start_stop_service_windows-powershell",
+        "path": "/datasets/attack_techniques/T1059.001/atomic_red_team/start_stop_service_windows-powershell.log",
+        "sourcetype": "XmlWinEventLog",
+        "source": "XmlWinEventLog:Microsoft-Windows-PowerShell/Operational",
+        "candidate_size_bytes": 27260,
+        "size_source": "Git LFS pointer"
+      },
+      {
+        "name": "windows-security-2",
+        "path": "/datasets/attack_techniques/T1059.001/atomic_red_team/windows-security-2.log",
+        "sourcetype": "XmlWinEventLog",
+        "source": "XmlWinEventLog:Security",
+        "candidate_size_bytes": 1384,
+        "size_source": "Git LFS pointer"
+      },
+      {
+        "name": "4104-psremoting-windows-powershell",
+        "path": "/datasets/attack_techniques/T1059.001/atomic_red_team/4104-psremoting-windows-powershell.log",
+        "sourcetype": "XmlWinEventLog",
+        "source": "XmlWinEventLog:Microsoft-Windows-PowerShell/Operational",
+        "candidate_size_bytes": 41228,
+        "size_source": "Git LFS pointer"
+      },
+      {
+        "name": "win32_scheduledjob_windows-powershell",
+        "path": "/datasets/attack_techniques/T1059.001/atomic_red_team/win32_scheduledjob_windows-powershell.log",
+        "sourcetype": "XmlWinEventLog",
+        "source": "XmlWinEventLog:Microsoft-Windows-PowerShell/Operational",
+        "candidate_size_bytes": 21142,
+        "size_source": "Git LFS pointer"
+      },
+      {
+        "name": "enableat_windows-sysmon",
+        "path": "/datasets/attack_techniques/T1059.001/atomic_red_team/enableat_windows-sysmon.log",
+        "sourcetype": "XmlWinEventLog",
+        "source": "XmlWinEventLog:Microsoft-Windows-Sysmon/Operational",
+        "candidate_size_bytes": 2285,
+        "size_source": "Git LFS pointer"
+      },
+      {
+        "name": "windows-sysmon",
+        "path": "/datasets/attack_techniques/T1059.001/atomic_red_team/windows-sysmon.log",
+        "sourcetype": "XmlWinEventLog",
+        "source": "XmlWinEventLog:Microsoft-Windows-Sysmon/Operational",
+        "candidate_size_bytes": 38928903,
+        "size_source": "working tree file"
+      }
+    ]
+  },
+  "attack_data_commit_sha": "14016bd4e7c2abb5406cd67c810f88dc948b02a0"
+}

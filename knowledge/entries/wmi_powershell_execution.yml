@@ -1,0 +1,14 @@
+knowledge_id: KB-PS-WMI-PARENT
+title: WMI 父进程启动 PowerShell
+category: parent_process_context
+summary: 当父进程明确为 wmiprvse.exe 时，记录 WMI 启动上下文；该关系既可能来自远程管理，也可能来自自动化或安全测试。
+applicable_rule_ids: [SC-PS-001, SC-PS-004]
+behavior_tags: [wmi_parent_execution]
+keywords: [wmiprvse.exe, wmi parent]
+observable_indicators: [wmiprvse.exe]
+risk_meaning: WMI 父进程增加远程或自动化执行的可能性，但不能单独证明未经授权。
+possible_benign_causes: [企业运维管理, 软件部署, 经批准的远程测试]
+investigation_steps: [核验 WMI 调用来源和账户, 核验远程管理或部署工单, 检查同主机相邻进程和网络事件, 核验脚本来源]
+response_considerations: [如确认未经授权，调查 WMI 调用主体和来源主机, 如后续证据支持恶意行为，保留相关 WMI 日志]
+uncertainties: [当前事件缺少 WMI 调用源主机, 父进程关系不等于恶意行为]
+references: [T1059.001, docs/field_semantics.md]

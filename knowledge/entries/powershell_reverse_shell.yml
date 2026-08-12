@@ -1,0 +1,14 @@
+knowledge_id: KB-PS-REVERSE-SHELL
+title: PowerShell 交互式反向连接迹象
+category: network_execution_context
+summary: TCPClient 与网络流读写或命令执行语义同时出现时，可视为反向连接候选迹象，需结合网络事件核验。
+applicable_rule_ids: [SC-PS-004]
+behavior_tags: [reverse_shell]
+keywords: [tcpclient, networkstream, getstream, stream read, stream write]
+observable_indicators: [tcpclient, network_stream, command_execution]
+risk_meaning: 明确的连接和交互执行组合具有较高调查价值，但当前 Event ID 1 不含连接结果。
+possible_benign_causes: [实验室连接测试, 经批准的远程管理脚本]
+investigation_steps: [检查对应时间网络连接和目标地址, 核验脚本来源与授权, 核验父进程和账户, 检查后续子进程和命令活动]
+response_considerations: [如确认未经授权，提升调查优先级并保留网络证据, 在完成业务影响评估后，再考虑隔离主机]
+uncertainties: [缺少 Sysmon 网络事件上下文, 无法确认连接建立或命令执行结果]
+references: [T1059.001, config/selected_detection_rules.yml, docs/detection_validation.md]

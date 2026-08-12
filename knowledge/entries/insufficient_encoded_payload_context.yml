@@ -1,0 +1,14 @@
+knowledge_id: KB-PS-ENCODED-CONTEXT-LIMIT
+title: 编码载荷上下文不足
+category: evidence_limitation
+summary: 当编码命令已命中但摘要仅保留哈希或载荷已脱敏时，应明确保持未知，不推断具体工具或影响。
+applicable_rule_ids: [SC-PS-001]
+behavior_tags: [encoded_payload_unknown]
+keywords: [encoded payload unknown, payload not available, sha256 length]
+observable_indicators: [encoded_command]
+risk_meaning: 可见性不足提高核验必要性，但不能据此提高到具体行为结论。
+possible_benign_causes: [合法脚本编码传参, 软件部署, 经批准的测试]
+investigation_steps: [在授权取证流程中获取完整命令, 核验脚本来源和工单, 核验父进程与启动账户, 检查相邻时间事件]
+response_considerations: [如确认未经授权，保留完整命令和相关日志证据, 如后续证据支持恶意行为，再评估进一步处置]
+uncertainties: [载荷语义不可见, 无法确认具体工具和执行结果]
+references: [T1059.001, docs/alert_schema.md, docs/risk_scoring.md]

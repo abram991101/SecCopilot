@@ -1,0 +1,1353 @@
+{
+  "scope_statement": "基于Splunk Attack Data测试样本的人工复核标签分布；不是生产环境误报率、规则真实准确率或真实攻击检出率。",
+  "total_alerts": 29,
+  "reviewed_alerts": 29,
+  "validation": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [
+      {
+        "code": "non_utf8_source",
+        "message": "source CSV decoded as gb18030; keep the source unchanged, but prefer UTF-8 for future portable copies"
+      },
+      {
+        "code": "encoding_detection",
+        "message": "strict UTF-8 decoding failed before fallback"
+      }
+    ],
+    "row_count": 29,
+    "unique_alert_id_count": 29,
+    "matches_all_baseline_alerts": true,
+    "reviewed_alert_count": 29,
+    "review_status_distribution": {
+      "preliminary_reviewed": 29
+    },
+    "unreviewed_alert_ids": [],
+    "obvious_contradictions": [],
+    "detected_encoding": "gb18030"
+  },
+  "label_distribution": {
+    "likely_true_positive": {
+      "count": 27,
+      "percentage_of_29": 93.1,
+      "system_risk_levels": {
+        "low": 0,
+        "medium": 22,
+        "high": 2,
+        "critical": 3
+      },
+      "rule_involvement": {
+        "SC-PS-001": 5,
+        "SC-PS-004": 25
+      },
+      "human_severities": {
+        "low": 0,
+        "medium": 3,
+        "high": 19,
+        "critical": 5
+      }
+    },
+    "likely_benign": {
+      "count": 0,
+      "percentage_of_29": 0.0,
+      "system_risk_levels": {
+        "low": 0,
+        "medium": 0,
+        "high": 0,
+        "critical": 0
+      },
+      "rule_involvement": {},
+      "human_severities": {
+        "low": 0,
+        "medium": 0,
+        "high": 0,
+        "critical": 0
+      }
+    },
+    "unclear": {
+      "count": 2,
+      "percentage_of_29": 6.9,
+      "system_risk_levels": {
+        "low": 0,
+        "medium": 0,
+        "high": 2,
+        "critical": 0
+      },
+      "rule_involvement": {
+        "SC-PS-001": 2
+      },
+      "human_severities": {
+        "low": 0,
+        "medium": 2,
+        "high": 0,
+        "critical": 0
+      }
+    }
+  },
+  "human_severity_distribution": {
+    "low": {
+      "count": 0,
+      "percentage_of_29": 0.0
+    },
+    "medium": {
+      "count": 5,
+      "percentage_of_29": 17.24
+    },
+    "high": {
+      "count": 19,
+      "percentage_of_29": 65.52
+    },
+    "critical": {
+      "count": 5,
+      "percentage_of_29": 17.24
+    }
+  },
+  "rule_statistics": {
+    "SC-PS-001": {
+      "alert_count": 7,
+      "label_distribution": {
+        "likely_true_positive": 5,
+        "likely_benign": 0,
+        "unclear": 2
+      },
+      "human_severity_distribution": {
+        "low": 0,
+        "medium": 5,
+        "high": 2,
+        "critical": 0
+      },
+      "system_risk_level_distribution": {
+        "low": 0,
+        "medium": 0,
+        "high": 4,
+        "critical": 3
+      },
+      "average_system_score": 62.29,
+      "common_indicators": [
+        {
+          "value": "from_base64_string",
+          "count": 3
+        },
+        {
+          "value": "iex",
+          "count": 3
+        },
+        {
+          "value": "encoded_command_short",
+          "count": 2
+        },
+        {
+          "value": "encoded_command",
+          "count": 2
+        }
+      ],
+      "common_parent_processes": [
+        {
+          "value": "powershell.exe",
+          "count": 5
+        },
+        {
+          "value": "wmiprvse.exe",
+          "count": 2
+        }
+      ],
+      "common_review_findings": [
+        {
+          "value": "atomic_marker_encoded_iex",
+          "count": 3
+        },
+        {
+          "value": "encoded_payload_unknown",
+          "count": 2
+        },
+        {
+          "value": "wmi_encoded_execution",
+          "count": 2
+        }
+      ],
+      "main_uncertainty": "编码载荷不可见时难以区分授权自动化与攻击；WMI父进程和已知载荷会明显改变人工严重度。"
+    },
+    "SC-PS-004": {
+      "alert_count": 25,
+      "label_distribution": {
+        "likely_true_positive": 25,
+        "likely_benign": 0,
+        "unclear": 0
+      },
+      "human_severity_distribution": {
+        "low": 0,
+        "medium": 3,
+        "high": 17,
+        "critical": 5
+      },
+      "system_risk_level_distribution": {
+        "low": 0,
+        "medium": 22,
+        "high": 0,
+        "critical": 3
+      },
+      "average_system_score": 50.32,
+      "common_indicators": [
+        {
+          "value": "iex",
+          "count": 24
+        },
+        {
+          "value": "web_client",
+          "count": 13
+        },
+        {
+          "value": "download_string",
+          "count": 9
+        },
+        {
+          "value": "download_file",
+          "count": 4
+        },
+        {
+          "value": "from_base64_string",
+          "count": 3
+        },
+        {
+          "value": "invoke_expression",
+          "count": 1
+        }
+      ],
+      "common_parent_processes": [
+        {
+          "value": "powershell.exe",
+          "count": 16
+        },
+        {
+          "value": "cmd.exe",
+          "count": 9
+        }
+      ],
+      "common_review_findings": [
+        {
+          "value": "webclient_download_execute",
+          "count": 4
+        },
+        {
+          "value": "credential_dump_mimikatz",
+          "count": 3
+        },
+        {
+          "value": "domain_recon_sharphound",
+          "count": 3
+        },
+        {
+          "value": "registry_script_execution",
+          "count": 3
+        },
+        {
+          "value": "app_path_bypass",
+          "count": 3
+        },
+        {
+          "value": "server_xml_http_download_execute",
+          "count": 3
+        },
+        {
+          "value": "atomic_marker_encoded_iex",
+          "count": 3
+        },
+        {
+          "value": "reverse_shell_channel",
+          "count": 2
+        },
+        {
+          "value": "ntfs_alternate_data_stream",
+          "count": 1
+        }
+      ],
+      "main_uncertainty": "当前规则不区分Mimikatz、SharpHound、反向Shell、marker载荷或授权运维，摘要截断也会限制最终影响判断。"
+    }
+  },
+  "risk_alignment": {
+    "aligned_count": 2,
+    "system_higher_count": 5,
+    "system_lower_count": 22,
+    "difference_over_one_level_count": 8,
+    "system_risk_level_by_human_severity": {
+      "medium": {
+        "low": 0,
+        "medium": 0,
+        "high": 17,
+        "critical": 5
+      },
+      "high": {
+        "low": 0,
+        "medium": 2,
+        "high": 2,
+        "critical": 0
+      },
+      "critical": {
+        "low": 0,
+        "medium": 3,
+        "high": 0,
+        "critical": 0
+      }
+    },
+    "system_score_by_human_severity": {
+      "45": {
+        "low": 0,
+        "medium": 0,
+        "high": 7,
+        "critical": 2
+      },
+      "49": {
+        "low": 0,
+        "medium": 0,
+        "high": 10,
+        "critical": 3
+      },
+      "55": {
+        "low": 0,
+        "medium": 2,
+        "high": 2,
+        "critical": 0
+      },
+      "72": {
+        "low": 0,
+        "medium": 3,
+        "high": 0,
+        "critical": 0
+      }
+    },
+    "system_risk_level_by_human_label": {
+      "medium": {
+        "likely_true_positive": 22,
+        "likely_benign": 0,
+        "unclear": 0
+      },
+      "high": {
+        "likely_true_positive": 2,
+        "likely_benign": 0,
+        "unclear": 2
+      },
+      "critical": {
+        "likely_true_positive": 3,
+        "likely_benign": 0,
+        "unclear": 0
+      }
+    },
+    "comparisons": [
+      {
+        "alert_id": "d47124c1-eb42-53b0-b2c8-fcee663bc812",
+        "source_record_index": 1120,
+        "matched_rule_ids": [
+          "SC-PS-004"
+        ],
+        "system_risk_score": 49,
+        "system_risk_level": "medium",
+        "human_label": "likely_true_positive",
+        "human_severity": "critical",
+        "severity_difference": -2,
+        "alignment_result": "system_lower",
+        "difference_reason": "系统只识别下载/内存执行，人工根据Mimikatz凭据转储语义上调。"
+      },
+      {
+        "alert_id": "fdec0a5a-a3d4-528f-ab3a-d4c30ff9f69b",
+        "source_record_index": 1189,
+        "matched_rule_ids": [
+          "SC-PS-004"
+        ],
+        "system_risk_score": 49,
+        "system_risk_level": "medium",
+        "human_label": "likely_true_positive",
+        "human_severity": "high",
+        "severity_difference": -1,
+        "alignment_result": "system_lower",
+        "difference_reason": "系统只识别下载/内存执行，人工根据SharpHound域侦察语义上调。"
+      },
+      {
+        "alert_id": "f0127862-f558-5f74-9901-0490ec45687b",
+        "source_record_index": 1230,
+        "matched_rule_ids": [
+          "SC-PS-004"
+        ],
+        "system_risk_score": 49,
+        "system_risk_level": "medium",
+        "human_label": "likely_true_positive",
+        "human_severity": "high",
+        "severity_difference": -1,
+        "alignment_result": "system_lower",
+        "difference_reason": "系统只使用规则与指标计分，人工根据载荷语义或额外上下文上调。"
+      },
+      {
+        "alert_id": "c28da8cb-da80-5367-8acc-124425a8ef0f",
+        "source_record_index": 1313,
+        "matched_rule_ids": [
+          "SC-PS-004"
+        ],
+        "system_risk_score": 45,
+        "system_risk_level": "medium",
+        "human_label": "likely_true_positive",
+        "human_severity": "high",
+        "severity_difference": -1,
+        "alignment_result": "system_lower",
+        "difference_reason": "系统仅按当前规则计分，人工结合绕过、远程获取或配置变更等复合证据上调。"
+      },
+      {
+        "alert_id": "b4e20ab8-b9d2-5b02-8fc6-01ac827a08b0",
+        "source_record_index": 1391,
+        "matched_rule_ids": [
+          "SC-PS-004"
+        ],
+        "system_risk_score": 49,
+        "system_risk_level": "medium",
+        "human_label": "likely_true_positive",
+        "human_severity": "high",
+        "severity_difference": -1,
+        "alignment_result": "system_lower",
+        "difference_reason": "系统仅按当前规则计分，人工结合绕过、远程获取或配置变更等复合证据上调。"
+      },
+      {
+        "alert_id": "973e28f6-69cc-5dca-8b45-1f492a012ac2",
+        "source_record_index": 1461,
+        "matched_rule_ids": [
+          "SC-PS-004"
+        ],
+        "system_risk_score": 45,
+        "system_risk_level": "medium",
+        "human_label": "likely_true_positive",
+        "human_severity": "high",
+        "severity_difference": -1,
+        "alignment_result": "system_lower",
+        "difference_reason": "系统仅按当前规则计分，人工结合绕过、远程获取或配置变更等复合证据上调。"
+      },
+      {
+        "alert_id": "1420e3f9-5525-50bf-82cc-c51df5f405c0",
+        "source_record_index": 2843,
+        "matched_rule_ids": [
+          "SC-PS-001",
+          "SC-PS-004"
+        ],
+        "system_risk_score": 72,
+        "system_risk_level": "critical",
+        "human_label": "likely_true_positive",
+        "human_severity": "medium",
+        "severity_difference": 2,
+        "alignment_result": "system_higher",
+        "difference_reason": "系统按编码与IEX双规则叠加升至critical，人工根据已知Atomic Red Team marker低影响载荷下调。"
+      },
+      {
+        "alert_id": "987e683b-c638-5705-af51-a9d533a33d8e",
+        "source_record_index": 3186,
+        "matched_rule_ids": [
+          "SC-PS-004"
+        ],
+        "system_risk_score": 45,
+        "system_risk_level": "medium",
+        "human_label": "likely_true_positive",
+        "human_severity": "high",
+        "severity_difference": -1,
+        "alignment_result": "system_lower",
+        "difference_reason": "系统只使用规则与指标计分，人工根据载荷语义或额外上下文上调。"
+      },
+      {
+        "alert_id": "23bd0bc7-de84-5ec8-9602-2bbb965c582e",
+        "source_record_index": 4425,
+        "matched_rule_ids": [
+          "SC-PS-001"
+        ],
+        "system_risk_score": 55,
+        "system_risk_level": "high",
+        "human_label": "unclear",
+        "human_severity": "medium",
+        "severity_difference": 1,
+        "alignment_result": "system_higher",
+        "difference_reason": "系统将编码命令定为high，人工因载荷不可见且缺少补充影响证据保留为medium/unclear。"
+      },
+      {
+        "alert_id": "09b62737-05ba-50f2-b3e0-633399ea28cb",
+        "source_record_index": 4590,
+        "matched_rule_ids": [
+          "SC-PS-001"
+        ],
+        "system_risk_score": 55,
+        "system_risk_level": "high",
+        "human_label": "unclear",
+        "human_severity": "medium",
+        "severity_difference": 1,
+        "alignment_result": "system_higher",
+        "difference_reason": "系统将编码命令定为high，人工因载荷不可见且缺少补充影响证据保留为medium/unclear。"
+      },
+      {
+        "alert_id": "d41c6001-5d02-5ad6-b064-382f23828e09",
+        "source_record_index": 5570,
+        "matched_rule_ids": [
+          "SC-PS-001"
+        ],
+        "system_risk_score": 55,
+        "system_risk_level": "high",
+        "human_label": "likely_true_positive",
+        "human_severity": "high",
+        "severity_difference": 0,
+        "alignment_result": "aligned",
+        "difference_reason": "系统风险等级与人工严重度一致。"
+      },
+      {
+        "alert_id": "fcd48284-7295-5d23-87f0-0a8c05f8cf3c",
+        "source_record_index": 7007,
+        "matched_rule_ids": [
+          "SC-PS-001"
+        ],
+        "system_risk_score": 55,
+        "system_risk_level": "high",
+        "human_label": "likely_true_positive",
+        "human_severity": "high",
+        "severity_difference": 0,
+        "alignment_result": "aligned",
+        "difference_reason": "系统风险等级与人工严重度一致。"
+      },
+      {
+        "alert_id": "c8864711-2627-5f57-badc-fd796850b189",
+        "source_record_index": 13011,
+        "matched_rule_ids": [
+          "SC-PS-004"
+        ],
+        "system_risk_score": 49,
+        "system_risk_level": "medium",
+        "human_label": "likely_true_positive",
+        "human_severity": "critical",
+        "severity_difference": -2,
+        "alignment_result": "system_lower",
+        "difference_reason": "系统只识别下载/内存执行，人工根据Mimikatz凭据转储语义上调。"
+      },
+      {
+        "alert_id": "ebac77f0-153e-5cc2-988b-e87d8116b152",
+        "source_record_index": 13205,
+        "matched_rule_ids": [
+          "SC-PS-004"
+        ],
+        "system_risk_score": 49,
+        "system_risk_level": "medium",
+        "human_label": "likely_true_positive",
+        "human_severity": "high",
+        "severity_difference": -1,
+        "alignment_result": "system_lower",
+        "difference_reason": "系统只识别下载/内存执行，人工根据SharpHound域侦察语义上调。"
+      },
+      {
+        "alert_id": "ee3212a6-f896-539d-be35-b890e51d884d",
+        "source_record_index": 13239,
+        "matched_rule_ids": [
+          "SC-PS-004"
+        ],
+        "system_risk_score": 49,
+        "system_risk_level": "medium",
+        "human_label": "likely_true_positive",
+        "human_severity": "high",
+        "severity_difference": -1,
+        "alignment_result": "system_lower",
+        "difference_reason": "系统只使用规则与指标计分，人工根据载荷语义或额外上下文上调。"
+      },
+      {
+        "alert_id": "6f183487-cf09-5514-b392-0c61aa2d7dd1",
+        "source_record_index": 13276,
+        "matched_rule_ids": [
+          "SC-PS-004"
+        ],
+        "system_risk_score": 45,
+        "system_risk_level": "medium",
+        "human_label": "likely_true_positive",
+        "human_severity": "high",
+        "severity_difference": -1,
+        "alignment_result": "system_lower",
+        "difference_reason": "系统仅按当前规则计分，人工结合绕过、远程获取或配置变更等复合证据上调。"
+      },
+      {
+        "alert_id": "d268d7e3-5ca1-5a3d-bcf0-79750858b13a",
+        "source_record_index": 13391,
+        "matched_rule_ids": [
+          "SC-PS-004"
+        ],
+        "system_risk_score": 49,
+        "system_risk_level": "medium",
+        "human_label": "likely_true_positive",
+        "human_severity": "high",
+        "severity_difference": -1,
+        "alignment_result": "system_lower",
+        "difference_reason": "系统仅按当前规则计分，人工结合绕过、远程获取或配置变更等复合证据上调。"
+      },
+      {
+        "alert_id": "d7fb8c56-d78a-5c98-a1fa-449679851737",
+        "source_record_index": 13435,
+        "matched_rule_ids": [
+          "SC-PS-004"
+        ],
+        "system_risk_score": 45,
+        "system_risk_level": "medium",
+        "human_label": "likely_true_positive",
+        "human_severity": "high",
+        "severity_difference": -1,
+        "alignment_result": "system_lower",
+        "difference_reason": "系统仅按当前规则计分，人工结合绕过、远程获取或配置变更等复合证据上调。"
+      },
+      {
+        "alert_id": "281935a0-4267-57a2-ba2d-0209b23930ca",
+        "source_record_index": 15665,
+        "matched_rule_ids": [
+          "SC-PS-001",
+          "SC-PS-004"
+        ],
+        "system_risk_score": 72,
+        "system_risk_level": "critical",
+        "human_label": "likely_true_positive",
+        "human_severity": "medium",
+        "severity_difference": 2,
+        "alignment_result": "system_higher",
+        "difference_reason": "系统按编码与IEX双规则叠加升至critical，人工根据已知Atomic Red Team marker低影响载荷下调。"
+      },
+      {
+        "alert_id": "40578888-26d7-512a-8c4e-2cd423af13d5",
+        "source_record_index": 16530,
+        "matched_rule_ids": [
+          "SC-PS-004"
+        ],
+        "system_risk_score": 45,
+        "system_risk_level": "medium",
+        "human_label": "likely_true_positive",
+        "human_severity": "critical",
+        "severity_difference": -2,
+        "alignment_result": "system_lower",
+        "difference_reason": "系统未对TCPClient交互式Shell上下文加权，人工按命令通道行为上调。"
+      },
+      {
+        "alert_id": "873b6836-3031-53d0-a589-50106eac1891",
+        "source_record_index": 16552,
+        "matched_rule_ids": [
+          "SC-PS-004"
+        ],
+        "system_risk_score": 45,
+        "system_risk_level": "medium",
+        "human_label": "likely_true_positive",
+        "human_severity": "critical",
+        "severity_difference": -2,
+        "alignment_result": "system_lower",
+        "difference_reason": "系统未对TCPClient交互式Shell上下文加权，人工按命令通道行为上调。"
+      },
+      {
+        "alert_id": "879cd8bf-1c90-56e6-8b33-fab3dbbbfd74",
+        "source_record_index": 17353,
+        "matched_rule_ids": [
+          "SC-PS-004"
+        ],
+        "system_risk_score": 49,
+        "system_risk_level": "medium",
+        "human_label": "likely_true_positive",
+        "human_severity": "high",
+        "severity_difference": -1,
+        "alignment_result": "system_lower",
+        "difference_reason": "系统只使用规则与指标计分，人工根据载荷语义或额外上下文上调。"
+      },
+      {
+        "alert_id": "0e4a8f54-23a1-54a5-b87f-d1a773b45328",
+        "source_record_index": 20146,
+        "matched_rule_ids": [
+          "SC-PS-004"
+        ],
+        "system_risk_score": 49,
+        "system_risk_level": "medium",
+        "human_label": "likely_true_positive",
+        "human_severity": "critical",
+        "severity_difference": -2,
+        "alignment_result": "system_lower",
+        "difference_reason": "系统只识别下载/内存执行，人工根据Mimikatz凭据转储语义上调。"
+      },
+      {
+        "alert_id": "0142b3fe-a24b-59ee-a021-152287580d44",
+        "source_record_index": 20204,
+        "matched_rule_ids": [
+          "SC-PS-004"
+        ],
+        "system_risk_score": 49,
+        "system_risk_level": "medium",
+        "human_label": "likely_true_positive",
+        "human_severity": "high",
+        "severity_difference": -1,
+        "alignment_result": "system_lower",
+        "difference_reason": "系统只识别下载/内存执行，人工根据SharpHound域侦察语义上调。"
+      },
+      {
+        "alert_id": "4b363d2b-73da-5965-a879-43ed2701cb32",
+        "source_record_index": 20247,
+        "matched_rule_ids": [
+          "SC-PS-004"
+        ],
+        "system_risk_score": 49,
+        "system_risk_level": "medium",
+        "human_label": "likely_true_positive",
+        "human_severity": "high",
+        "severity_difference": -1,
+        "alignment_result": "system_lower",
+        "difference_reason": "系统只使用规则与指标计分，人工根据载荷语义或额外上下文上调。"
+      },
+      {
+        "alert_id": "712b05f7-97f7-5129-ab5f-125094ce3222",
+        "source_record_index": 20275,
+        "matched_rule_ids": [
+          "SC-PS-004"
+        ],
+        "system_risk_score": 45,
+        "system_risk_level": "medium",
+        "human_label": "likely_true_positive",
+        "human_severity": "high",
+        "severity_difference": -1,
+        "alignment_result": "system_lower",
+        "difference_reason": "系统仅按当前规则计分，人工结合绕过、远程获取或配置变更等复合证据上调。"
+      },
+      {
+        "alert_id": "028ff926-e65d-5f88-b80d-56cf1d24a495",
+        "source_record_index": 20424,
+        "matched_rule_ids": [
+          "SC-PS-004"
+        ],
+        "system_risk_score": 45,
+        "system_risk_level": "medium",
+        "human_label": "likely_true_positive",
+        "human_severity": "high",
+        "severity_difference": -1,
+        "alignment_result": "system_lower",
+        "difference_reason": "系统仅按当前规则计分，人工结合绕过、远程获取或配置变更等复合证据上调。"
+      },
+      {
+        "alert_id": "4ca8c235-6e71-57ad-9285-7365590a6486",
+        "source_record_index": 20467,
+        "matched_rule_ids": [
+          "SC-PS-004"
+        ],
+        "system_risk_score": 49,
+        "system_risk_level": "medium",
+        "human_label": "likely_true_positive",
+        "human_severity": "high",
+        "severity_difference": -1,
+        "alignment_result": "system_lower",
+        "difference_reason": "系统仅按当前规则计分，人工结合绕过、远程获取或配置变更等复合证据上调。"
+      },
+      {
+        "alert_id": "42df6a5f-024d-5dfc-8538-42dec6161b25",
+        "source_record_index": 21220,
+        "matched_rule_ids": [
+          "SC-PS-001",
+          "SC-PS-004"
+        ],
+        "system_risk_score": 72,
+        "system_risk_level": "critical",
+        "human_label": "likely_true_positive",
+        "human_severity": "medium",
+        "severity_difference": 2,
+        "alignment_result": "system_higher",
+        "difference_reason": "系统按编码与IEX双规则叠加升至critical，人工根据已知Atomic Red Team marker低影响载荷下调。"
+      }
+    ]
+  },
+  "multi_rule_analysis": {
+    "alert_count": 3,
+    "details": [
+      {
+        "alert_id": "1420e3f9-5525-50bf-82cc-c51df5f405c0",
+        "source_record_index": 2843,
+        "system_risk_score": 72,
+        "system_risk_level": "critical",
+        "human_label": "likely_true_positive",
+        "human_severity": "medium",
+        "review_finding": "atomic_marker_encoded_iex"
+      },
+      {
+        "alert_id": "281935a0-4267-57a2-ba2d-0209b23930ca",
+        "source_record_index": 15665,
+        "system_risk_score": 72,
+        "system_risk_level": "critical",
+        "human_label": "likely_true_positive",
+        "human_severity": "medium",
+        "review_finding": "atomic_marker_encoded_iex"
+      },
+      {
+        "alert_id": "42df6a5f-024d-5dfc-8538-42dec6161b25",
+        "source_record_index": 21220,
+        "system_risk_score": 72,
+        "system_risk_level": "critical",
+        "human_label": "likely_true_positive",
+        "human_severity": "medium",
+        "review_finding": "atomic_marker_encoded_iex"
+      }
+    ],
+    "supports_unconditional_15_point_bonus": false,
+    "assessment": "All multi-rule alerts were manually rated medium because the visible payload was a low-impact Atomic Red Team marker; the data does not support an unconditional +15 bonus, although it supports preserving both rule matches."
+  },
+  "similarity_analysis": {
+    "exact_command_hash_group_count": 7,
+    "exact_command_hash_groups": [
+      {
+        "group_id": "command_hash_95a493a7cf21",
+        "group_type": "exact_command_hash",
+        "alert_count": 4,
+        "alert_ids": [
+          "f0127862-f558-5f74-9901-0490ec45687b",
+          "ee3212a6-f896-539d-be35-b890e51d884d",
+          "879cd8bf-1c90-56e6-8b33-fab3dbbbfd74",
+          "4b363d2b-73da-5965-a879-43ed2701cb32"
+        ],
+        "source_record_indexes": [
+          1230,
+          13239,
+          17353,
+          20247
+        ],
+        "computers": [
+          "win-dc-228.attackrange.local",
+          "win-dc-974.attackrange.local"
+        ],
+        "first_alert_time": "2021-03-01T22:53:33.190884+00:00",
+        "last_alert_time": "2021-03-04T14:07:58.650948+00:00",
+        "rule_combinations": [
+          "SC-PS-004"
+        ],
+        "indicator_combinations": [
+          "download_file;iex;web_client"
+        ],
+        "same_atomic_test_assessment": "同一Atomic Red Team数据集中的相同或高度相似行为；源字段未提供Atomic测试ID，不能确认具体测试编号。",
+        "retention_recommendation": "保留为独立告警：记录索引、时间或主机不同，便于审计和回归验证。",
+        "clustering_recommendation": "后续可增加只读告警聚类视图，但不应删除或改写原告警。"
+      },
+      {
+        "group_id": "command_hash_05129a9bc9c5",
+        "group_type": "exact_command_hash",
+        "alert_count": 3,
+        "alert_ids": [
+          "fdec0a5a-a3d4-528f-ab3a-d4c30ff9f69b",
+          "ebac77f0-153e-5cc2-988b-e87d8116b152",
+          "0142b3fe-a24b-59ee-a021-152287580d44"
+        ],
+        "source_record_indexes": [
+          1189,
+          13205,
+          20204
+        ],
+        "computers": [
+          "win-dc-228.attackrange.local",
+          "win-dc-974.attackrange.local"
+        ],
+        "first_alert_time": "2021-03-01T22:53:27.638275+00:00",
+        "last_alert_time": "2021-03-04T14:07:53.211237+00:00",
+        "rule_combinations": [
+          "SC-PS-004"
+        ],
+        "indicator_combinations": [
+          "download_string;iex;web_client"
+        ],
+        "same_atomic_test_assessment": "同一Atomic Red Team数据集中的相同或高度相似行为；源字段未提供Atomic测试ID，不能确认具体测试编号。",
+        "retention_recommendation": "保留为独立告警：记录索引、时间或主机不同，便于审计和回归验证。",
+        "clustering_recommendation": "后续可增加只读告警聚类视图，但不应删除或改写原告警。"
+      },
+      {
+        "group_id": "command_hash_9f72fed5ab52",
+        "group_type": "exact_command_hash",
+        "alert_count": 3,
+        "alert_ids": [
+          "b4e20ab8-b9d2-5b02-8fc6-01ac827a08b0",
+          "d268d7e3-5ca1-5a3d-bcf0-79750858b13a",
+          "4ca8c235-6e71-57ad-9285-7365590a6486"
+        ],
+        "source_record_indexes": [
+          1391,
+          13391,
+          20467
+        ],
+        "computers": [
+          "win-dc-228.attackrange.local",
+          "win-dc-974.attackrange.local"
+        ],
+        "first_alert_time": "2021-03-01T22:53:37.628141+00:00",
+        "last_alert_time": "2021-03-04T14:08:02.199520+00:00",
+        "rule_combinations": [
+          "SC-PS-004"
+        ],
+        "indicator_combinations": [
+          "download_string;iex;web_client"
+        ],
+        "same_atomic_test_assessment": "同一Atomic Red Team数据集中的相同或高度相似行为；源字段未提供Atomic测试ID，不能确认具体测试编号。",
+        "retention_recommendation": "保留为独立告警：记录索引、时间或主机不同，便于审计和回归验证。",
+        "clustering_recommendation": "后续可增加只读告警聚类视图，但不应删除或改写原告警。"
+      },
+      {
+        "group_id": "command_hash_a6a779995035",
+        "group_type": "exact_command_hash",
+        "alert_count": 3,
+        "alert_ids": [
+          "1420e3f9-5525-50bf-82cc-c51df5f405c0",
+          "281935a0-4267-57a2-ba2d-0209b23930ca",
+          "42df6a5f-024d-5dfc-8538-42dec6161b25"
+        ],
+        "source_record_indexes": [
+          2843,
+          15665,
+          21220
+        ],
+        "computers": [
+          "win-dc-228.attackrange.local",
+          "win-dc-974.attackrange.local"
+        ],
+        "first_alert_time": "2021-03-01T22:55:40.373540+00:00",
+        "last_alert_time": "2021-03-04T14:10:04.200770+00:00",
+        "rule_combinations": [
+          "SC-PS-001;SC-PS-004"
+        ],
+        "indicator_combinations": [
+          "from_base64_string;iex"
+        ],
+        "same_atomic_test_assessment": "同一Atomic Red Team数据集中的相同或高度相似行为；源字段未提供Atomic测试ID，不能确认具体测试编号。",
+        "retention_recommendation": "保留为独立告警：记录索引、时间或主机不同，便于审计和回归验证。",
+        "clustering_recommendation": "后续可增加只读告警聚类视图，但不应删除或改写原告警。"
+      },
+      {
+        "group_id": "command_hash_c0f29a4f2631",
+        "group_type": "exact_command_hash",
+        "alert_count": 3,
+        "alert_ids": [
+          "973e28f6-69cc-5dca-8b45-1f492a012ac2",
+          "d7fb8c56-d78a-5c98-a1fa-449679851737",
+          "028ff926-e65d-5f88-b80d-56cf1d24a495"
+        ],
+        "source_record_indexes": [
+          1461,
+          13435,
+          20424
+        ],
+        "computers": [
+          "win-dc-228.attackrange.local",
+          "win-dc-974.attackrange.local"
+        ],
+        "first_alert_time": "2021-03-01T22:53:38.227994+00:00",
+        "last_alert_time": "2021-03-04T14:08:02.682596+00:00",
+        "rule_combinations": [
+          "SC-PS-004"
+        ],
+        "indicator_combinations": [
+          "iex"
+        ],
+        "same_atomic_test_assessment": "同一Atomic Red Team数据集中的相同或高度相似行为；源字段未提供Atomic测试ID，不能确认具体测试编号。",
+        "retention_recommendation": "保留为独立告警：记录索引、时间或主机不同，便于审计和回归验证。",
+        "clustering_recommendation": "后续可增加只读告警聚类视图，但不应删除或改写原告警。"
+      },
+      {
+        "group_id": "command_hash_d34e3a93a58f",
+        "group_type": "exact_command_hash",
+        "alert_count": 3,
+        "alert_ids": [
+          "d47124c1-eb42-53b0-b2c8-fcee663bc812",
+          "c8864711-2627-5f57-badc-fd796850b189",
+          "0e4a8f54-23a1-54a5-b87f-d1a773b45328"
+        ],
+        "source_record_indexes": [
+          1120,
+          13011,
+          20146
+        ],
+        "computers": [
+          "win-dc-228.attackrange.local",
+          "win-dc-974.attackrange.local"
+        ],
+        "first_alert_time": "2021-03-01T22:53:21.497798+00:00",
+        "last_alert_time": "2021-03-04T14:07:47.406243+00:00",
+        "rule_combinations": [
+          "SC-PS-004"
+        ],
+        "indicator_combinations": [
+          "download_string;iex;web_client"
+        ],
+        "same_atomic_test_assessment": "同一Atomic Red Team数据集中的相同或高度相似行为；源字段未提供Atomic测试ID，不能确认具体测试编号。",
+        "retention_recommendation": "保留为独立告警：记录索引、时间或主机不同，便于审计和回归验证。",
+        "clustering_recommendation": "后续可增加只读告警聚类视图，但不应删除或改写原告警。"
+      },
+      {
+        "group_id": "command_hash_dcd36ab6c787",
+        "group_type": "exact_command_hash",
+        "alert_count": 3,
+        "alert_ids": [
+          "c28da8cb-da80-5367-8acc-124425a8ef0f",
+          "6f183487-cf09-5514-b392-0c61aa2d7dd1",
+          "712b05f7-97f7-5129-ab5f-125094ce3222"
+        ],
+        "source_record_indexes": [
+          1313,
+          13276,
+          20275
+        ],
+        "computers": [
+          "win-dc-228.attackrange.local",
+          "win-dc-974.attackrange.local"
+        ],
+        "first_alert_time": "2021-03-01T22:53:35.217438+00:00",
+        "last_alert_time": "2021-03-04T14:07:59.713395+00:00",
+        "rule_combinations": [
+          "SC-PS-004"
+        ],
+        "indicator_combinations": [
+          "iex"
+        ],
+        "same_atomic_test_assessment": "同一Atomic Red Team数据集中的相同或高度相似行为；源字段未提供Atomic测试ID，不能确认具体测试编号。",
+        "retention_recommendation": "保留为独立告警：记录索引、时间或主机不同，便于审计和回归验证。",
+        "clustering_recommendation": "后续可增加只读告警聚类视图，但不应删除或改写原告警。"
+      }
+    ],
+    "semantic_group_count": 10,
+    "semantic_behavior_groups": [
+      {
+        "group_id": "behavior_webclient_download_execute",
+        "group_type": "semantic_behavior",
+        "alert_count": 4,
+        "alert_ids": [
+          "f0127862-f558-5f74-9901-0490ec45687b",
+          "ee3212a6-f896-539d-be35-b890e51d884d",
+          "879cd8bf-1c90-56e6-8b33-fab3dbbbfd74",
+          "4b363d2b-73da-5965-a879-43ed2701cb32"
+        ],
+        "source_record_indexes": [
+          1230,
+          13239,
+          17353,
+          20247
+        ],
+        "computers": [
+          "win-dc-228.attackrange.local",
+          "win-dc-974.attackrange.local"
+        ],
+        "first_alert_time": "2021-03-01T22:53:33.190884+00:00",
+        "last_alert_time": "2021-03-04T14:07:58.650948+00:00",
+        "rule_combinations": [
+          "SC-PS-004"
+        ],
+        "indicator_combinations": [
+          "download_file;iex;web_client"
+        ],
+        "same_atomic_test_assessment": "同一Atomic Red Team数据集中的相同或高度相似行为；源字段未提供Atomic测试ID，不能确认具体测试编号。",
+        "retention_recommendation": "保留为独立告警：记录索引、时间或主机不同，便于审计和回归验证。",
+        "clustering_recommendation": "后续可增加只读告警聚类视图，但不应删除或改写原告警。",
+        "common_feature": "webclient_download_execute"
+      },
+      {
+        "group_id": "behavior_app_path_bypass",
+        "group_type": "semantic_behavior",
+        "alert_count": 3,
+        "alert_ids": [
+          "b4e20ab8-b9d2-5b02-8fc6-01ac827a08b0",
+          "d268d7e3-5ca1-5a3d-bcf0-79750858b13a",
+          "4ca8c235-6e71-57ad-9285-7365590a6486"
+        ],
+        "source_record_indexes": [
+          1391,
+          13391,
+          20467
+        ],
+        "computers": [
+          "win-dc-228.attackrange.local",
+          "win-dc-974.attackrange.local"
+        ],
+        "first_alert_time": "2021-03-01T22:53:37.628141+00:00",
+        "last_alert_time": "2021-03-04T14:08:02.199520+00:00",
+        "rule_combinations": [
+          "SC-PS-004"
+        ],
+        "indicator_combinations": [
+          "download_string;iex;web_client"
+        ],
+        "same_atomic_test_assessment": "同一Atomic Red Team数据集中的相同或高度相似行为；源字段未提供Atomic测试ID，不能确认具体测试编号。",
+        "retention_recommendation": "保留为独立告警：记录索引、时间或主机不同，便于审计和回归验证。",
+        "clustering_recommendation": "后续可增加只读告警聚类视图，但不应删除或改写原告警。",
+        "common_feature": "app_path_bypass"
+      },
+      {
+        "group_id": "behavior_atomic_marker_encoded_iex",
+        "group_type": "semantic_behavior",
+        "alert_count": 3,
+        "alert_ids": [
+          "1420e3f9-5525-50bf-82cc-c51df5f405c0",
+          "281935a0-4267-57a2-ba2d-0209b23930ca",
+          "42df6a5f-024d-5dfc-8538-42dec6161b25"
+        ],
+        "source_record_indexes": [
+          2843,
+          15665,
+          21220
+        ],
+        "computers": [
+          "win-dc-228.attackrange.local",
+          "win-dc-974.attackrange.local"
+        ],
+        "first_alert_time": "2021-03-01T22:55:40.373540+00:00",
+        "last_alert_time": "2021-03-04T14:10:04.200770+00:00",
+        "rule_combinations": [
+          "SC-PS-001;SC-PS-004"
+        ],
+        "indicator_combinations": [
+          "from_base64_string;iex"
+        ],
+        "same_atomic_test_assessment": "同一Atomic Red Team数据集中的相同或高度相似行为；源字段未提供Atomic测试ID，不能确认具体测试编号。",
+        "retention_recommendation": "保留为独立告警：记录索引、时间或主机不同，便于审计和回归验证。",
+        "clustering_recommendation": "后续可增加只读告警聚类视图，但不应删除或改写原告警。",
+        "common_feature": "atomic_marker_encoded_iex"
+      },
+      {
+        "group_id": "behavior_credential_dump_mimikatz",
+        "group_type": "semantic_behavior",
+        "alert_count": 3,
+        "alert_ids": [
+          "d47124c1-eb42-53b0-b2c8-fcee663bc812",
+          "c8864711-2627-5f57-badc-fd796850b189",
+          "0e4a8f54-23a1-54a5-b87f-d1a773b45328"
+        ],
+        "source_record_indexes": [
+          1120,
+          13011,
+          20146
+        ],
+        "computers": [
+          "win-dc-228.attackrange.local",
+          "win-dc-974.attackrange.local"
+        ],
+        "first_alert_time": "2021-03-01T22:53:21.497798+00:00",
+        "last_alert_time": "2021-03-04T14:07:47.406243+00:00",
+        "rule_combinations": [
+          "SC-PS-004"
+        ],
+        "indicator_combinations": [
+          "download_string;iex;web_client"
+        ],
+        "same_atomic_test_assessment": "同一Atomic Red Team数据集中的相同或高度相似行为；源字段未提供Atomic测试ID，不能确认具体测试编号。",
+        "retention_recommendation": "保留为独立告警：记录索引、时间或主机不同，便于审计和回归验证。",
+        "clustering_recommendation": "后续可增加只读告警聚类视图，但不应删除或改写原告警。",
+        "common_feature": "credential_dump_mimikatz"
+      },
+      {
+        "group_id": "behavior_domain_recon_sharphound",
+        "group_type": "semantic_behavior",
+        "alert_count": 3,
+        "alert_ids": [
+          "fdec0a5a-a3d4-528f-ab3a-d4c30ff9f69b",
+          "ebac77f0-153e-5cc2-988b-e87d8116b152",
+          "0142b3fe-a24b-59ee-a021-152287580d44"
+        ],
+        "source_record_indexes": [
+          1189,
+          13205,
+          20204
+        ],
+        "computers": [
+          "win-dc-228.attackrange.local",
+          "win-dc-974.attackrange.local"
+        ],
+        "first_alert_time": "2021-03-01T22:53:27.638275+00:00",
+        "last_alert_time": "2021-03-04T14:07:53.211237+00:00",
+        "rule_combinations": [
+          "SC-PS-004"
+        ],
+        "indicator_combinations": [
+          "download_string;iex;web_client"
+        ],
+        "same_atomic_test_assessment": "同一Atomic Red Team数据集中的相同或高度相似行为；源字段未提供Atomic测试ID，不能确认具体测试编号。",
+        "retention_recommendation": "保留为独立告警：记录索引、时间或主机不同，便于审计和回归验证。",
+        "clustering_recommendation": "后续可增加只读告警聚类视图，但不应删除或改写原告警。",
+        "common_feature": "domain_recon_sharphound"
+      },
+      {
+        "group_id": "behavior_registry_script_execution",
+        "group_type": "semantic_behavior",
+        "alert_count": 3,
+        "alert_ids": [
+          "c28da8cb-da80-5367-8acc-124425a8ef0f",
+          "6f183487-cf09-5514-b392-0c61aa2d7dd1",
+          "712b05f7-97f7-5129-ab5f-125094ce3222"
+        ],
+        "source_record_indexes": [
+          1313,
+          13276,
+          20275
+        ],
+        "computers": [
+          "win-dc-228.attackrange.local",
+          "win-dc-974.attackrange.local"
+        ],
+        "first_alert_time": "2021-03-01T22:53:35.217438+00:00",
+        "last_alert_time": "2021-03-04T14:07:59.713395+00:00",
+        "rule_combinations": [
+          "SC-PS-004"
+        ],
+        "indicator_combinations": [
+          "iex"
+        ],
+        "same_atomic_test_assessment": "同一Atomic Red Team数据集中的相同或高度相似行为；源字段未提供Atomic测试ID，不能确认具体测试编号。",
+        "retention_recommendation": "保留为独立告警：记录索引、时间或主机不同，便于审计和回归验证。",
+        "clustering_recommendation": "后续可增加只读告警聚类视图，但不应删除或改写原告警。",
+        "common_feature": "registry_script_execution"
+      },
+      {
+        "group_id": "behavior_server_xml_http_download_execute",
+        "group_type": "semantic_behavior",
+        "alert_count": 3,
+        "alert_ids": [
+          "973e28f6-69cc-5dca-8b45-1f492a012ac2",
+          "d7fb8c56-d78a-5c98-a1fa-449679851737",
+          "028ff926-e65d-5f88-b80d-56cf1d24a495"
+        ],
+        "source_record_indexes": [
+          1461,
+          13435,
+          20424
+        ],
+        "computers": [
+          "win-dc-228.attackrange.local",
+          "win-dc-974.attackrange.local"
+        ],
+        "first_alert_time": "2021-03-01T22:53:38.227994+00:00",
+        "last_alert_time": "2021-03-04T14:08:02.682596+00:00",
+        "rule_combinations": [
+          "SC-PS-004"
+        ],
+        "indicator_combinations": [
+          "iex"
+        ],
+        "same_atomic_test_assessment": "同一Atomic Red Team数据集中的相同或高度相似行为；源字段未提供Atomic测试ID，不能确认具体测试编号。",
+        "retention_recommendation": "保留为独立告警：记录索引、时间或主机不同，便于审计和回归验证。",
+        "clustering_recommendation": "后续可增加只读告警聚类视图，但不应删除或改写原告警。",
+        "common_feature": "server_xml_http_download_execute"
+      },
+      {
+        "group_id": "behavior_encoded_payload_unknown",
+        "group_type": "semantic_behavior",
+        "alert_count": 2,
+        "alert_ids": [
+          "23bd0bc7-de84-5ec8-9602-2bbb965c582e",
+          "09b62737-05ba-50f2-b3e0-633399ea28cb"
+        ],
+        "source_record_indexes": [
+          4425,
+          4590
+        ],
+        "computers": [
+          "win-dc-974.attackrange.local"
+        ],
+        "first_alert_time": "2021-03-02T16:52:20.287878+00:00",
+        "last_alert_time": "2021-03-02T16:52:23.509808+00:00",
+        "rule_combinations": [
+          "SC-PS-001"
+        ],
+        "indicator_combinations": [
+          "encoded_command",
+          "encoded_command_short"
+        ],
+        "same_atomic_test_assessment": "同一Atomic Red Team数据集中的相同或高度相似行为；源字段未提供Atomic测试ID，不能确认具体测试编号。",
+        "retention_recommendation": "保留为独立告警：记录索引、时间或主机不同，便于审计和回归验证。",
+        "clustering_recommendation": "后续可增加只读告警聚类视图，但不应删除或改写原告警。",
+        "common_feature": "encoded_payload_unknown"
+      },
+      {
+        "group_id": "behavior_reverse_shell_channel",
+        "group_type": "semantic_behavior",
+        "alert_count": 2,
+        "alert_ids": [
+          "40578888-26d7-512a-8c4e-2cd423af13d5",
+          "873b6836-3031-53d0-a589-50106eac1891"
+        ],
+        "source_record_indexes": [
+          16530,
+          16552
+        ],
+        "computers": [
+          "win-dc-228.attackrange.local"
+        ],
+        "first_alert_time": "2021-03-03T15:27:47.821385+00:00",
+        "last_alert_time": "2021-03-03T15:27:48.058741+00:00",
+        "rule_combinations": [
+          "SC-PS-004"
+        ],
+        "indicator_combinations": [
+          "iex"
+        ],
+        "same_atomic_test_assessment": "同一Atomic Red Team数据集中的相同或高度相似行为；源字段未提供Atomic测试ID，不能确认具体测试编号。",
+        "retention_recommendation": "保留为独立告警：记录索引、时间或主机不同，便于审计和回归验证。",
+        "clustering_recommendation": "后续可增加只读告警聚类视图，但不应删除或改写原告警。",
+        "common_feature": "reverse_shell_channel"
+      },
+      {
+        "group_id": "behavior_wmi_encoded_execution",
+        "group_type": "semantic_behavior",
+        "alert_count": 2,
+        "alert_ids": [
+          "d41c6001-5d02-5ad6-b064-382f23828e09",
+          "fcd48284-7295-5d23-87f0-0a8c05f8cf3c"
+        ],
+        "source_record_indexes": [
+          5570,
+          7007
+        ],
+        "computers": [
+          "win-dc-974.attackrange.local"
+        ],
+        "first_alert_time": "2021-03-02T16:52:51.937418+00:00",
+        "last_alert_time": "2021-03-02T16:52:53.170321+00:00",
+        "rule_combinations": [
+          "SC-PS-001"
+        ],
+        "indicator_combinations": [
+          "encoded_command",
+          "encoded_command_short"
+        ],
+        "same_atomic_test_assessment": "同一Atomic Red Team数据集中的相同或高度相似行为；源字段未提供Atomic测试ID，不能确认具体测试编号。",
+        "retention_recommendation": "保留为独立告警：记录索引、时间或主机不同，便于审计和回归验证。",
+        "clustering_recommendation": "后续可增加只读告警聚类视图，但不应删除或改写原告警。",
+        "common_feature": "wmi_encoded_execution"
+      }
+    ]
+  },
+  "scoring_recommendation": {
+    "retain_scoring_version_1_0_as_frozen_baseline": true,
+    "recommend_immediate_change": false,
+    "recommend_designing_scoring_version_1_1": true,
+    "evidence": {
+      "aligned": 2,
+      "system_higher": 5,
+      "system_lower": 22,
+      "over_one_level": 8,
+      "multi_rule_human_severities": {
+        "medium": 3
+      }
+    },
+    "assessment": {
+      "sc_ps_001_base_55": "部分合理：2条WMI父进程编码执行与人工high一致，但2条载荷未知的纯编码命令被人工评为medium/unclear，说明基础分需要上下文修正。",
+      "sc_ps_004_base_45": "在本测试样本中明显偏低：22条仅命中该规则的告警均被人工评为high或critical；但攻击测试样本不能直接用于推断生产权重。",
+      "multi_rule_bonus_15": "当前3条双规则告警均因已知低影响marker载荷被人工评为medium，不能支持无条件加15。",
+      "indicator_bonus": "当前按数量加分没有造成主要过度提升；问题是指标语义差异未体现，Mimikatz或反向Shell等上下文没有额外权重。",
+      "critical_threshold_70": "当前只有3条marker双规则告警达到critical且人工均为medium，说明阈值与无条件多规则加分组合不理想。"
+    },
+    "candidate_scoring_version_1_1_not_implemented": {
+      "base_scores": {
+        "SC-PS-001": 50,
+        "SC-PS-004": 50
+      },
+      "multi_rule_bonus": 8,
+      "additional_indicator_points": 1,
+      "additional_indicator_cap": 5,
+      "critical_threshold": 75,
+      "context_adjustments_to_evaluate": {
+        "unknown_encoded_payload_without_context": -10,
+        "wmi_parent_or_remote_execution_context": 10,
+        "explicit_credential_dump_or_reverse_shell_context": 20,
+        "bypass_registry_or_download_execute_chain": 10,
+        "known_authorized_low_impact_marker": -20
+      },
+      "prerequisite": "先把父进程和载荷语义实现为明确、可测试的确定性上下文字段，并用更多非攻击样本复核；不要仅凭29条攻击测试告警直接升级。"
+    },
+    "before_knowledge_stage": "建议保持1.0作为当前回归基线，先设计结构化上下文字段；可并行设计1.1，但不建议在知识库/上下文能力形成前立即实施。"
+  },
+  "source_review_csv": {
+    "path": "D:\\Codex\\SecCopilot\\data\\review\\v1_alert_review.csv",
+    "sha256_before": "9F3EA8FF01E95A59D81CC46673D8BBC8817EA5B499DA95422CEDF80B79112FD3",
+    "detected_encoding": "gb18030",
+    "sha256_after": "9F3EA8FF01E95A59D81CC46673D8BBC8817EA5B499DA95422CEDF80B79112FD3",
+    "unchanged": true
+  }
+}

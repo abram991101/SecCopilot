@@ -1,0 +1,23 @@
+scoring_version: "1.0"
+maximum_score: 100
+rule_base_scores:
+  SC-PS-001: 55
+  SC-PS-004: 45
+multi_rule_bonus: 15
+indicator_bonus:
+  points_per_additional_indicator: 2
+  maximum_bonus: 10
+risk_levels:
+  low:
+    minimum: 0
+    maximum: 29
+  medium:
+    minimum: 30
+    maximum: 49
+  high:
+    minimum: 50
+    maximum: 69
+  critical:
+    minimum: 70
+    maximum: 100
+interpretation: 风险分数只表示人工处置优先级，不代表攻击成功概率或主机失陷。

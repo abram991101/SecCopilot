@@ -1,0 +1,30 @@
+﻿alert_id,matched_rule_ids,system_risk_score,system_risk_level,human_label,human_severity,severity_difference,alignment_result,difference_reason
+d47124c1-eb42-53b0-b2c8-fcee663bc812,SC-PS-004,49,medium,likely_true_positive,critical,-2,system_lower,系统只识别下载/内存执行，人工根据Mimikatz凭据转储语义上调。
+fdec0a5a-a3d4-528f-ab3a-d4c30ff9f69b,SC-PS-004,49,medium,likely_true_positive,high,-1,system_lower,系统只识别下载/内存执行，人工根据SharpHound域侦察语义上调。
+f0127862-f558-5f74-9901-0490ec45687b,SC-PS-004,49,medium,likely_true_positive,high,-1,system_lower,系统只使用规则与指标计分，人工根据载荷语义或额外上下文上调。
+c28da8cb-da80-5367-8acc-124425a8ef0f,SC-PS-004,45,medium,likely_true_positive,high,-1,system_lower,系统仅按当前规则计分，人工结合绕过、远程获取或配置变更等复合证据上调。
+b4e20ab8-b9d2-5b02-8fc6-01ac827a08b0,SC-PS-004,49,medium,likely_true_positive,high,-1,system_lower,系统仅按当前规则计分，人工结合绕过、远程获取或配置变更等复合证据上调。
+973e28f6-69cc-5dca-8b45-1f492a012ac2,SC-PS-004,45,medium,likely_true_positive,high,-1,system_lower,系统仅按当前规则计分，人工结合绕过、远程获取或配置变更等复合证据上调。
+1420e3f9-5525-50bf-82cc-c51df5f405c0,SC-PS-001;SC-PS-004,72,critical,likely_true_positive,medium,2,system_higher,系统按编码与IEX双规则叠加升至critical，人工根据已知Atomic Red Team marker低影响载荷下调。
+987e683b-c638-5705-af51-a9d533a33d8e,SC-PS-004,45,medium,likely_true_positive,high,-1,system_lower,系统只使用规则与指标计分，人工根据载荷语义或额外上下文上调。
+23bd0bc7-de84-5ec8-9602-2bbb965c582e,SC-PS-001,55,high,unclear,medium,1,system_higher,系统将编码命令定为high，人工因载荷不可见且缺少补充影响证据保留为medium/unclear。
+09b62737-05ba-50f2-b3e0-633399ea28cb,SC-PS-001,55,high,unclear,medium,1,system_higher,系统将编码命令定为high，人工因载荷不可见且缺少补充影响证据保留为medium/unclear。
+d41c6001-5d02-5ad6-b064-382f23828e09,SC-PS-001,55,high,likely_true_positive,high,0,aligned,系统风险等级与人工严重度一致。
+fcd48284-7295-5d23-87f0-0a8c05f8cf3c,SC-PS-001,55,high,likely_true_positive,high,0,aligned,系统风险等级与人工严重度一致。
+c8864711-2627-5f57-badc-fd796850b189,SC-PS-004,49,medium,likely_true_positive,critical,-2,system_lower,系统只识别下载/内存执行，人工根据Mimikatz凭据转储语义上调。
+ebac77f0-153e-5cc2-988b-e87d8116b152,SC-PS-004,49,medium,likely_true_positive,high,-1,system_lower,系统只识别下载/内存执行，人工根据SharpHound域侦察语义上调。
+ee3212a6-f896-539d-be35-b890e51d884d,SC-PS-004,49,medium,likely_true_positive,high,-1,system_lower,系统只使用规则与指标计分，人工根据载荷语义或额外上下文上调。
+6f183487-cf09-5514-b392-0c61aa2d7dd1,SC-PS-004,45,medium,likely_true_positive,high,-1,system_lower,系统仅按当前规则计分，人工结合绕过、远程获取或配置变更等复合证据上调。
+d268d7e3-5ca1-5a3d-bcf0-79750858b13a,SC-PS-004,49,medium,likely_true_positive,high,-1,system_lower,系统仅按当前规则计分，人工结合绕过、远程获取或配置变更等复合证据上调。
+d7fb8c56-d78a-5c98-a1fa-449679851737,SC-PS-004,45,medium,likely_true_positive,high,-1,system_lower,系统仅按当前规则计分，人工结合绕过、远程获取或配置变更等复合证据上调。
+281935a0-4267-57a2-ba2d-0209b23930ca,SC-PS-001;SC-PS-004,72,critical,likely_true_positive,medium,2,system_higher,系统按编码与IEX双规则叠加升至critical，人工根据已知Atomic Red Team marker低影响载荷下调。
+40578888-26d7-512a-8c4e-2cd423af13d5,SC-PS-004,45,medium,likely_true_positive,critical,-2,system_lower,系统未对TCPClient交互式Shell上下文加权，人工按命令通道行为上调。
+873b6836-3031-53d0-a589-50106eac1891,SC-PS-004,45,medium,likely_true_positive,critical,-2,system_lower,系统未对TCPClient交互式Shell上下文加权，人工按命令通道行为上调。
+879cd8bf-1c90-56e6-8b33-fab3dbbbfd74,SC-PS-004,49,medium,likely_true_positive,high,-1,system_lower,系统只使用规则与指标计分，人工根据载荷语义或额外上下文上调。
+0e4a8f54-23a1-54a5-b87f-d1a773b45328,SC-PS-004,49,medium,likely_true_positive,critical,-2,system_lower,系统只识别下载/内存执行，人工根据Mimikatz凭据转储语义上调。
+0142b3fe-a24b-59ee-a021-152287580d44,SC-PS-004,49,medium,likely_true_positive,high,-1,system_lower,系统只识别下载/内存执行，人工根据SharpHound域侦察语义上调。
+4b363d2b-73da-5965-a879-43ed2701cb32,SC-PS-004,49,medium,likely_true_positive,high,-1,system_lower,系统只使用规则与指标计分，人工根据载荷语义或额外上下文上调。
+712b05f7-97f7-5129-ab5f-125094ce3222,SC-PS-004,45,medium,likely_true_positive,high,-1,system_lower,系统仅按当前规则计分，人工结合绕过、远程获取或配置变更等复合证据上调。
+028ff926-e65d-5f88-b80d-56cf1d24a495,SC-PS-004,45,medium,likely_true_positive,high,-1,system_lower,系统仅按当前规则计分，人工结合绕过、远程获取或配置变更等复合证据上调。
+4ca8c235-6e71-57ad-9285-7365590a6486,SC-PS-004,49,medium,likely_true_positive,high,-1,system_lower,系统仅按当前规则计分，人工结合绕过、远程获取或配置变更等复合证据上调。
+42df6a5f-024d-5dfc-8538-42dec6161b25,SC-PS-001;SC-PS-004,72,critical,likely_true_positive,medium,2,system_higher,系统按编码与IEX双规则叠加升至critical，人工根据已知Atomic Red Team marker低影响载荷下调。

@@ -1,0 +1,32 @@
+# Third-party repositories and large raw logs
+third_party/
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local secrets and environment settings
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Editors and operating-system files
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Generated detection output is ignored by default. These six small,
+# validated artifacts are included so the read-only demo works after clone.
+data/processed/*.jsonl
+!data/processed/v1_alerts.jsonl
+!data/processed/v1_scored_alerts.jsonl
+!data/processed/v1_assessments.jsonl
+!data/processed/v1_1_alerts.jsonl
+!data/processed/v1_1_scored_alerts.jsonl
+!data/processed/v1_1_assessments.jsonl

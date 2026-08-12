@@ -1,0 +1,14 @@
+knowledge_id: KB-PS-APP-PATH-BYPASS
+title: 应用路径绕过语义线索
+category: execution_context
+summary: 仅在脱敏证据明确保留应用路径绕过名称或相关语义时标记，需核验具体路径和授权背景。
+applicable_rule_ids: [SC-PS-001, SC-PS-004]
+behavior_tags: [app_path_bypass]
+keywords: [app path bypass, apppath bypass, application path bypass]
+observable_indicators: [app_path_bypass]
+risk_meaning: 绕过语义可能提高调查优先级，但当前规则并不专门检测该行为。
+possible_benign_causes: [安全测试验证, 兼容性测试]
+investigation_steps: [核验脚本来源和授权, 核验父进程与账户, 检查相关文件路径和签名, 检查相邻进程创建事件]
+response_considerations: [如确认未经授权，保留相关路径和脚本证据, 如后续证据支持恶意行为，再考虑限制执行]
+uncertainties: [缺少完整命令和后续行为, 不能从规则命中单独确认绕过发生]
+references: [T1059.001, config/selected_detection_rules.yml, docs/detection_validation.md]

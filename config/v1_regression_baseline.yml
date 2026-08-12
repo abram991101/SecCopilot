@@ -1,0 +1,18 @@
+baseline_version: "1.0"
+description: 固定V1检测数量和scoring_version 1.0风险分布；检查脚本不得自动更新本文件。
+detection:
+  logical_events: 21926
+  event_id_1_events: 406
+  converted_events: 406
+  powershell_processes: 118
+  sc_ps_001_matches: 7
+  sc_ps_004_matches: 25
+  overlapping_matches: 3
+  unique_alerts: 29
+risk_distribution:
+  low_alerts: 0
+  medium_alerts: 22
+  high_alerts: 4
+  critical_alerts: 3
+  minimum_score: 45
+  maximum_score: 72

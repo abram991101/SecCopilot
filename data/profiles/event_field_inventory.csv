@@ -1,0 +1,287 @@
+﻿event_id,event_count,field,data_types,records_present,value_occurrences,nonempty_records,coverage_ratio,nonempty_ratio,redacted_example_values,approximate_unique_values,suitable_for_standardization,suitable_for_detection,may_contain_sensitive_information
+1,406,EventData.CommandLine,"{""string"": 406}",406,406,406,1.0,1.0,"[""[REDACTED:3277b0574f]"", ""[REDACTED:2711c3b4d9]"", ""[REDACTED:8092624f6e]""]",134,True,True,True
+1,406,EventData.Company,"{""string"": 406}",406,406,406,1.0,1.0,"[""Microsoft Corporation"", ""Splunk Inc."", ""Windows (R) Win 7 DDK provider""]",4,False,False,False
+1,406,EventData.CurrentDirectory,"{""string"": 406}",406,406,406,1.0,1.0,"[""C:\\Users\\Administrator\\"", ""C:\\Windows\\system32\\"", ""C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\2\\""]",5,True,False,False
+1,406,EventData.Description,"{""string"": 406}",406,406,406,1.0,1.0,"[""[REDACTED:c353dd5ebc]"", ""[REDACTED:29c38fcbf4]"", ""[REDACTED:98197db863]""]",17,False,False,True
+1,406,EventData.FileVersion,"{""string"": 406}",406,406,406,1.0,1.0,"[""10.0.14393.206 (rs1_release.160915-0644)"", ""10.0.14393.4169 (rs1_release.210107-1130)"", ""8.0.2""]",9,False,False,False
+1,406,EventData.Hashes,"{""string"": 406}",406,406,406,1.0,1.0,"[""[REDACTED:c4934a5131]"", ""[REDACTED:63f0ceed1e]"", ""[REDACTED:73e9cfa68b]""]",17,True,True,True
+1,406,EventData.Image,"{""string"": 406}",406,406,406,1.0,1.0,"[""[REDACTED:53dadc40bb]"", ""[REDACTED:b0b1bafd51]"", ""[REDACTED:66d9d5fc0f]""]",17,True,True,True
+1,406,EventData.IntegrityLevel,"{""string"": 406}",406,406,406,1.0,1.0,"[""High"", ""System""]",2,True,True,False
+1,406,EventData.LogonGuid,"{""guid"": 406}",406,406,406,1.0,1.0,"[""[REDACTED:a7f3dffbbd]"", ""[REDACTED:5dca7ca771]"", ""[REDACTED:c1d68aeb4b]""]",7,False,False,True
+1,406,EventData.LogonId,"{""string"": 406}",406,406,406,1.0,1.0,"[""0x351db1"", ""0x3e7"", ""0x5001929""]",5,False,False,False
+1,406,EventData.OriginalFileName,"{""string"": 406}",406,406,406,1.0,1.0,"[""[REDACTED:c1c5c43c54]"", ""[REDACTED:e031474786]"", ""[REDACTED:7d1e9006ba]""]",17,False,False,True
+1,406,EventData.ParentCommandLine,"{""string"": 406}",406,406,406,1.0,1.0,"[""[REDACTED:350b51250d]"", ""[REDACTED:3d2a91d286]"", ""[REDACTED:566f9d286c]""]",26,True,True,True
+1,406,EventData.ParentImage,"{""string"": 406}",406,406,406,1.0,1.0,"[""[REDACTED:b0b1bafd51]"", ""[REDACTED:61ed4f85c9]"", ""[REDACTED:c904c935a5]""]",7,True,True,True
+1,406,EventData.ParentProcessGuid,"{""guid"": 406}",406,406,406,1.0,1.0,"[""[REDACTED:f47be9aeb4]"", ""[REDACTED:28217cab13]"", ""[REDACTED:195c58b41d]""]",48,True,True,True
+1,406,EventData.ParentProcessId,"{""integer"": 406}",406,406,406,1.0,1.0,"[""5796"", ""588"", ""6484""]",47,True,True,True
+1,406,EventData.ProcessGuid,"{""guid"": 406}",406,406,406,1.0,1.0,"[""[REDACTED:9df5b228bc]"", ""[REDACTED:bf53800851]"", ""[REDACTED:8c52d91ea3]""]",406,True,True,True
+1,406,EventData.ProcessId,"{""integer"": 406}",406,406,406,1.0,1.0,"[""5784"", ""8476"", ""4396""]",367,True,True,True
+1,406,EventData.Product,"{""string"": 406}",406,406,406,1.0,1.0,"[""Microsoft® Windows® Operating System"", ""splunk Application"", ""Splunk Application""]",7,False,False,False
+1,406,EventData.RuleName,"{""string"": 406}",406,406,406,1.0,1.0,"[""-""]",1,False,False,False
+1,406,EventData.TerminalSessionId,"{""integer"": 406}",406,406,406,1.0,1.0,"[""2"", ""0""]",2,False,False,False
+1,406,EventData.User,"{""string"": 406}",406,406,406,1.0,1.0,"[""[REDACTED:6537399ab5]"", ""[REDACTED:08c7070d6a]""]",2,True,True,True
+1,406,EventData.UtcTime,"{""datetime"": 406}",406,406,406,1.0,1.0,"[""2021-03-01 22:52:57.032"", ""2021-03-01 22:53:00.064"", ""2021-03-01 22:53:05.583""]",406,True,True,False
+1,406,System.Channel,"{""string"": 406}",406,406,406,1.0,1.0,"[""Microsoft-Windows-Sysmon/Operational""]",1,True,False,False
+1,406,System.Computer,"{""string"": 406}",406,406,406,1.0,1.0,"[""[REDACTED:71f7fb8e77]"", ""[REDACTED:0c3bc1c35f]"", ""[REDACTED:79936e6ae4]""]",3,True,True,True
+1,406,System.Correlation,{},406,406,0,1.0,0.0,[],0,False,False,False
+1,406,System.EventID,"{""integer"": 406}",406,406,406,1.0,1.0,"[""1""]",1,True,True,False
+1,406,System.EventRecordID,"{""integer"": 406}",406,406,406,1.0,1.0,"[""1694544"", ""1695118"", ""1695295""]",406,False,False,False
+1,406,System.Execution,{},406,406,0,1.0,0.0,[],0,False,False,False
+1,406,System.Execution.@ProcessID,"{""integer"": 406}",406,406,406,1.0,1.0,"[""1936"", ""1764"", ""92""]",3,True,False,True
+1,406,System.Execution.@ThreadID,"{""integer"": 406}",406,406,406,1.0,1.0,"[""3184"", ""3112"", ""2284""]",3,False,False,False
+1,406,System.Keywords,"{""string"": 406}",406,406,406,1.0,1.0,"[""0x8000000000000000""]",1,False,False,False
+1,406,System.Level,"{""integer"": 406}",406,406,406,1.0,1.0,"[""4""]",1,False,False,False
+1,406,System.Opcode,"{""integer"": 406}",406,406,406,1.0,1.0,"[""0""]",1,False,False,False
+1,406,System.Provider,{},406,406,0,1.0,0.0,[],0,False,False,False
+1,406,System.Provider.@Guid,"{""guid"": 406}",406,406,406,1.0,1.0,"[""[REDACTED:259563d761]""]",1,False,False,True
+1,406,System.Provider.@Name,"{""string"": 406}",406,406,406,1.0,1.0,"[""Microsoft-Windows-Sysmon""]",1,True,False,False
+1,406,System.Security,{},406,406,0,1.0,0.0,[],0,False,False,False
+1,406,System.Security.@UserID,"{""string"": 406}",406,406,406,1.0,1.0,"[""[REDACTED:593347bdfc]""]",1,True,False,True
+1,406,System.Task,"{""integer"": 406}",406,406,406,1.0,1.0,"[""1""]",1,False,False,False
+1,406,System.TimeCreated,{},406,406,0,1.0,0.0,[],0,False,False,False
+1,406,System.TimeCreated.@SystemTime,"{""string"": 406}",406,406,406,1.0,1.0,"[""2021-03-01T22:52:57.036632000Z"", ""2021-03-01T22:53:00.070572800Z"", ""2021-03-01T22:53:05.588515700Z""]",406,True,False,False
+1,406,System.Version,"{""integer"": 406}",406,406,406,1.0,1.0,"[""5""]",1,False,False,False
+3,979,EventData.DestinationHostname,"{""string"": 979}",979,979,979,1.0,1.0,"[""[REDACTED:3973e022e9]"", ""[REDACTED:e2e3fca6a3]"", ""[REDACTED:71f7fb8e77]""]",25,True,False,True
+3,979,EventData.DestinationIp,"{""ip_address"": 979}",979,979,979,1.0,1.0,"[""[REDACTED:13711c60df]"", ""[REDACTED:499f045338]"", ""[REDACTED:b6cf5bd608]""]",43,True,True,True
+3,979,EventData.DestinationIsIpv6,"{""boolean"": 979}",979,979,979,1.0,1.0,"[""[REDACTED:fcbcf16590]"", ""[REDACTED:b5bea41b6c]""]",2,False,False,True
+3,979,EventData.DestinationPort,"{""integer"": 979}",979,979,979,1.0,1.0,"[""8000"", ""53"", ""65336""]",161,True,True,False
+3,979,EventData.DestinationPortName,"{""string"": 979}",979,979,979,1.0,1.0,"[""-"", ""domain"", ""https""]",11,False,False,False
+3,979,EventData.Image,"{""string"": 979}",979,979,979,1.0,1.0,"[""[REDACTED:13506f0548]"", ""[REDACTED:d2b89be82f]"", ""[REDACTED:c904c935a5]""]",14,True,True,True
+3,979,EventData.Initiated,"{""boolean"": 979}",979,979,979,1.0,1.0,"[""true"", ""false""]",2,False,False,False
+3,979,EventData.ProcessGuid,"{""guid"": 979}",979,979,979,1.0,1.0,"[""[REDACTED:bf399040d7]"", ""[REDACTED:935537639a]"", ""[REDACTED:195c58b41d]""]",44,True,True,True
+3,979,EventData.ProcessId,"{""integer"": 979}",979,979,979,1.0,1.0,"[""2272"", ""2664"", ""6484""]",54,True,True,True
+3,979,EventData.Protocol,"{""string"": 979}",979,979,979,1.0,1.0,"[""tcp"", ""udp""]",2,False,False,False
+3,979,EventData.RuleName,"{""string"": 979}",979,979,979,1.0,1.0,"[""-""]",1,False,False,False
+3,979,EventData.SourceHostname,"{""string"": 979}",979,979,979,1.0,1.0,"[""[REDACTED:71f7fb8e77]"", ""[REDACTED:3973e022e9]"", ""[REDACTED:0c3bc1c35f]""]",4,False,False,True
+3,979,EventData.SourceIp,"{""ip_address"": 979}",979,979,979,1.0,1.0,"[""[REDACTED:54f6a0f7cd]"", ""[REDACTED:a212da0156]"", ""[REDACTED:b6cf5bd608]""]",10,True,True,True
+3,979,EventData.SourceIsIpv6,"{""boolean"": 979}",979,979,979,1.0,1.0,"[""[REDACTED:fcbcf16590]"", ""[REDACTED:b5bea41b6c]""]",2,False,False,True
+3,979,EventData.SourcePort,"{""integer"": 979}",979,979,979,1.0,1.0,"[""55106"", ""62700"", ""53""]",562,False,False,False
+3,979,EventData.SourcePortName,"{""string"": 979}",979,979,979,1.0,1.0,"[""-"", ""domain"", ""netbios-dgm""]",5,False,False,False
+3,979,EventData.User,"{""string"": 979}",979,979,979,1.0,1.0,"[""[REDACTED:08c7070d6a]"", ""[REDACTED:3973e022e9]"", ""[REDACTED:6537399ab5]""]",5,True,True,True
+3,979,EventData.UtcTime,"{""datetime"": 979}",979,979,979,1.0,1.0,"[""2021-03-01 22:52:41.424"", ""2021-03-01 22:52:41.302"", ""2021-03-01 22:52:41.299""]",878,True,True,False
+3,979,System.Channel,"{""string"": 979}",979,979,979,1.0,1.0,"[""Microsoft-Windows-Sysmon/Operational""]",1,True,False,False
+3,979,System.Computer,"{""string"": 979}",979,979,979,1.0,1.0,"[""[REDACTED:71f7fb8e77]"", ""[REDACTED:0c3bc1c35f]"", ""[REDACTED:79936e6ae4]""]",3,True,True,True
+3,979,System.Correlation,{},979,979,0,1.0,0.0,[],0,False,False,False
+3,979,System.EventID,"{""integer"": 979}",979,979,979,1.0,1.0,"[""3""]",1,True,True,False
+3,979,System.EventRecordID,"{""integer"": 979}",979,979,979,1.0,1.0,"[""1694345"", ""1694344"", ""1694343""]",979,False,False,False
+3,979,System.Execution,{},979,979,0,1.0,0.0,[],0,False,False,False
+3,979,System.Execution.@ProcessID,"{""integer"": 979}",979,979,979,1.0,1.0,"[""1936"", ""1764"", ""92""]",3,True,False,True
+3,979,System.Execution.@ThreadID,"{""integer"": 979}",979,979,979,1.0,1.0,"[""3196"", ""3124"", ""2536""]",3,False,False,False
+3,979,System.Keywords,"{""string"": 979}",979,979,979,1.0,1.0,"[""0x8000000000000000""]",1,False,False,False
+3,979,System.Level,"{""integer"": 979}",979,979,979,1.0,1.0,"[""4""]",1,False,False,False
+3,979,System.Opcode,"{""integer"": 979}",979,979,979,1.0,1.0,"[""0""]",1,False,False,False
+3,979,System.Provider,{},979,979,0,1.0,0.0,[],0,False,False,False
+3,979,System.Provider.@Guid,"{""guid"": 979}",979,979,979,1.0,1.0,"[""[REDACTED:259563d761]""]",1,False,False,True
+3,979,System.Provider.@Name,"{""string"": 979}",979,979,979,1.0,1.0,"[""Microsoft-Windows-Sysmon""]",1,True,False,False
+3,979,System.Security,{},979,979,0,1.0,0.0,[],0,False,False,False
+3,979,System.Security.@UserID,"{""string"": 979}",979,979,979,1.0,1.0,"[""[REDACTED:593347bdfc]""]",1,True,False,True
+3,979,System.Task,"{""integer"": 979}",979,979,979,1.0,1.0,"[""3""]",1,False,False,False
+3,979,System.TimeCreated,{},979,979,0,1.0,0.0,[],0,False,False,False
+3,979,System.TimeCreated.@SystemTime,"{""string"": 979}",979,979,979,1.0,1.0,"[""2021-03-01T22:52:49.817210700Z"", ""2021-03-01T22:52:49.817195200Z"", ""2021-03-01T22:52:49.817170900Z""]",979,True,False,False
+3,979,System.Version,"{""integer"": 979}",979,979,979,1.0,1.0,"[""5""]",1,False,False,False
+7,11,EventData.Company,"{""string"": 11}",11,11,11,1.0,1.0,"[""Microsoft Corporation""]",1,False,False,False
+7,11,EventData.Description,"{""string"": 11}",11,11,11,1.0,1.0,"[""[REDACTED:0824709c38]"", ""[REDACTED:eae834c64a]"", ""[REDACTED:37909471e4]""]",5,False,False,True
+7,11,EventData.FileVersion,"{""string"": 11}",11,11,11,1.0,1.0,"[""10.0.14393.2969 (rs1_release.190503-1820)"", ""10.0.14393.2273 (rs1_release_1.180427-1811)"", ""10.0.14393.0 (rs1_release.160715-1616)""]",4,False,False,False
+7,11,EventData.Hashes,"{""string"": 11}",11,11,11,1.0,1.0,"[""[REDACTED:4d6da4c2d3]"", ""[REDACTED:1e15e6c7dd]"", ""[REDACTED:0ac897d766]""]",5,True,True,True
+7,11,EventData.Image,"{""string"": 11}",11,11,11,1.0,1.0,"[""[REDACTED:53dadc40bb]""]",1,True,True,True
+7,11,EventData.ImageLoaded,"{""string"": 11}",11,11,11,1.0,1.0,"[""[REDACTED:9d785ebb8f]"", ""[REDACTED:36db1f60b9]"", ""[REDACTED:34e4fac8d8]""]",5,False,False,True
+7,11,EventData.OriginalFileName,"{""string"": 11}",11,11,11,1.0,1.0,"[""[REDACTED:c4e8d8d3ab]"", ""[REDACTED:609c79a09e]"", ""[REDACTED:2cb2eda11e]""]",5,False,False,True
+7,11,EventData.ProcessGuid,"{""guid"": 11}",11,11,11,1.0,1.0,"[""[REDACTED:39ef5fdd8f]"", ""[REDACTED:8cc0e1717c]""]",2,True,True,True
+7,11,EventData.ProcessId,"{""integer"": 11}",11,11,11,1.0,1.0,"[""5596"", ""6956""]",2,True,True,True
+7,11,EventData.Product,"{""string"": 11}",11,11,11,1.0,1.0,"[""Microsoft® Windows® Operating System""]",1,False,False,False
+7,11,EventData.RuleName,"{""string"": 11}",11,11,11,1.0,1.0,"[""-""]",1,False,False,False
+7,11,EventData.Signature,"{""string"": 11}",11,11,11,1.0,1.0,"[""Microsoft Windows""]",1,False,False,False
+7,11,EventData.SignatureStatus,"{""string"": 11}",11,11,11,1.0,1.0,"[""Valid""]",1,False,False,False
+7,11,EventData.Signed,"{""boolean"": 11}",11,11,11,1.0,1.0,"[""true""]",1,False,False,False
+7,11,EventData.UtcTime,"{""datetime"": 11}",11,11,11,1.0,1.0,"[""2021-03-01 22:55:41.724"", ""2021-03-05 20:03:30.987"", ""2021-03-05 20:03:30.972""]",9,True,True,False
+7,11,System.Channel,"{""string"": 11}",11,11,11,1.0,1.0,"[""Microsoft-Windows-Sysmon/Operational""]",1,True,False,False
+7,11,System.Computer,"{""string"": 11}",11,11,11,1.0,1.0,"[""[REDACTED:71f7fb8e77]"", ""[REDACTED:79936e6ae4]""]",2,True,True,True
+7,11,System.Correlation,{},11,11,0,1.0,0.0,[],0,False,False,False
+7,11,System.EventID,"{""integer"": 11}",11,11,11,1.0,1.0,"[""7""]",1,True,True,False
+7,11,System.EventRecordID,"{""integer"": 11}",11,11,11,1.0,1.0,"[""1697505"", ""35001"", ""35000""]",11,False,False,False
+7,11,System.Execution,{},11,11,0,1.0,0.0,[],0,False,False,False
+7,11,System.Execution.@ProcessID,"{""integer"": 11}",11,11,11,1.0,1.0,"[""1936"", ""92""]",2,True,False,True
+7,11,System.Execution.@ThreadID,"{""integer"": 11}",11,11,11,1.0,1.0,"[""3192"", ""2284""]",2,False,False,False
+7,11,System.Keywords,"{""string"": 11}",11,11,11,1.0,1.0,"[""0x8000000000000000""]",1,False,False,False
+7,11,System.Level,"{""integer"": 11}",11,11,11,1.0,1.0,"[""4""]",1,False,False,False
+7,11,System.Opcode,"{""integer"": 11}",11,11,11,1.0,1.0,"[""0""]",1,False,False,False
+7,11,System.Provider,{},11,11,0,1.0,0.0,[],0,False,False,False
+7,11,System.Provider.@Guid,"{""guid"": 11}",11,11,11,1.0,1.0,"[""[REDACTED:259563d761]""]",1,False,False,True
+7,11,System.Provider.@Name,"{""string"": 11}",11,11,11,1.0,1.0,"[""Microsoft-Windows-Sysmon""]",1,True,False,False
+7,11,System.Security,{},11,11,0,1.0,0.0,[],0,False,False,False
+7,11,System.Security.@UserID,"{""string"": 11}",11,11,11,1.0,1.0,"[""[REDACTED:593347bdfc]""]",1,True,False,True
+7,11,System.Task,"{""integer"": 11}",11,11,11,1.0,1.0,"[""7""]",1,False,False,False
+7,11,System.TimeCreated,{},11,11,0,1.0,0.0,[],0,False,False,False
+7,11,System.TimeCreated.@SystemTime,"{""string"": 11}",11,11,11,1.0,1.0,"[""2021-03-01T22:55:41.750042700Z"", ""2021-03-05T20:03:30.990070900Z"", ""2021-03-05T20:03:30.986557700Z""]",11,True,False,False
+7,11,System.Version,"{""integer"": 11}",11,11,11,1.0,1.0,"[""3""]",1,False,False,False
+10,16150,EventData.CallTrace,"{""string"": 16150}",16150,16150,16150,1.0,1.0,"[""C:\\Windows\\SYSTEM32\\ntdll.dll+a6084|c:\\windows\\system32\\themeservice.dll+235b|c:\\windows\\system32\\themeservice.dll+1ed0|"", ""C:\\Windows\\SYSTEM32\\ntdll.dll+a6084|c:\\windows\\system32\\themeservice.dll+144a|c:\\windows\\system32\\themeservice.dll+4175|"", ""C:\\Windows\\SYSTEM32\\ntdll.dll+a6084|C:\\Windows\\System32\\KERNELBASE.dll+221bd|c:\\windows\\system32\\rpcss.dll+5296|C:\\Windo""]",236,False,False,False
+10,16150,EventData.GrantedAccess,"{""string"": 16150}",16150,16150,16150,1.0,1.0,"[""0x1400"", ""0x1478"", ""0x1000""]",14,False,True,False
+10,16150,EventData.RuleName,"{""string"": 16150}",16150,16150,16150,1.0,1.0,"[""-""]",1,False,False,False
+10,16150,EventData.SourceImage,"{""string"": 16150}",16150,16150,16150,1.0,1.0,"[""[REDACTED:6d7f6dfd4f]"", ""[REDACTED:1e8e2eddef]"", ""[REDACTED:6e06b06abb]""]",19,False,False,True
+10,16150,EventData.SourceProcessGUID,"{""guid"": 16150}",16150,16150,16150,1.0,1.0,"[""[REDACTED:e4e11b3a8b]"", ""[REDACTED:28217cab13]"", ""[REDACTED:a12bcff035]""]",283,True,True,True
+10,16150,EventData.SourceProcessId,"{""integer"": 16150}",16150,16150,16150,1.0,1.0,"[""1540"", ""588"", ""4944""]",267,True,False,True
+10,16150,EventData.SourceThreadId,"{""integer"": 16150}",16150,16150,16150,1.0,1.0,"[""7628"", ""1572"", ""904""]",348,False,False,False
+10,16150,EventData.TargetImage,"{""string"": 16150}",16150,16150,16150,1.0,1.0,"[""[REDACTED:3fffff1f0e]"", ""[REDACTED:1214810be7]"", ""[REDACTED:035ad1fc8c]""]",52,False,False,True
+10,16150,EventData.TargetProcessGUID,"{""guid"": 16150}",16150,16150,16150,1.0,1.0,"[""[REDACTED:13f653a1c4]"", ""[REDACTED:2ee96f3b49]"", ""[REDACTED:e58f9c7f74]""]",629,True,True,True
+10,16150,EventData.TargetProcessId,"{""integer"": 16150}",16150,16150,16150,1.0,1.0,"[""8352"", ""5636"", ""2752""]",570,True,False,True
+10,16150,EventData.UtcTime,"{""datetime"": 16150}",16150,16150,16150,1.0,1.0,"[""2021-03-01 22:52:55.950"", ""2021-03-01 22:52:55.943"", ""2021-03-01 22:52:55.926""]",1822,True,True,False
+10,16150,System.Channel,"{""string"": 16150}",16150,16150,16150,1.0,1.0,"[""Microsoft-Windows-Sysmon/Operational""]",1,True,False,False
+10,16150,System.Computer,"{""string"": 16150}",16150,16150,16150,1.0,1.0,"[""[REDACTED:71f7fb8e77]"", ""[REDACTED:0c3bc1c35f]"", ""[REDACTED:79936e6ae4]""]",3,True,True,True
+10,16150,System.Correlation,{},16150,16150,0,1.0,0.0,[],0,False,False,False
+10,16150,System.EventID,"{""integer"": 16150}",16150,16150,16150,1.0,1.0,"[""10""]",1,True,True,False
+10,16150,System.EventRecordID,"{""integer"": 16150}",16150,16150,16150,1.0,1.0,"[""1694423"", ""1694422"", ""1694421""]",>=5000,False,False,False
+10,16150,System.Execution,{},16150,16150,0,1.0,0.0,[],0,False,False,False
+10,16150,System.Execution.@ProcessID,"{""integer"": 16150}",16150,16150,16150,1.0,1.0,"[""1936"", ""1764"", ""92""]",3,True,False,True
+10,16150,System.Execution.@ThreadID,"{""integer"": 16150}",16150,16150,16150,1.0,1.0,"[""3184"", ""3112"", ""2284""]",3,False,False,False
+10,16150,System.Keywords,"{""string"": 16150}",16150,16150,16150,1.0,1.0,"[""0x8000000000000000""]",1,False,False,False
+10,16150,System.Level,"{""integer"": 16150}",16150,16150,16150,1.0,1.0,"[""4""]",1,False,False,False
+10,16150,System.Opcode,"{""integer"": 16150}",16150,16150,16150,1.0,1.0,"[""0""]",1,False,False,False
+10,16150,System.Provider,{},16150,16150,0,1.0,0.0,[],0,False,False,False
+10,16150,System.Provider.@Guid,"{""guid"": 16150}",16150,16150,16150,1.0,1.0,"[""[REDACTED:259563d761]""]",1,False,False,True
+10,16150,System.Provider.@Name,"{""string"": 16150}",16150,16150,16150,1.0,1.0,"[""Microsoft-Windows-Sysmon""]",1,True,False,False
+10,16150,System.Security,{},16150,16150,0,1.0,0.0,[],0,False,False,False
+10,16150,System.Security.@UserID,"{""string"": 16150}",16150,16150,16150,1.0,1.0,"[""[REDACTED:593347bdfc]""]",1,True,False,True
+10,16150,System.Task,"{""integer"": 16150}",16150,16150,16150,1.0,1.0,"[""10""]",1,False,False,False
+10,16150,System.TimeCreated,{},16150,16150,0,1.0,0.0,[],0,False,False,False
+10,16150,System.TimeCreated.@SystemTime,"{""string"": 16150}",16150,16150,16150,1.0,1.0,"[""2021-03-01T22:52:55.950895200Z"", ""2021-03-01T22:52:55.950769300Z"", ""2021-03-01T22:52:55.944145100Z""]",>=5000,True,False,False
+10,16150,System.Version,"{""integer"": 16150}",16150,16150,16150,1.0,1.0,"[""3""]",1,False,False,False
+11,243,EventData.CreationUtcTime,"{""datetime"": 243}",243,243,243,1.0,1.0,"[""2021-03-01 22:52:57.207"", ""2021-03-01 22:53:20.614"", ""2021-03-01 22:53:21.556""]",138,False,False,False
+11,243,EventData.Image,"{""string"": 243}",243,243,243,1.0,1.0,"[""[REDACTED:53dadc40bb]"", ""[REDACTED:258a8469b9]"", ""[REDACTED:675796b271]""]",4,True,True,True
+11,243,EventData.ProcessGuid,"{""guid"": 243}",243,243,243,1.0,1.0,"[""[REDACTED:9df5b228bc]"", ""[REDACTED:2a9736496f]"", ""[REDACTED:0bd3b3424f]""]",128,True,True,True
+11,243,EventData.ProcessId,"{""integer"": 243}",243,243,243,1.0,1.0,"[""5784"", ""8160"", ""7228""]",127,True,True,True
+11,243,EventData.RuleName,"{""string"": 243}",243,243,243,1.0,1.0,"[""-"", ""DLL"", ""EXE""]",3,False,False,False
+11,243,EventData.TargetFilename,"{""string"": 243}",243,243,243,1.0,1.0,"[""[REDACTED:c32a89c9d5]"", ""[REDACTED:d511b77306]"", ""[REDACTED:d0111ac85f]""]",140,True,True,True
+11,243,EventData.UtcTime,"{""datetime"": 243}",243,243,243,1.0,1.0,"[""2021-03-01 22:52:57.207"", ""2021-03-01 22:53:20.753"", ""2021-03-01 22:53:20.614""]",207,True,True,False
+11,243,System.Channel,"{""string"": 243}",243,243,243,1.0,1.0,"[""Microsoft-Windows-Sysmon/Operational""]",1,True,False,False
+11,243,System.Computer,"{""string"": 243}",243,243,243,1.0,1.0,"[""[REDACTED:71f7fb8e77]"", ""[REDACTED:0c3bc1c35f]"", ""[REDACTED:79936e6ae4]""]",3,True,True,True
+11,243,System.Correlation,{},243,243,0,1.0,0.0,[],0,False,False,False
+11,243,System.EventID,"{""integer"": 243}",243,243,243,1.0,1.0,"[""11""]",1,True,True,False
+11,243,System.EventRecordID,"{""integer"": 243}",243,243,243,1.0,1.0,"[""1695001"", ""1695433"", ""1695412""]",243,False,False,False
+11,243,System.Execution,{},243,243,0,1.0,0.0,[],0,False,False,False
+11,243,System.Execution.@ProcessID,"{""integer"": 243}",243,243,243,1.0,1.0,"[""1936"", ""1764"", ""92""]",3,True,False,True
+11,243,System.Execution.@ThreadID,"{""integer"": 243}",243,243,243,1.0,1.0,"[""3184"", ""3112"", ""2284""]",3,False,False,False
+11,243,System.Keywords,"{""string"": 243}",243,243,243,1.0,1.0,"[""0x8000000000000000""]",1,False,False,False
+11,243,System.Level,"{""integer"": 243}",243,243,243,1.0,1.0,"[""4""]",1,False,False,False
+11,243,System.Opcode,"{""integer"": 243}",243,243,243,1.0,1.0,"[""0""]",1,False,False,False
+11,243,System.Provider,{},243,243,0,1.0,0.0,[],0,False,False,False
+11,243,System.Provider.@Guid,"{""guid"": 243}",243,243,243,1.0,1.0,"[""[REDACTED:259563d761]""]",1,False,False,True
+11,243,System.Provider.@Name,"{""string"": 243}",243,243,243,1.0,1.0,"[""Microsoft-Windows-Sysmon""]",1,True,False,False
+11,243,System.Security,{},243,243,0,1.0,0.0,[],0,False,False,False
+11,243,System.Security.@UserID,"{""string"": 243}",243,243,243,1.0,1.0,"[""[REDACTED:593347bdfc]""]",1,True,False,True
+11,243,System.Task,"{""integer"": 243}",243,243,243,1.0,1.0,"[""11""]",1,False,False,False
+11,243,System.TimeCreated,{},243,243,0,1.0,0.0,[],0,False,False,False
+11,243,System.TimeCreated.@SystemTime,"{""string"": 243}",243,243,243,1.0,1.0,"[""2021-03-01T22:52:57.244759400Z"", ""2021-03-01T22:53:20.754305900Z"", ""2021-03-01T22:53:20.628718600Z""]",243,True,False,False
+11,243,System.Version,"{""integer"": 243}",243,243,243,1.0,1.0,"[""2""]",1,False,False,False
+13,124,EventData.Details,"{""ip_address"": 3, ""string"": 121}",124,124,124,1.0,1.0,"[""DWORD (0x00000006)"", ""QWORD (0x00000000-0x10d049c4)"", ""QWORD (0x01d70ee5-0x5e5ac078)""]",63,False,False,False
+13,124,EventData.EventType,"{""string"": 124}",124,124,124,1.0,1.0,"[""SetValue""]",1,False,False,False
+13,124,EventData.Image,"{""string"": 124}",124,124,124,1.0,1.0,"[""[REDACTED:ee6a7ef3db]"", ""[REDACTED:6d7f6dfd4f]"", ""[REDACTED:6d33e9f14c]""]",4,True,True,True
+13,124,EventData.ProcessGuid,"{""guid"": 124}",124,124,124,1.0,1.0,"[""[REDACTED:0a90665964]"", ""[REDACTED:d9ecd626e7]"", ""[REDACTED:aa4094927e]""]",8,True,True,True
+13,124,EventData.ProcessId,"{""integer"": 124}",124,124,124,1.0,1.0,"[""852"", ""1160"", ""2516""]",8,True,True,True
+13,124,EventData.RuleName,"{""string"": 124}",124,124,124,1.0,1.0,"[""-""]",1,False,False,False
+13,124,EventData.TargetObject,"{""string"": 124}",124,124,124,1.0,1.0,"[""HKLM\\System\\CurrentControlSet\\Services\\W32Time\\SecureTimeLimits\\RunTime\\SecureTimeConfidence"", ""HKLM\\System\\CurrentControlSet\\Services\\W32Time\\SecureTimeLimits\\RunTime\\SecureTimeTickCount"", ""HKLM\\System\\CurrentControlSet\\Services\\W32Time\\SecureTimeLimits\\SecureTimeLow""]",35,False,False,False
+13,124,EventData.UtcTime,"{""datetime"": 124}",124,124,124,1.0,1.0,"[""2021-03-01 22:53:53.708"", ""2021-03-02 16:53:43.013"", ""2021-03-02 16:53:57.842""]",20,True,True,False
+13,124,System.Channel,"{""string"": 124}",124,124,124,1.0,1.0,"[""Microsoft-Windows-Sysmon/Operational""]",1,True,False,False
+13,124,System.Computer,"{""string"": 124}",124,124,124,1.0,1.0,"[""[REDACTED:71f7fb8e77]"", ""[REDACTED:0c3bc1c35f]""]",2,True,True,True
+13,124,System.Correlation,{},124,124,0,1.0,0.0,[],0,False,False,False
+13,124,System.EventID,"{""integer"": 124}",124,124,124,1.0,1.0,"[""13""]",1,True,True,False
+13,124,System.EventRecordID,"{""integer"": 124}",124,124,124,1.0,1.0,"[""1695906"", ""1695905"", ""1695904""]",124,False,False,False
+13,124,System.Execution,{},124,124,0,1.0,0.0,[],0,False,False,False
+13,124,System.Execution.@ProcessID,"{""integer"": 124}",124,124,124,1.0,1.0,"[""1936"", ""1764""]",2,True,False,True
+13,124,System.Execution.@ThreadID,"{""integer"": 124}",124,124,124,1.0,1.0,"[""3184"", ""3112""]",2,False,False,False
+13,124,System.Keywords,"{""string"": 124}",124,124,124,1.0,1.0,"[""0x8000000000000000""]",1,False,False,False
+13,124,System.Level,"{""integer"": 124}",124,124,124,1.0,1.0,"[""4""]",1,False,False,False
+13,124,System.Opcode,"{""integer"": 124}",124,124,124,1.0,1.0,"[""0""]",1,False,False,False
+13,124,System.Provider,{},124,124,0,1.0,0.0,[],0,False,False,False
+13,124,System.Provider.@Guid,"{""guid"": 124}",124,124,124,1.0,1.0,"[""[REDACTED:259563d761]""]",1,False,False,True
+13,124,System.Provider.@Name,"{""string"": 124}",124,124,124,1.0,1.0,"[""Microsoft-Windows-Sysmon""]",1,True,False,False
+13,124,System.Security,{},124,124,0,1.0,0.0,[],0,False,False,False
+13,124,System.Security.@UserID,"{""string"": 124}",124,124,124,1.0,1.0,"[""[REDACTED:593347bdfc]""]",1,True,False,True
+13,124,System.Task,"{""integer"": 124}",124,124,124,1.0,1.0,"[""13""]",1,False,False,False
+13,124,System.TimeCreated,{},124,124,0,1.0,0.0,[],0,False,False,False
+13,124,System.TimeCreated.@SystemTime,"{""string"": 124}",124,124,124,1.0,1.0,"[""2021-03-01T22:53:53.711429300Z"", ""2021-03-01T22:53:53.711150600Z"", ""2021-03-01T22:53:53.710779000Z""]",124,True,False,False
+13,124,System.Version,"{""integer"": 124}",124,124,124,1.0,1.0,"[""2""]",1,False,False,False
+17,118,EventData.EventType,"{""string"": 118}",118,118,118,1.0,1.0,"[""CreatePipe""]",1,False,False,False
+17,118,EventData.Image,"{""string"": 118}",118,118,118,1.0,1.0,"[""[REDACTED:53dadc40bb]"", ""[REDACTED:675796b271]""]",2,True,True,True
+17,118,EventData.PipeName,"{""string"": 118}",118,118,118,1.0,1.0,"[""[REDACTED:e2a50b7b2d]"", ""[REDACTED:e59d046c2d]"", ""[REDACTED:1aaf8b9b18]""]",118,False,False,True
+17,118,EventData.ProcessGuid,"{""guid"": 118}",118,118,118,1.0,1.0,"[""[REDACTED:9df5b228bc]"", ""[REDACTED:0bd3b3424f]"", ""[REDACTED:daee16552a]""]",118,True,True,True
+17,118,EventData.ProcessId,"{""integer"": 118}",118,118,118,1.0,1.0,"[""5784"", ""7228"", ""6908""]",117,True,True,True
+17,118,EventData.RuleName,"{""string"": 118}",118,118,118,1.0,1.0,"[""-""]",1,False,False,False
+17,118,EventData.UtcTime,"{""datetime"": 118}",118,118,118,1.0,1.0,"[""2021-03-01 22:52:57.270"", ""2021-03-01 22:53:21.585"", ""2021-03-01 22:53:22.176""]",118,True,True,False
+17,118,System.Channel,"{""string"": 118}",118,118,118,1.0,1.0,"[""Microsoft-Windows-Sysmon/Operational""]",1,True,False,False
+17,118,System.Computer,"{""string"": 118}",118,118,118,1.0,1.0,"[""[REDACTED:71f7fb8e77]"", ""[REDACTED:0c3bc1c35f]""]",2,True,True,True
+17,118,System.Correlation,{},118,118,0,1.0,0.0,[],0,False,False,False
+17,118,System.EventID,"{""integer"": 118}",118,118,118,1.0,1.0,"[""17""]",1,True,True,False
+17,118,System.EventRecordID,"{""integer"": 118}",118,118,118,1.0,1.0,"[""1695098"", ""1695467"", ""1695490""]",118,False,False,False
+17,118,System.Execution,{},118,118,0,1.0,0.0,[],0,False,False,False
+17,118,System.Execution.@ProcessID,"{""integer"": 118}",118,118,118,1.0,1.0,"[""1936"", ""1764""]",2,True,False,True
+17,118,System.Execution.@ThreadID,"{""integer"": 118}",118,118,118,1.0,1.0,"[""3184"", ""3112""]",2,False,False,False
+17,118,System.Keywords,"{""string"": 118}",118,118,118,1.0,1.0,"[""0x8000000000000000""]",1,False,False,False
+17,118,System.Level,"{""integer"": 118}",118,118,118,1.0,1.0,"[""4""]",1,False,False,False
+17,118,System.Opcode,"{""integer"": 118}",118,118,118,1.0,1.0,"[""0""]",1,False,False,False
+17,118,System.Provider,{},118,118,0,1.0,0.0,[],0,False,False,False
+17,118,System.Provider.@Guid,"{""guid"": 118}",118,118,118,1.0,1.0,"[""[REDACTED:259563d761]""]",1,False,False,True
+17,118,System.Provider.@Name,"{""string"": 118}",118,118,118,1.0,1.0,"[""Microsoft-Windows-Sysmon""]",1,True,False,False
+17,118,System.Security,{},118,118,0,1.0,0.0,[],0,False,False,False
+17,118,System.Security.@UserID,"{""string"": 118}",118,118,118,1.0,1.0,"[""[REDACTED:593347bdfc]""]",1,True,False,True
+17,118,System.Task,"{""integer"": 118}",118,118,118,1.0,1.0,"[""17""]",1,False,False,False
+17,118,System.TimeCreated,{},118,118,0,1.0,0.0,[],0,False,False,False
+17,118,System.TimeCreated.@SystemTime,"{""string"": 118}",118,118,118,1.0,1.0,"[""2021-03-01T22:52:57.285363200Z"", ""2021-03-01T22:53:21.585645200Z"", ""2021-03-01T22:53:22.185464800Z""]",118,True,False,False
+17,118,System.Version,"{""integer"": 118}",118,118,118,1.0,1.0,"[""1""]",1,False,False,False
+22,49,EventData.Image,"{""string"": 49}",49,49,49,1.0,1.0,"[""[REDACTED:4eda24bcfa]"", ""[REDACTED:53dadc40bb]"", ""[REDACTED:0051c315dd]""]",4,True,True,True
+22,49,EventData.ProcessGuid,"{""guid"": 49}",49,49,49,1.0,1.0,"[""[REDACTED:df306f3564]"", ""[REDACTED:b03cba4129]"", ""[REDACTED:01b197c5bf]""]",10,True,True,True
+22,49,EventData.ProcessId,"{""integer"": 49}",49,49,49,1.0,1.0,"[""7228"", ""6264"", ""7076""]",24,True,True,True
+22,49,EventData.QueryName,"{""string"": 49}",49,49,49,1.0,1.0,"[""[REDACTED:1f6baa4a35]"", ""[REDACTED:6125d14467]"", ""[REDACTED:b92a46b3a7]""]",10,True,True,True
+22,49,EventData.QueryResults,"{""string"": 49}",49,49,49,1.0,1.0,"[""[REDACTED:658e161bf2]"", ""[REDACTED:d1e795a424]"", ""[REDACTED:5cb8e5583d]""]",13,False,False,True
+22,49,EventData.QueryStatus,"{""integer"": 49}",49,49,49,1.0,1.0,"[""[REDACTED:5feceb66ff]""]",1,True,False,True
+22,49,EventData.RuleName,"{""string"": 49}",49,49,49,1.0,1.0,"[""-""]",1,False,False,False
+22,49,EventData.UtcTime,"{""datetime"": 49}",49,49,49,1.0,1.0,"[""2021-03-01 22:53:15.151"", ""2021-03-01 22:53:21.275"", ""2021-03-01 22:53:26.942""]",49,True,True,False
+22,49,System.Channel,"{""string"": 49}",49,49,49,1.0,1.0,"[""Microsoft-Windows-Sysmon/Operational""]",1,True,False,False
+22,49,System.Computer,"{""string"": 49}",49,49,49,1.0,1.0,"[""[REDACTED:71f7fb8e77]"", ""[REDACTED:0c3bc1c35f]""]",2,True,True,True
+22,49,System.Correlation,{},49,49,0,1.0,0.0,[],0,False,False,False
+22,49,System.EventID,"{""integer"": 49}",49,49,49,1.0,1.0,"[""22""]",1,True,True,False
+22,49,System.EventRecordID,"{""integer"": 49}",49,49,49,1.0,1.0,"[""1695502"", ""1695541"", ""1695610""]",49,False,False,False
+22,49,System.Execution,{},49,49,0,1.0,0.0,[],0,False,False,False
+22,49,System.Execution.@ProcessID,"{""integer"": 49}",49,49,49,1.0,1.0,"[""1936"", ""1764""]",2,True,False,True
+22,49,System.Execution.@ThreadID,"{""integer"": 49}",49,49,49,1.0,1.0,"[""3212"", ""3136""]",2,False,False,False
+22,49,System.Keywords,"{""string"": 49}",49,49,49,1.0,1.0,"[""0x8000000000000000""]",1,False,False,False
+22,49,System.Level,"{""integer"": 49}",49,49,49,1.0,1.0,"[""4""]",1,False,False,False
+22,49,System.Opcode,"{""integer"": 49}",49,49,49,1.0,1.0,"[""0""]",1,False,False,False
+22,49,System.Provider,{},49,49,0,1.0,0.0,[],0,False,False,False
+22,49,System.Provider.@Guid,"{""guid"": 49}",49,49,49,1.0,1.0,"[""[REDACTED:259563d761]""]",1,False,False,True
+22,49,System.Provider.@Name,"{""string"": 49}",49,49,49,1.0,1.0,"[""Microsoft-Windows-Sysmon""]",1,True,False,False
+22,49,System.Security,{},49,49,0,1.0,0.0,[],0,False,False,False
+22,49,System.Security.@UserID,"{""string"": 49}",49,49,49,1.0,1.0,"[""[REDACTED:593347bdfc]""]",1,True,False,True
+22,49,System.Task,"{""integer"": 49}",49,49,49,1.0,1.0,"[""22""]",1,False,False,False
+22,49,System.TimeCreated,{},49,49,0,1.0,0.0,[],0,False,False,False
+22,49,System.TimeCreated.@SystemTime,"{""string"": 49}",49,49,49,1.0,1.0,"[""2021-03-01T22:53:23.802012100Z"", ""2021-03-01T22:53:30.100393600Z"", ""2021-03-01T22:53:35.552430800Z""]",49,True,False,False
+22,49,System.Version,"{""integer"": 49}",49,49,49,1.0,1.0,"[""5""]",1,False,False,False
+23,3846,EventData.Archived,"{""boolean"": 3846}",3846,3846,3846,1.0,1.0,"[""true""]",1,False,False,False
+23,3846,EventData.Hashes,"{""string"": 3846}",3846,3846,3846,1.0,1.0,"[""[REDACTED:b03324f004]"", ""[REDACTED:ad5f6ee501]"", ""[REDACTED:921bac159c]""]",3334,True,True,True
+23,3846,EventData.Image,"{""string"": 3846}",3846,3846,3846,1.0,1.0,"[""[REDACTED:fae11edd28]"", ""[REDACTED:61ed4f85c9]"", ""[REDACTED:fccc51e180]""]",11,True,True,True
+23,3846,EventData.IsExecutable,"{""boolean"": 3846}",3846,3846,3846,1.0,1.0,"[""false"", ""true""]",2,False,False,False
+23,3846,EventData.ProcessGuid,"{""guid"": 3846}",3846,3846,3846,1.0,1.0,"[""[REDACTED:2b2ee29a59]"", ""[REDACTED:bb376a034f]"", ""[REDACTED:78f3ec8f59]""]",151,True,True,True
+23,3846,EventData.ProcessId,"{""integer"": 3846}",3846,3846,3846,1.0,1.0,"[""4328"", ""1152"", ""3144""]",149,True,True,True
+23,3846,EventData.RuleName,"{""string"": 3846}",3846,3846,3846,1.0,1.0,"[""-""]",1,False,False,False
+23,3846,EventData.TargetFilename,"{""string"": 3846}",3846,3846,3846,1.0,1.0,"[""[REDACTED:de551d51d6]"", ""[REDACTED:5a7a037cfa]"", ""[REDACTED:33c8cf8f35]""]",322,True,True,True
+23,3846,EventData.User,"{""string"": 3846}",3846,3846,3846,1.0,1.0,"[""[REDACTED:08c7070d6a]"", ""[REDACTED:7d26751aae]"", ""[REDACTED:6537399ab5]""]",3,True,True,True
+23,3846,EventData.UtcTime,"{""datetime"": 3846}",3846,3846,3846,1.0,1.0,"[""2021-03-01 22:52:47.379"", ""2021-03-01 22:52:48.952"", ""2021-03-01 22:52:48.444""]",3468,True,True,False
+23,3846,System.Channel,"{""string"": 3846}",3846,3846,3846,1.0,1.0,"[""Microsoft-Windows-Sysmon/Operational""]",1,True,False,False
+23,3846,System.Computer,"{""string"": 3846}",3846,3846,3846,1.0,1.0,"[""[REDACTED:71f7fb8e77]"", ""[REDACTED:0c3bc1c35f]"", ""[REDACTED:79936e6ae4]""]",3,True,True,True
+23,3846,System.Correlation,{},3846,3846,0,1.0,0.0,[],0,False,False,False
+23,3846,System.EventID,"{""integer"": 3846}",3846,3846,3846,1.0,1.0,"[""23""]",1,True,True,False
+23,3846,System.EventRecordID,"{""integer"": 3846}",3846,3846,3846,1.0,1.0,"[""1694339"", ""1694341"", ""1694340""]",3846,False,False,False
+23,3846,System.Execution,{},3846,3846,0,1.0,0.0,[],0,False,False,False
+23,3846,System.Execution.@ProcessID,"{""integer"": 3846}",3846,3846,3846,1.0,1.0,"[""1936"", ""1764"", ""92""]",3,True,False,True
+23,3846,System.Execution.@ThreadID,"{""integer"": 3846}",3846,3846,3846,1.0,1.0,"[""3184"", ""3112"", ""2284""]",3,False,False,False
+23,3846,System.Keywords,"{""string"": 3846}",3846,3846,3846,1.0,1.0,"[""0x8000000000000000""]",1,False,False,False
+23,3846,System.Level,"{""integer"": 3846}",3846,3846,3846,1.0,1.0,"[""4""]",1,False,False,False
+23,3846,System.Opcode,"{""integer"": 3846}",3846,3846,3846,1.0,1.0,"[""0""]",1,False,False,False
+23,3846,System.Provider,{},3846,3846,0,1.0,0.0,[],0,False,False,False
+23,3846,System.Provider.@Guid,"{""guid"": 3846}",3846,3846,3846,1.0,1.0,"[""[REDACTED:259563d761]""]",1,False,False,True
+23,3846,System.Provider.@Name,"{""string"": 3846}",3846,3846,3846,1.0,1.0,"[""Microsoft-Windows-Sysmon""]",1,True,False,False
+23,3846,System.Security,{},3846,3846,0,1.0,0.0,[],0,False,False,False
+23,3846,System.Security.@UserID,"{""string"": 3846}",3846,3846,3846,1.0,1.0,"[""[REDACTED:593347bdfc]""]",1,True,False,True
+23,3846,System.Task,"{""integer"": 3846}",3846,3846,3846,1.0,1.0,"[""23""]",1,False,False,False
+23,3846,System.TimeCreated,{},3846,3846,0,1.0,0.0,[],0,False,False,False
+23,3846,System.TimeCreated.@SystemTime,"{""string"": 3846}",3846,3846,3846,1.0,1.0,"[""2021-03-01T22:52:47.382490200Z"", ""2021-03-01T22:52:48.957594900Z"", ""2021-03-01T22:52:48.445000700Z""]",3846,True,False,False
+23,3846,System.Version,"{""integer"": 3846}",3846,3846,3846,1.0,1.0,"[""5""]",1,False,False,False

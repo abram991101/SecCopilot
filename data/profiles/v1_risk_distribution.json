@@ -1,0 +1,48 @@
+{
+  "versions": {
+    "event_schema_version": "1.0",
+    "alert_schema_version": "1.0",
+    "rule_set_version": "1.0",
+    "scoring_version": "1.0",
+    "pipeline_version": "1.0"
+  },
+  "statistics": {
+    "alerts_read": 29,
+    "successfully_scored": 29,
+    "scoring_failures": 0,
+    "low_alerts": 0,
+    "medium_alerts": 22,
+    "high_alerts": 4,
+    "critical_alerts": 3,
+    "average_score": 50.97,
+    "median_score": 49,
+    "minimum_score": 45,
+    "maximum_score": 72,
+    "multi_rule_alerts": 3,
+    "multi_rule_scores": [
+      72,
+      72,
+      72
+    ]
+  },
+  "score_frequencies": {
+    "45": 9,
+    "49": 13,
+    "55": 4,
+    "72": 3
+  },
+  "rule_score_ranges": {
+    "SC-PS-001": {
+      "minimum": 55,
+      "maximum": 72,
+      "alert_count": 7
+    },
+    "SC-PS-004": {
+      "minimum": 45,
+      "maximum": 72,
+      "alert_count": 25
+    }
+  },
+  "failures": [],
+  "interpretation": "风险等级只表示人工处置优先级，不代表攻击成功或主机失陷。"
+}

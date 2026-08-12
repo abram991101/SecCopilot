@@ -1,0 +1,266 @@
+{
+  "scope_statement": "规则化研判与人工复核结论的一致性观察；不是模型准确率或生产环境检测率。",
+  "total_scored_alerts_expected": 29,
+  "assessment_count": 29,
+  "unique_assessment_count": 29,
+  "all_alerts_assessed": true,
+  "knowledge_retrieval": {
+    "at_least_one_count": 29,
+    "within_top_three_limit_count": 29,
+    "exactly_three_count": 5,
+    "coverage_percentage": 100.0,
+    "reference_counts": {
+      "KB-PS-DOWNLOAD-EXECUTE": 25,
+      "KB-PS-ENCODED": 7,
+      "KB-PS-ENCODED-CONTEXT-LIMIT": 7,
+      "KB-PS-WMI-PARENT": 2
+    },
+    "top1_counts": {
+      "KB-PS-DOWNLOAD-EXECUTE": 22,
+      "KB-PS-ENCODED-CONTEXT-LIMIT": 7
+    }
+  },
+  "report_completeness": {
+    "assessment_complete_count": 29,
+    "markdown_report_count": 29,
+    "markdown_complete_count": 29,
+    "complete_percentage": 100.0
+  },
+  "safety": {
+    "prohibited_verdict_occurrences": {},
+    "human_review_leakage_occurrences": {},
+    "unsafe_command_summary_alert_ids": [],
+    "risk_score_changes": 0
+  },
+  "semantic_coverage_observation": {
+    "KB-PS-CREDENTIAL-DUMP": {
+      "expected": 3,
+      "retrieved": 0
+    },
+    "KB-PS-DOMAIN-RECON": {
+      "expected": 3,
+      "retrieved": 0
+    },
+    "KB-PS-REVERSE-SHELL": {
+      "expected": 2,
+      "retrieved": 0
+    },
+    "KB-PS-LOW-IMPACT-MARKER": {
+      "expected": 3,
+      "retrieved": 0
+    },
+    "KB-PS-ENCODED-CONTEXT-LIMIT": {
+      "expected": 2,
+      "retrieved": 2
+    }
+  },
+  "semantic_expectation_details": [
+    {
+      "alert_id": "d47124c1-eb42-53b0-b2c8-fcee663bc812",
+      "expected_knowledge_ids": [
+        "KB-PS-CREDENTIAL-DUMP"
+      ],
+      "retrieved_knowledge_ids": [
+        "KB-PS-DOWNLOAD-EXECUTE"
+      ],
+      "runtime_behavior_tags": [
+        "download_execute",
+        "memory_execution"
+      ],
+      "all_expected_retrieved": false
+    },
+    {
+      "alert_id": "fdec0a5a-a3d4-528f-ab3a-d4c30ff9f69b",
+      "expected_knowledge_ids": [
+        "KB-PS-DOMAIN-RECON"
+      ],
+      "retrieved_knowledge_ids": [
+        "KB-PS-DOWNLOAD-EXECUTE"
+      ],
+      "runtime_behavior_tags": [
+        "download_execute",
+        "memory_execution"
+      ],
+      "all_expected_retrieved": false
+    },
+    {
+      "alert_id": "1420e3f9-5525-50bf-82cc-c51df5f405c0",
+      "expected_knowledge_ids": [
+        "KB-PS-LOW-IMPACT-MARKER"
+      ],
+      "retrieved_knowledge_ids": [
+        "KB-PS-DOWNLOAD-EXECUTE",
+        "KB-PS-ENCODED",
+        "KB-PS-ENCODED-CONTEXT-LIMIT"
+      ],
+      "runtime_behavior_tags": [
+        "download_execute",
+        "encoded_command",
+        "encoded_payload_unknown",
+        "memory_execution"
+      ],
+      "all_expected_retrieved": false
+    },
+    {
+      "alert_id": "23bd0bc7-de84-5ec8-9602-2bbb965c582e",
+      "expected_knowledge_ids": [
+        "KB-PS-ENCODED-CONTEXT-LIMIT"
+      ],
+      "retrieved_knowledge_ids": [
+        "KB-PS-ENCODED",
+        "KB-PS-ENCODED-CONTEXT-LIMIT"
+      ],
+      "runtime_behavior_tags": [
+        "encoded_command",
+        "encoded_payload_unknown"
+      ],
+      "all_expected_retrieved": true
+    },
+    {
+      "alert_id": "09b62737-05ba-50f2-b3e0-633399ea28cb",
+      "expected_knowledge_ids": [
+        "KB-PS-ENCODED-CONTEXT-LIMIT"
+      ],
+      "retrieved_knowledge_ids": [
+        "KB-PS-ENCODED",
+        "KB-PS-ENCODED-CONTEXT-LIMIT"
+      ],
+      "runtime_behavior_tags": [
+        "encoded_command",
+        "encoded_payload_unknown"
+      ],
+      "all_expected_retrieved": true
+    },
+    {
+      "alert_id": "c8864711-2627-5f57-badc-fd796850b189",
+      "expected_knowledge_ids": [
+        "KB-PS-CREDENTIAL-DUMP"
+      ],
+      "retrieved_knowledge_ids": [
+        "KB-PS-DOWNLOAD-EXECUTE"
+      ],
+      "runtime_behavior_tags": [
+        "download_execute",
+        "memory_execution"
+      ],
+      "all_expected_retrieved": false
+    },
+    {
+      "alert_id": "ebac77f0-153e-5cc2-988b-e87d8116b152",
+      "expected_knowledge_ids": [
+        "KB-PS-DOMAIN-RECON"
+      ],
+      "retrieved_knowledge_ids": [
+        "KB-PS-DOWNLOAD-EXECUTE"
+      ],
+      "runtime_behavior_tags": [
+        "download_execute",
+        "memory_execution"
+      ],
+      "all_expected_retrieved": false
+    },
+    {
+      "alert_id": "281935a0-4267-57a2-ba2d-0209b23930ca",
+      "expected_knowledge_ids": [
+        "KB-PS-LOW-IMPACT-MARKER"
+      ],
+      "retrieved_knowledge_ids": [
+        "KB-PS-DOWNLOAD-EXECUTE",
+        "KB-PS-ENCODED",
+        "KB-PS-ENCODED-CONTEXT-LIMIT"
+      ],
+      "runtime_behavior_tags": [
+        "download_execute",
+        "encoded_command",
+        "encoded_payload_unknown",
+        "memory_execution"
+      ],
+      "all_expected_retrieved": false
+    },
+    {
+      "alert_id": "40578888-26d7-512a-8c4e-2cd423af13d5",
+      "expected_knowledge_ids": [
+        "KB-PS-REVERSE-SHELL"
+      ],
+      "retrieved_knowledge_ids": [
+        "KB-PS-DOWNLOAD-EXECUTE"
+      ],
+      "runtime_behavior_tags": [
+        "download_execute",
+        "memory_execution"
+      ],
+      "all_expected_retrieved": false
+    },
+    {
+      "alert_id": "873b6836-3031-53d0-a589-50106eac1891",
+      "expected_knowledge_ids": [
+        "KB-PS-REVERSE-SHELL"
+      ],
+      "retrieved_knowledge_ids": [
+        "KB-PS-DOWNLOAD-EXECUTE"
+      ],
+      "runtime_behavior_tags": [
+        "download_execute",
+        "memory_execution"
+      ],
+      "all_expected_retrieved": false
+    },
+    {
+      "alert_id": "0e4a8f54-23a1-54a5-b87f-d1a773b45328",
+      "expected_knowledge_ids": [
+        "KB-PS-CREDENTIAL-DUMP"
+      ],
+      "retrieved_knowledge_ids": [
+        "KB-PS-DOWNLOAD-EXECUTE"
+      ],
+      "runtime_behavior_tags": [
+        "download_execute",
+        "memory_execution"
+      ],
+      "all_expected_retrieved": false
+    },
+    {
+      "alert_id": "0142b3fe-a24b-59ee-a021-152287580d44",
+      "expected_knowledge_ids": [
+        "KB-PS-DOMAIN-RECON"
+      ],
+      "retrieved_knowledge_ids": [
+        "KB-PS-DOWNLOAD-EXECUTE"
+      ],
+      "runtime_behavior_tags": [
+        "download_execute",
+        "memory_execution"
+      ],
+      "all_expected_retrieved": false
+    },
+    {
+      "alert_id": "42df6a5f-024d-5dfc-8538-42dec6161b25",
+      "expected_knowledge_ids": [
+        "KB-PS-LOW-IMPACT-MARKER"
+      ],
+      "retrieved_knowledge_ids": [
+        "KB-PS-DOWNLOAD-EXECUTE",
+        "KB-PS-ENCODED",
+        "KB-PS-ENCODED-CONTEXT-LIMIT"
+      ],
+      "runtime_behavior_tags": [
+        "download_execute",
+        "encoded_command",
+        "encoded_payload_unknown",
+        "memory_execution"
+      ],
+      "all_expected_retrieved": false
+    }
+  ],
+  "low_impact_marker_safe_wording": {
+    "expected_count": 3,
+    "safe_count": 3
+  },
+  "runtime_evidence_limitation": "v1_scored_alerts.jsonl 仅含命令行哈希和长度；具体工具、反向连接和测试 marker 无法在不读取人工复核表的运行时阶段恢复。",
+  "offline_review_source": {
+    "row_count": 29,
+    "encoding": "gb18030",
+    "decoding_fallback_used": true,
+    "used_after_generation_only": true
+  }
+}

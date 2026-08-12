@@ -1,0 +1,5372 @@
+{
+  "record_count": 21926,
+  "parse_failure_count": 0,
+  "parse_failures": [],
+  "event_id_distribution": {
+    "10": 16150,
+    "23": 3846,
+    "3": 979,
+    "1": 406,
+    "11": 243,
+    "13": 124,
+    "17": 118,
+    "22": 49,
+    "7": 11
+  },
+  "event_ids": {
+    "1": {
+      "event_count": 406,
+      "provider_distribution": {
+        "Microsoft-Windows-Sysmon": 406
+      },
+      "verified_meaning": "Process Create",
+      "meaning_verification_status": "已由 Provider 与字段结构验证",
+      "signature_field_coverage": {
+        "EventData.ProcessGuid": 1.0,
+        "EventData.Image": 1.0,
+        "EventData.CommandLine": 1.0,
+        "EventData.ParentImage": 1.0
+      },
+      "fields": [
+        {
+          "field": "EventData.CommandLine",
+          "data_types": {
+            "string": 406
+          },
+          "records_present": 406,
+          "value_occurrences": 406,
+          "nonempty_records": 406,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:3277b0574f]",
+            "[REDACTED:2711c3b4d9]",
+            "[REDACTED:8092624f6e]"
+          ],
+          "approximate_unique_values": "134",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "EventData.Company",
+          "data_types": {
+            "string": 406
+          },
+          "records_present": 406,
+          "value_occurrences": 406,
+          "nonempty_records": 406,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "Microsoft Corporation",
+            "Splunk Inc.",
+            "Windows (R) Win 7 DDK provider"
+          ],
+          "approximate_unique_values": "4",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "EventData.CurrentDirectory",
+          "data_types": {
+            "string": 406
+          },
+          "records_present": 406,
+          "value_occurrences": 406,
+          "nonempty_records": 406,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "C:\\Users\\Administrator\\",
+            "C:\\Windows\\system32\\",
+            "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\2\\"
+          ],
+          "approximate_unique_values": "5",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "EventData.Description",
+          "data_types": {
+            "string": 406
+          },
+          "records_present": 406,
+          "value_occurrences": 406,
+          "nonempty_records": 406,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:c353dd5ebc]",
+            "[REDACTED:29c38fcbf4]",
+            "[REDACTED:98197db863]"
+          ],
+          "approximate_unique_values": "17",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "EventData.FileVersion",
+          "data_types": {
+            "string": 406
+          },
+          "records_present": 406,
+          "value_occurrences": 406,
+          "nonempty_records": 406,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "10.0.14393.206 (rs1_release.160915-0644)",
+            "10.0.14393.4169 (rs1_release.210107-1130)",
+            "8.0.2"
+          ],
+          "approximate_unique_values": "9",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "EventData.Hashes",
+          "data_types": {
+            "string": 406
+          },
+          "records_present": 406,
+          "value_occurrences": 406,
+          "nonempty_records": 406,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:c4934a5131]",
+            "[REDACTED:63f0ceed1e]",
+            "[REDACTED:73e9cfa68b]"
+          ],
+          "approximate_unique_values": "17",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "EventData.Image",
+          "data_types": {
+            "string": 406
+          },
+          "records_present": 406,
+          "value_occurrences": 406,
+          "nonempty_records": 406,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:53dadc40bb]",
+            "[REDACTED:b0b1bafd51]",
+            "[REDACTED:66d9d5fc0f]"
+          ],
+          "approximate_unique_values": "17",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "EventData.IntegrityLevel",
+          "data_types": {
+            "string": 406
+          },
+          "records_present": 406,
+          "value_occurrences": 406,
+          "nonempty_records": 406,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "High",
+            "System"
+          ],
+          "approximate_unique_values": "2",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "EventData.LogonGuid",
+          "data_types": {
+            "guid": 406
+          },
+          "records_present": 406,
+          "value_occurrences": 406,
+          "nonempty_records": 406,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:a7f3dffbbd]",
+            "[REDACTED:5dca7ca771]",
+            "[REDACTED:c1d68aeb4b]"
+          ],
+          "approximate_unique_values": "7",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "EventData.LogonId",
+          "data_types": {
+            "string": 406
+          },
+          "records_present": 406,
+          "value_occurrences": 406,
+          "nonempty_records": 406,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "0x351db1",
+            "0x3e7",
+            "0x5001929"
+          ],
+          "approximate_unique_values": "5",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "EventData.OriginalFileName",
+          "data_types": {
+            "string": 406
+          },
+          "records_present": 406,
+          "value_occurrences": 406,
+          "nonempty_records": 406,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:c1c5c43c54]",
+            "[REDACTED:e031474786]",
+            "[REDACTED:7d1e9006ba]"
+          ],
+          "approximate_unique_values": "17",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "EventData.ParentCommandLine",
+          "data_types": {
+            "string": 406
+          },
+          "records_present": 406,
+          "value_occurrences": 406,
+          "nonempty_records": 406,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:350b51250d]",
+            "[REDACTED:3d2a91d286]",
+            "[REDACTED:566f9d286c]"
+          ],
+          "approximate_unique_values": "26",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "EventData.ParentImage",
+          "data_types": {
+            "string": 406
+          },
+          "records_present": 406,
+          "value_occurrences": 406,
+          "nonempty_records": 406,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:b0b1bafd51]",
+            "[REDACTED:61ed4f85c9]",
+            "[REDACTED:c904c935a5]"
+          ],
+          "approximate_unique_values": "7",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "EventData.ParentProcessGuid",
+          "data_types": {
+            "guid": 406
+          },
+          "records_present": 406,
+          "value_occurrences": 406,
+          "nonempty_records": 406,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:f47be9aeb4]",
+            "[REDACTED:28217cab13]",
+            "[REDACTED:195c58b41d]"
+          ],
+          "approximate_unique_values": "48",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "EventData.ParentProcessId",
+          "data_types": {
+            "integer": 406
+          },
+          "records_present": 406,
+          "value_occurrences": 406,
+          "nonempty_records": 406,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "5796",
+            "588",
+            "6484"
+          ],
+          "approximate_unique_values": "47",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "EventData.ProcessGuid",
+          "data_types": {
+            "guid": 406
+          },
+          "records_present": 406,
+          "value_occurrences": 406,
+          "nonempty_records": 406,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:9df5b228bc]",
+            "[REDACTED:bf53800851]",
+            "[REDACTED:8c52d91ea3]"
+          ],
+          "approximate_unique_values": "406",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "EventData.ProcessId",
+          "data_types": {
+            "integer": 406
+          },
+          "records_present": 406,
+          "value_occurrences": 406,
+          "nonempty_records": 406,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "5784",
+            "8476",
+            "4396"
+          ],
+          "approximate_unique_values": "367",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "EventData.Product",
+          "data_types": {
+            "string": 406
+          },
+          "records_present": 406,
+          "value_occurrences": 406,
+          "nonempty_records": 406,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "Microsoft® Windows® Operating System",
+            "splunk Application",
+            "Splunk Application"
+          ],
+          "approximate_unique_values": "7",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "EventData.RuleName",
+          "data_types": {
+            "string": 406
+          },
+          "records_present": 406,
+          "value_occurrences": 406,
+          "nonempty_records": 406,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "-"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "EventData.TerminalSessionId",
+          "data_types": {
+            "integer": 406
+          },
+          "records_present": 406,
+          "value_occurrences": 406,
+          "nonempty_records": 406,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "2",
+            "0"
+          ],
+          "approximate_unique_values": "2",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "EventData.User",
+          "data_types": {
+            "string": 406
+          },
+          "records_present": 406,
+          "value_occurrences": 406,
+          "nonempty_records": 406,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:6537399ab5]",
+            "[REDACTED:08c7070d6a]"
+          ],
+          "approximate_unique_values": "2",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "EventData.UtcTime",
+          "data_types": {
+            "datetime": 406
+          },
+          "records_present": 406,
+          "value_occurrences": 406,
+          "nonempty_records": 406,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "2021-03-01 22:52:57.032",
+            "2021-03-01 22:53:00.064",
+            "2021-03-01 22:53:05.583"
+          ],
+          "approximate_unique_values": "406",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Channel",
+          "data_types": {
+            "string": 406
+          },
+          "records_present": 406,
+          "value_occurrences": 406,
+          "nonempty_records": 406,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "Microsoft-Windows-Sysmon/Operational"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Computer",
+          "data_types": {
+            "string": 406
+          },
+          "records_present": 406,
+          "value_occurrences": 406,
+          "nonempty_records": 406,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:71f7fb8e77]",
+            "[REDACTED:0c3bc1c35f]",
+            "[REDACTED:79936e6ae4]"
+          ],
+          "approximate_unique_values": "3",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "System.Correlation",
+          "data_types": {},
+          "records_present": 406,
+          "value_occurrences": 406,
+          "nonempty_records": 0,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 0.0,
+          "redacted_example_values": [],
+          "approximate_unique_values": "0",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.EventID",
+          "data_types": {
+            "integer": 406
+          },
+          "records_present": 406,
+          "value_occurrences": 406,
+          "nonempty_records": 406,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "1"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.EventRecordID",
+          "data_types": {
+            "integer": 406
+          },
+          "records_present": 406,
+          "value_occurrences": 406,
+          "nonempty_records": 406,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "1694544",
+            "1695118",
+            "1695295"
+          ],
+          "approximate_unique_values": "406",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Execution",
+          "data_types": {},
+          "records_present": 406,
+          "value_occurrences": 406,
+          "nonempty_records": 0,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 0.0,
+          "redacted_example_values": [],
+          "approximate_unique_values": "0",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Execution.@ProcessID",
+          "data_types": {
+            "integer": 406
+          },
+          "records_present": 406,
+          "value_occurrences": 406,
+          "nonempty_records": 406,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "1936",
+            "1764",
+            "92"
+          ],
+          "approximate_unique_values": "3",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "System.Execution.@ThreadID",
+          "data_types": {
+            "integer": 406
+          },
+          "records_present": 406,
+          "value_occurrences": 406,
+          "nonempty_records": 406,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "3184",
+            "3112",
+            "2284"
+          ],
+          "approximate_unique_values": "3",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Keywords",
+          "data_types": {
+            "string": 406
+          },
+          "records_present": 406,
+          "value_occurrences": 406,
+          "nonempty_records": 406,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "0x8000000000000000"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Level",
+          "data_types": {
+            "integer": 406
+          },
+          "records_present": 406,
+          "value_occurrences": 406,
+          "nonempty_records": 406,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "4"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Opcode",
+          "data_types": {
+            "integer": 406
+          },
+          "records_present": 406,
+          "value_occurrences": 406,
+          "nonempty_records": 406,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "0"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Provider",
+          "data_types": {},
+          "records_present": 406,
+          "value_occurrences": 406,
+          "nonempty_records": 0,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 0.0,
+          "redacted_example_values": [],
+          "approximate_unique_values": "0",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Provider.@Guid",
+          "data_types": {
+            "guid": 406
+          },
+          "records_present": 406,
+          "value_occurrences": 406,
+          "nonempty_records": 406,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:259563d761]"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "System.Provider.@Name",
+          "data_types": {
+            "string": 406
+          },
+          "records_present": 406,
+          "value_occurrences": 406,
+          "nonempty_records": 406,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "Microsoft-Windows-Sysmon"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Security",
+          "data_types": {},
+          "records_present": 406,
+          "value_occurrences": 406,
+          "nonempty_records": 0,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 0.0,
+          "redacted_example_values": [],
+          "approximate_unique_values": "0",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Security.@UserID",
+          "data_types": {
+            "string": 406
+          },
+          "records_present": 406,
+          "value_occurrences": 406,
+          "nonempty_records": 406,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:593347bdfc]"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "System.Task",
+          "data_types": {
+            "integer": 406
+          },
+          "records_present": 406,
+          "value_occurrences": 406,
+          "nonempty_records": 406,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "1"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.TimeCreated",
+          "data_types": {},
+          "records_present": 406,
+          "value_occurrences": 406,
+          "nonempty_records": 0,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 0.0,
+          "redacted_example_values": [],
+          "approximate_unique_values": "0",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.TimeCreated.@SystemTime",
+          "data_types": {
+            "string": 406
+          },
+          "records_present": 406,
+          "value_occurrences": 406,
+          "nonempty_records": 406,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "2021-03-01T22:52:57.036632000Z",
+            "2021-03-01T22:53:00.070572800Z",
+            "2021-03-01T22:53:05.588515700Z"
+          ],
+          "approximate_unique_values": "406",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Version",
+          "data_types": {
+            "integer": 406
+          },
+          "records_present": 406,
+          "value_occurrences": 406,
+          "nonempty_records": 406,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "5"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        }
+      ]
+    },
+    "3": {
+      "event_count": 979,
+      "provider_distribution": {
+        "Microsoft-Windows-Sysmon": 979
+      },
+      "verified_meaning": "Network Connect",
+      "meaning_verification_status": "已由 Provider 与字段结构验证",
+      "signature_field_coverage": {
+        "EventData.ProcessGuid": 1.0,
+        "EventData.SourceIp": 1.0,
+        "EventData.DestinationIp": 1.0,
+        "EventData.DestinationPort": 1.0
+      },
+      "fields": [
+        {
+          "field": "EventData.DestinationHostname",
+          "data_types": {
+            "string": 979
+          },
+          "records_present": 979,
+          "value_occurrences": 979,
+          "nonempty_records": 979,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:3973e022e9]",
+            "[REDACTED:e2e3fca6a3]",
+            "[REDACTED:71f7fb8e77]"
+          ],
+          "approximate_unique_values": "25",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "EventData.DestinationIp",
+          "data_types": {
+            "ip_address": 979
+          },
+          "records_present": 979,
+          "value_occurrences": 979,
+          "nonempty_records": 979,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:13711c60df]",
+            "[REDACTED:499f045338]",
+            "[REDACTED:b6cf5bd608]"
+          ],
+          "approximate_unique_values": "43",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "EventData.DestinationIsIpv6",
+          "data_types": {
+            "boolean": 979
+          },
+          "records_present": 979,
+          "value_occurrences": 979,
+          "nonempty_records": 979,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:fcbcf16590]",
+            "[REDACTED:b5bea41b6c]"
+          ],
+          "approximate_unique_values": "2",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "EventData.DestinationPort",
+          "data_types": {
+            "integer": 979
+          },
+          "records_present": 979,
+          "value_occurrences": 979,
+          "nonempty_records": 979,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "8000",
+            "53",
+            "65336"
+          ],
+          "approximate_unique_values": "161",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "EventData.DestinationPortName",
+          "data_types": {
+            "string": 979
+          },
+          "records_present": 979,
+          "value_occurrences": 979,
+          "nonempty_records": 979,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "-",
+            "domain",
+            "https"
+          ],
+          "approximate_unique_values": "11",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "EventData.Image",
+          "data_types": {
+            "string": 979
+          },
+          "records_present": 979,
+          "value_occurrences": 979,
+          "nonempty_records": 979,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:13506f0548]",
+            "[REDACTED:d2b89be82f]",
+            "[REDACTED:c904c935a5]"
+          ],
+          "approximate_unique_values": "14",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "EventData.Initiated",
+          "data_types": {
+            "boolean": 979
+          },
+          "records_present": 979,
+          "value_occurrences": 979,
+          "nonempty_records": 979,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "true",
+            "false"
+          ],
+          "approximate_unique_values": "2",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "EventData.ProcessGuid",
+          "data_types": {
+            "guid": 979
+          },
+          "records_present": 979,
+          "value_occurrences": 979,
+          "nonempty_records": 979,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:bf399040d7]",
+            "[REDACTED:935537639a]",
+            "[REDACTED:195c58b41d]"
+          ],
+          "approximate_unique_values": "44",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "EventData.ProcessId",
+          "data_types": {
+            "integer": 979
+          },
+          "records_present": 979,
+          "value_occurrences": 979,
+          "nonempty_records": 979,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "2272",
+            "2664",
+            "6484"
+          ],
+          "approximate_unique_values": "54",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "EventData.Protocol",
+          "data_types": {
+            "string": 979
+          },
+          "records_present": 979,
+          "value_occurrences": 979,
+          "nonempty_records": 979,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "tcp",
+            "udp"
+          ],
+          "approximate_unique_values": "2",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "EventData.RuleName",
+          "data_types": {
+            "string": 979
+          },
+          "records_present": 979,
+          "value_occurrences": 979,
+          "nonempty_records": 979,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "-"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "EventData.SourceHostname",
+          "data_types": {
+            "string": 979
+          },
+          "records_present": 979,
+          "value_occurrences": 979,
+          "nonempty_records": 979,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:71f7fb8e77]",
+            "[REDACTED:3973e022e9]",
+            "[REDACTED:0c3bc1c35f]"
+          ],
+          "approximate_unique_values": "4",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "EventData.SourceIp",
+          "data_types": {
+            "ip_address": 979
+          },
+          "records_present": 979,
+          "value_occurrences": 979,
+          "nonempty_records": 979,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:54f6a0f7cd]",
+            "[REDACTED:a212da0156]",
+            "[REDACTED:b6cf5bd608]"
+          ],
+          "approximate_unique_values": "10",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "EventData.SourceIsIpv6",
+          "data_types": {
+            "boolean": 979
+          },
+          "records_present": 979,
+          "value_occurrences": 979,
+          "nonempty_records": 979,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:fcbcf16590]",
+            "[REDACTED:b5bea41b6c]"
+          ],
+          "approximate_unique_values": "2",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "EventData.SourcePort",
+          "data_types": {
+            "integer": 979
+          },
+          "records_present": 979,
+          "value_occurrences": 979,
+          "nonempty_records": 979,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "55106",
+            "62700",
+            "53"
+          ],
+          "approximate_unique_values": "562",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "EventData.SourcePortName",
+          "data_types": {
+            "string": 979
+          },
+          "records_present": 979,
+          "value_occurrences": 979,
+          "nonempty_records": 979,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "-",
+            "domain",
+            "netbios-dgm"
+          ],
+          "approximate_unique_values": "5",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "EventData.User",
+          "data_types": {
+            "string": 979
+          },
+          "records_present": 979,
+          "value_occurrences": 979,
+          "nonempty_records": 979,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:08c7070d6a]",
+            "[REDACTED:3973e022e9]",
+            "[REDACTED:6537399ab5]"
+          ],
+          "approximate_unique_values": "5",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "EventData.UtcTime",
+          "data_types": {
+            "datetime": 979
+          },
+          "records_present": 979,
+          "value_occurrences": 979,
+          "nonempty_records": 979,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "2021-03-01 22:52:41.424",
+            "2021-03-01 22:52:41.302",
+            "2021-03-01 22:52:41.299"
+          ],
+          "approximate_unique_values": "878",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Channel",
+          "data_types": {
+            "string": 979
+          },
+          "records_present": 979,
+          "value_occurrences": 979,
+          "nonempty_records": 979,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "Microsoft-Windows-Sysmon/Operational"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Computer",
+          "data_types": {
+            "string": 979
+          },
+          "records_present": 979,
+          "value_occurrences": 979,
+          "nonempty_records": 979,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:71f7fb8e77]",
+            "[REDACTED:0c3bc1c35f]",
+            "[REDACTED:79936e6ae4]"
+          ],
+          "approximate_unique_values": "3",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "System.Correlation",
+          "data_types": {},
+          "records_present": 979,
+          "value_occurrences": 979,
+          "nonempty_records": 0,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 0.0,
+          "redacted_example_values": [],
+          "approximate_unique_values": "0",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.EventID",
+          "data_types": {
+            "integer": 979
+          },
+          "records_present": 979,
+          "value_occurrences": 979,
+          "nonempty_records": 979,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "3"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.EventRecordID",
+          "data_types": {
+            "integer": 979
+          },
+          "records_present": 979,
+          "value_occurrences": 979,
+          "nonempty_records": 979,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "1694345",
+            "1694344",
+            "1694343"
+          ],
+          "approximate_unique_values": "979",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Execution",
+          "data_types": {},
+          "records_present": 979,
+          "value_occurrences": 979,
+          "nonempty_records": 0,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 0.0,
+          "redacted_example_values": [],
+          "approximate_unique_values": "0",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Execution.@ProcessID",
+          "data_types": {
+            "integer": 979
+          },
+          "records_present": 979,
+          "value_occurrences": 979,
+          "nonempty_records": 979,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "1936",
+            "1764",
+            "92"
+          ],
+          "approximate_unique_values": "3",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "System.Execution.@ThreadID",
+          "data_types": {
+            "integer": 979
+          },
+          "records_present": 979,
+          "value_occurrences": 979,
+          "nonempty_records": 979,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "3196",
+            "3124",
+            "2536"
+          ],
+          "approximate_unique_values": "3",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Keywords",
+          "data_types": {
+            "string": 979
+          },
+          "records_present": 979,
+          "value_occurrences": 979,
+          "nonempty_records": 979,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "0x8000000000000000"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Level",
+          "data_types": {
+            "integer": 979
+          },
+          "records_present": 979,
+          "value_occurrences": 979,
+          "nonempty_records": 979,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "4"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Opcode",
+          "data_types": {
+            "integer": 979
+          },
+          "records_present": 979,
+          "value_occurrences": 979,
+          "nonempty_records": 979,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "0"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Provider",
+          "data_types": {},
+          "records_present": 979,
+          "value_occurrences": 979,
+          "nonempty_records": 0,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 0.0,
+          "redacted_example_values": [],
+          "approximate_unique_values": "0",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Provider.@Guid",
+          "data_types": {
+            "guid": 979
+          },
+          "records_present": 979,
+          "value_occurrences": 979,
+          "nonempty_records": 979,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:259563d761]"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "System.Provider.@Name",
+          "data_types": {
+            "string": 979
+          },
+          "records_present": 979,
+          "value_occurrences": 979,
+          "nonempty_records": 979,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "Microsoft-Windows-Sysmon"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Security",
+          "data_types": {},
+          "records_present": 979,
+          "value_occurrences": 979,
+          "nonempty_records": 0,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 0.0,
+          "redacted_example_values": [],
+          "approximate_unique_values": "0",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Security.@UserID",
+          "data_types": {
+            "string": 979
+          },
+          "records_present": 979,
+          "value_occurrences": 979,
+          "nonempty_records": 979,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:593347bdfc]"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "System.Task",
+          "data_types": {
+            "integer": 979
+          },
+          "records_present": 979,
+          "value_occurrences": 979,
+          "nonempty_records": 979,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "3"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.TimeCreated",
+          "data_types": {},
+          "records_present": 979,
+          "value_occurrences": 979,
+          "nonempty_records": 0,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 0.0,
+          "redacted_example_values": [],
+          "approximate_unique_values": "0",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.TimeCreated.@SystemTime",
+          "data_types": {
+            "string": 979
+          },
+          "records_present": 979,
+          "value_occurrences": 979,
+          "nonempty_records": 979,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "2021-03-01T22:52:49.817210700Z",
+            "2021-03-01T22:52:49.817195200Z",
+            "2021-03-01T22:52:49.817170900Z"
+          ],
+          "approximate_unique_values": "979",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Version",
+          "data_types": {
+            "integer": 979
+          },
+          "records_present": 979,
+          "value_occurrences": 979,
+          "nonempty_records": 979,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "5"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        }
+      ]
+    },
+    "7": {
+      "event_count": 11,
+      "provider_distribution": {
+        "Microsoft-Windows-Sysmon": 11
+      },
+      "verified_meaning": "Image Load",
+      "meaning_verification_status": "已由 Provider 与字段结构验证",
+      "signature_field_coverage": {
+        "EventData.ProcessGuid": 1.0,
+        "EventData.ImageLoaded": 1.0,
+        "EventData.Hashes": 1.0
+      },
+      "fields": [
+        {
+          "field": "EventData.Company",
+          "data_types": {
+            "string": 11
+          },
+          "records_present": 11,
+          "value_occurrences": 11,
+          "nonempty_records": 11,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "Microsoft Corporation"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "EventData.Description",
+          "data_types": {
+            "string": 11
+          },
+          "records_present": 11,
+          "value_occurrences": 11,
+          "nonempty_records": 11,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:0824709c38]",
+            "[REDACTED:eae834c64a]",
+            "[REDACTED:37909471e4]"
+          ],
+          "approximate_unique_values": "5",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "EventData.FileVersion",
+          "data_types": {
+            "string": 11
+          },
+          "records_present": 11,
+          "value_occurrences": 11,
+          "nonempty_records": 11,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "10.0.14393.2969 (rs1_release.190503-1820)",
+            "10.0.14393.2273 (rs1_release_1.180427-1811)",
+            "10.0.14393.0 (rs1_release.160715-1616)"
+          ],
+          "approximate_unique_values": "4",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "EventData.Hashes",
+          "data_types": {
+            "string": 11
+          },
+          "records_present": 11,
+          "value_occurrences": 11,
+          "nonempty_records": 11,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:4d6da4c2d3]",
+            "[REDACTED:1e15e6c7dd]",
+            "[REDACTED:0ac897d766]"
+          ],
+          "approximate_unique_values": "5",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "EventData.Image",
+          "data_types": {
+            "string": 11
+          },
+          "records_present": 11,
+          "value_occurrences": 11,
+          "nonempty_records": 11,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:53dadc40bb]"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "EventData.ImageLoaded",
+          "data_types": {
+            "string": 11
+          },
+          "records_present": 11,
+          "value_occurrences": 11,
+          "nonempty_records": 11,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:9d785ebb8f]",
+            "[REDACTED:36db1f60b9]",
+            "[REDACTED:34e4fac8d8]"
+          ],
+          "approximate_unique_values": "5",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "EventData.OriginalFileName",
+          "data_types": {
+            "string": 11
+          },
+          "records_present": 11,
+          "value_occurrences": 11,
+          "nonempty_records": 11,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:c4e8d8d3ab]",
+            "[REDACTED:609c79a09e]",
+            "[REDACTED:2cb2eda11e]"
+          ],
+          "approximate_unique_values": "5",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "EventData.ProcessGuid",
+          "data_types": {
+            "guid": 11
+          },
+          "records_present": 11,
+          "value_occurrences": 11,
+          "nonempty_records": 11,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:39ef5fdd8f]",
+            "[REDACTED:8cc0e1717c]"
+          ],
+          "approximate_unique_values": "2",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "EventData.ProcessId",
+          "data_types": {
+            "integer": 11
+          },
+          "records_present": 11,
+          "value_occurrences": 11,
+          "nonempty_records": 11,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "5596",
+            "6956"
+          ],
+          "approximate_unique_values": "2",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "EventData.Product",
+          "data_types": {
+            "string": 11
+          },
+          "records_present": 11,
+          "value_occurrences": 11,
+          "nonempty_records": 11,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "Microsoft® Windows® Operating System"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "EventData.RuleName",
+          "data_types": {
+            "string": 11
+          },
+          "records_present": 11,
+          "value_occurrences": 11,
+          "nonempty_records": 11,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "-"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "EventData.Signature",
+          "data_types": {
+            "string": 11
+          },
+          "records_present": 11,
+          "value_occurrences": 11,
+          "nonempty_records": 11,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "Microsoft Windows"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "EventData.SignatureStatus",
+          "data_types": {
+            "string": 11
+          },
+          "records_present": 11,
+          "value_occurrences": 11,
+          "nonempty_records": 11,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "Valid"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "EventData.Signed",
+          "data_types": {
+            "boolean": 11
+          },
+          "records_present": 11,
+          "value_occurrences": 11,
+          "nonempty_records": 11,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "true"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "EventData.UtcTime",
+          "data_types": {
+            "datetime": 11
+          },
+          "records_present": 11,
+          "value_occurrences": 11,
+          "nonempty_records": 11,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "2021-03-01 22:55:41.724",
+            "2021-03-05 20:03:30.987",
+            "2021-03-05 20:03:30.972"
+          ],
+          "approximate_unique_values": "9",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Channel",
+          "data_types": {
+            "string": 11
+          },
+          "records_present": 11,
+          "value_occurrences": 11,
+          "nonempty_records": 11,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "Microsoft-Windows-Sysmon/Operational"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Computer",
+          "data_types": {
+            "string": 11
+          },
+          "records_present": 11,
+          "value_occurrences": 11,
+          "nonempty_records": 11,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:71f7fb8e77]",
+            "[REDACTED:79936e6ae4]"
+          ],
+          "approximate_unique_values": "2",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "System.Correlation",
+          "data_types": {},
+          "records_present": 11,
+          "value_occurrences": 11,
+          "nonempty_records": 0,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 0.0,
+          "redacted_example_values": [],
+          "approximate_unique_values": "0",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.EventID",
+          "data_types": {
+            "integer": 11
+          },
+          "records_present": 11,
+          "value_occurrences": 11,
+          "nonempty_records": 11,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "7"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.EventRecordID",
+          "data_types": {
+            "integer": 11
+          },
+          "records_present": 11,
+          "value_occurrences": 11,
+          "nonempty_records": 11,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "1697505",
+            "35001",
+            "35000"
+          ],
+          "approximate_unique_values": "11",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Execution",
+          "data_types": {},
+          "records_present": 11,
+          "value_occurrences": 11,
+          "nonempty_records": 0,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 0.0,
+          "redacted_example_values": [],
+          "approximate_unique_values": "0",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Execution.@ProcessID",
+          "data_types": {
+            "integer": 11
+          },
+          "records_present": 11,
+          "value_occurrences": 11,
+          "nonempty_records": 11,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "1936",
+            "92"
+          ],
+          "approximate_unique_values": "2",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "System.Execution.@ThreadID",
+          "data_types": {
+            "integer": 11
+          },
+          "records_present": 11,
+          "value_occurrences": 11,
+          "nonempty_records": 11,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "3192",
+            "2284"
+          ],
+          "approximate_unique_values": "2",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Keywords",
+          "data_types": {
+            "string": 11
+          },
+          "records_present": 11,
+          "value_occurrences": 11,
+          "nonempty_records": 11,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "0x8000000000000000"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Level",
+          "data_types": {
+            "integer": 11
+          },
+          "records_present": 11,
+          "value_occurrences": 11,
+          "nonempty_records": 11,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "4"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Opcode",
+          "data_types": {
+            "integer": 11
+          },
+          "records_present": 11,
+          "value_occurrences": 11,
+          "nonempty_records": 11,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "0"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Provider",
+          "data_types": {},
+          "records_present": 11,
+          "value_occurrences": 11,
+          "nonempty_records": 0,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 0.0,
+          "redacted_example_values": [],
+          "approximate_unique_values": "0",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Provider.@Guid",
+          "data_types": {
+            "guid": 11
+          },
+          "records_present": 11,
+          "value_occurrences": 11,
+          "nonempty_records": 11,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:259563d761]"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "System.Provider.@Name",
+          "data_types": {
+            "string": 11
+          },
+          "records_present": 11,
+          "value_occurrences": 11,
+          "nonempty_records": 11,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "Microsoft-Windows-Sysmon"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Security",
+          "data_types": {},
+          "records_present": 11,
+          "value_occurrences": 11,
+          "nonempty_records": 0,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 0.0,
+          "redacted_example_values": [],
+          "approximate_unique_values": "0",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Security.@UserID",
+          "data_types": {
+            "string": 11
+          },
+          "records_present": 11,
+          "value_occurrences": 11,
+          "nonempty_records": 11,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:593347bdfc]"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "System.Task",
+          "data_types": {
+            "integer": 11
+          },
+          "records_present": 11,
+          "value_occurrences": 11,
+          "nonempty_records": 11,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "7"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.TimeCreated",
+          "data_types": {},
+          "records_present": 11,
+          "value_occurrences": 11,
+          "nonempty_records": 0,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 0.0,
+          "redacted_example_values": [],
+          "approximate_unique_values": "0",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.TimeCreated.@SystemTime",
+          "data_types": {
+            "string": 11
+          },
+          "records_present": 11,
+          "value_occurrences": 11,
+          "nonempty_records": 11,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "2021-03-01T22:55:41.750042700Z",
+            "2021-03-05T20:03:30.990070900Z",
+            "2021-03-05T20:03:30.986557700Z"
+          ],
+          "approximate_unique_values": "11",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Version",
+          "data_types": {
+            "integer": 11
+          },
+          "records_present": 11,
+          "value_occurrences": 11,
+          "nonempty_records": 11,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "3"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        }
+      ]
+    },
+    "10": {
+      "event_count": 16150,
+      "provider_distribution": {
+        "Microsoft-Windows-Sysmon": 16150
+      },
+      "verified_meaning": "Process Access",
+      "meaning_verification_status": "已由 Provider 与字段结构验证",
+      "signature_field_coverage": {
+        "EventData.SourceProcessGUID": 1.0,
+        "EventData.TargetProcessGUID": 1.0,
+        "EventData.GrantedAccess": 1.0
+      },
+      "fields": [
+        {
+          "field": "EventData.CallTrace",
+          "data_types": {
+            "string": 16150
+          },
+          "records_present": 16150,
+          "value_occurrences": 16150,
+          "nonempty_records": 16150,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "C:\\Windows\\SYSTEM32\\ntdll.dll+a6084|c:\\windows\\system32\\themeservice.dll+235b|c:\\windows\\system32\\themeservice.dll+1ed0|",
+            "C:\\Windows\\SYSTEM32\\ntdll.dll+a6084|c:\\windows\\system32\\themeservice.dll+144a|c:\\windows\\system32\\themeservice.dll+4175|",
+            "C:\\Windows\\SYSTEM32\\ntdll.dll+a6084|C:\\Windows\\System32\\KERNELBASE.dll+221bd|c:\\windows\\system32\\rpcss.dll+5296|C:\\Windo"
+          ],
+          "approximate_unique_values": "236",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "EventData.GrantedAccess",
+          "data_types": {
+            "string": 16150
+          },
+          "records_present": 16150,
+          "value_occurrences": 16150,
+          "nonempty_records": 16150,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "0x1400",
+            "0x1478",
+            "0x1000"
+          ],
+          "approximate_unique_values": "14",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "EventData.RuleName",
+          "data_types": {
+            "string": 16150
+          },
+          "records_present": 16150,
+          "value_occurrences": 16150,
+          "nonempty_records": 16150,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "-"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "EventData.SourceImage",
+          "data_types": {
+            "string": 16150
+          },
+          "records_present": 16150,
+          "value_occurrences": 16150,
+          "nonempty_records": 16150,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:6d7f6dfd4f]",
+            "[REDACTED:1e8e2eddef]",
+            "[REDACTED:6e06b06abb]"
+          ],
+          "approximate_unique_values": "19",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "EventData.SourceProcessGUID",
+          "data_types": {
+            "guid": 16150
+          },
+          "records_present": 16150,
+          "value_occurrences": 16150,
+          "nonempty_records": 16150,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:e4e11b3a8b]",
+            "[REDACTED:28217cab13]",
+            "[REDACTED:a12bcff035]"
+          ],
+          "approximate_unique_values": "283",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "EventData.SourceProcessId",
+          "data_types": {
+            "integer": 16150
+          },
+          "records_present": 16150,
+          "value_occurrences": 16150,
+          "nonempty_records": 16150,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "1540",
+            "588",
+            "4944"
+          ],
+          "approximate_unique_values": "267",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "EventData.SourceThreadId",
+          "data_types": {
+            "integer": 16150
+          },
+          "records_present": 16150,
+          "value_occurrences": 16150,
+          "nonempty_records": 16150,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "7628",
+            "1572",
+            "904"
+          ],
+          "approximate_unique_values": "348",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "EventData.TargetImage",
+          "data_types": {
+            "string": 16150
+          },
+          "records_present": 16150,
+          "value_occurrences": 16150,
+          "nonempty_records": 16150,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:3fffff1f0e]",
+            "[REDACTED:1214810be7]",
+            "[REDACTED:035ad1fc8c]"
+          ],
+          "approximate_unique_values": "52",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "EventData.TargetProcessGUID",
+          "data_types": {
+            "guid": 16150
+          },
+          "records_present": 16150,
+          "value_occurrences": 16150,
+          "nonempty_records": 16150,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:13f653a1c4]",
+            "[REDACTED:2ee96f3b49]",
+            "[REDACTED:e58f9c7f74]"
+          ],
+          "approximate_unique_values": "629",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "EventData.TargetProcessId",
+          "data_types": {
+            "integer": 16150
+          },
+          "records_present": 16150,
+          "value_occurrences": 16150,
+          "nonempty_records": 16150,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "8352",
+            "5636",
+            "2752"
+          ],
+          "approximate_unique_values": "570",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "EventData.UtcTime",
+          "data_types": {
+            "datetime": 16150
+          },
+          "records_present": 16150,
+          "value_occurrences": 16150,
+          "nonempty_records": 16150,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "2021-03-01 22:52:55.950",
+            "2021-03-01 22:52:55.943",
+            "2021-03-01 22:52:55.926"
+          ],
+          "approximate_unique_values": "1822",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Channel",
+          "data_types": {
+            "string": 16150
+          },
+          "records_present": 16150,
+          "value_occurrences": 16150,
+          "nonempty_records": 16150,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "Microsoft-Windows-Sysmon/Operational"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Computer",
+          "data_types": {
+            "string": 16150
+          },
+          "records_present": 16150,
+          "value_occurrences": 16150,
+          "nonempty_records": 16150,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:71f7fb8e77]",
+            "[REDACTED:0c3bc1c35f]",
+            "[REDACTED:79936e6ae4]"
+          ],
+          "approximate_unique_values": "3",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "System.Correlation",
+          "data_types": {},
+          "records_present": 16150,
+          "value_occurrences": 16150,
+          "nonempty_records": 0,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 0.0,
+          "redacted_example_values": [],
+          "approximate_unique_values": "0",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.EventID",
+          "data_types": {
+            "integer": 16150
+          },
+          "records_present": 16150,
+          "value_occurrences": 16150,
+          "nonempty_records": 16150,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "10"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.EventRecordID",
+          "data_types": {
+            "integer": 16150
+          },
+          "records_present": 16150,
+          "value_occurrences": 16150,
+          "nonempty_records": 16150,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "1694423",
+            "1694422",
+            "1694421"
+          ],
+          "approximate_unique_values": ">=5000",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Execution",
+          "data_types": {},
+          "records_present": 16150,
+          "value_occurrences": 16150,
+          "nonempty_records": 0,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 0.0,
+          "redacted_example_values": [],
+          "approximate_unique_values": "0",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Execution.@ProcessID",
+          "data_types": {
+            "integer": 16150
+          },
+          "records_present": 16150,
+          "value_occurrences": 16150,
+          "nonempty_records": 16150,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "1936",
+            "1764",
+            "92"
+          ],
+          "approximate_unique_values": "3",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "System.Execution.@ThreadID",
+          "data_types": {
+            "integer": 16150
+          },
+          "records_present": 16150,
+          "value_occurrences": 16150,
+          "nonempty_records": 16150,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "3184",
+            "3112",
+            "2284"
+          ],
+          "approximate_unique_values": "3",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Keywords",
+          "data_types": {
+            "string": 16150
+          },
+          "records_present": 16150,
+          "value_occurrences": 16150,
+          "nonempty_records": 16150,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "0x8000000000000000"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Level",
+          "data_types": {
+            "integer": 16150
+          },
+          "records_present": 16150,
+          "value_occurrences": 16150,
+          "nonempty_records": 16150,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "4"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Opcode",
+          "data_types": {
+            "integer": 16150
+          },
+          "records_present": 16150,
+          "value_occurrences": 16150,
+          "nonempty_records": 16150,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "0"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Provider",
+          "data_types": {},
+          "records_present": 16150,
+          "value_occurrences": 16150,
+          "nonempty_records": 0,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 0.0,
+          "redacted_example_values": [],
+          "approximate_unique_values": "0",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Provider.@Guid",
+          "data_types": {
+            "guid": 16150
+          },
+          "records_present": 16150,
+          "value_occurrences": 16150,
+          "nonempty_records": 16150,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:259563d761]"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "System.Provider.@Name",
+          "data_types": {
+            "string": 16150
+          },
+          "records_present": 16150,
+          "value_occurrences": 16150,
+          "nonempty_records": 16150,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "Microsoft-Windows-Sysmon"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Security",
+          "data_types": {},
+          "records_present": 16150,
+          "value_occurrences": 16150,
+          "nonempty_records": 0,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 0.0,
+          "redacted_example_values": [],
+          "approximate_unique_values": "0",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Security.@UserID",
+          "data_types": {
+            "string": 16150
+          },
+          "records_present": 16150,
+          "value_occurrences": 16150,
+          "nonempty_records": 16150,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:593347bdfc]"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "System.Task",
+          "data_types": {
+            "integer": 16150
+          },
+          "records_present": 16150,
+          "value_occurrences": 16150,
+          "nonempty_records": 16150,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "10"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.TimeCreated",
+          "data_types": {},
+          "records_present": 16150,
+          "value_occurrences": 16150,
+          "nonempty_records": 0,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 0.0,
+          "redacted_example_values": [],
+          "approximate_unique_values": "0",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.TimeCreated.@SystemTime",
+          "data_types": {
+            "string": 16150
+          },
+          "records_present": 16150,
+          "value_occurrences": 16150,
+          "nonempty_records": 16150,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "2021-03-01T22:52:55.950895200Z",
+            "2021-03-01T22:52:55.950769300Z",
+            "2021-03-01T22:52:55.944145100Z"
+          ],
+          "approximate_unique_values": ">=5000",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Version",
+          "data_types": {
+            "integer": 16150
+          },
+          "records_present": 16150,
+          "value_occurrences": 16150,
+          "nonempty_records": 16150,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "3"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        }
+      ]
+    },
+    "11": {
+      "event_count": 243,
+      "provider_distribution": {
+        "Microsoft-Windows-Sysmon": 243
+      },
+      "verified_meaning": "File Create",
+      "meaning_verification_status": "已由 Provider 与字段结构验证",
+      "signature_field_coverage": {
+        "EventData.ProcessGuid": 1.0,
+        "EventData.TargetFilename": 1.0,
+        "EventData.CreationUtcTime": 1.0
+      },
+      "fields": [
+        {
+          "field": "EventData.CreationUtcTime",
+          "data_types": {
+            "datetime": 243
+          },
+          "records_present": 243,
+          "value_occurrences": 243,
+          "nonempty_records": 243,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "2021-03-01 22:52:57.207",
+            "2021-03-01 22:53:20.614",
+            "2021-03-01 22:53:21.556"
+          ],
+          "approximate_unique_values": "138",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "EventData.Image",
+          "data_types": {
+            "string": 243
+          },
+          "records_present": 243,
+          "value_occurrences": 243,
+          "nonempty_records": 243,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:53dadc40bb]",
+            "[REDACTED:258a8469b9]",
+            "[REDACTED:675796b271]"
+          ],
+          "approximate_unique_values": "4",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "EventData.ProcessGuid",
+          "data_types": {
+            "guid": 243
+          },
+          "records_present": 243,
+          "value_occurrences": 243,
+          "nonempty_records": 243,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:9df5b228bc]",
+            "[REDACTED:2a9736496f]",
+            "[REDACTED:0bd3b3424f]"
+          ],
+          "approximate_unique_values": "128",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "EventData.ProcessId",
+          "data_types": {
+            "integer": 243
+          },
+          "records_present": 243,
+          "value_occurrences": 243,
+          "nonempty_records": 243,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "5784",
+            "8160",
+            "7228"
+          ],
+          "approximate_unique_values": "127",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "EventData.RuleName",
+          "data_types": {
+            "string": 243
+          },
+          "records_present": 243,
+          "value_occurrences": 243,
+          "nonempty_records": 243,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "-",
+            "DLL",
+            "EXE"
+          ],
+          "approximate_unique_values": "3",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "EventData.TargetFilename",
+          "data_types": {
+            "string": 243
+          },
+          "records_present": 243,
+          "value_occurrences": 243,
+          "nonempty_records": 243,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:c32a89c9d5]",
+            "[REDACTED:d511b77306]",
+            "[REDACTED:d0111ac85f]"
+          ],
+          "approximate_unique_values": "140",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "EventData.UtcTime",
+          "data_types": {
+            "datetime": 243
+          },
+          "records_present": 243,
+          "value_occurrences": 243,
+          "nonempty_records": 243,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "2021-03-01 22:52:57.207",
+            "2021-03-01 22:53:20.753",
+            "2021-03-01 22:53:20.614"
+          ],
+          "approximate_unique_values": "207",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Channel",
+          "data_types": {
+            "string": 243
+          },
+          "records_present": 243,
+          "value_occurrences": 243,
+          "nonempty_records": 243,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "Microsoft-Windows-Sysmon/Operational"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Computer",
+          "data_types": {
+            "string": 243
+          },
+          "records_present": 243,
+          "value_occurrences": 243,
+          "nonempty_records": 243,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:71f7fb8e77]",
+            "[REDACTED:0c3bc1c35f]",
+            "[REDACTED:79936e6ae4]"
+          ],
+          "approximate_unique_values": "3",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "System.Correlation",
+          "data_types": {},
+          "records_present": 243,
+          "value_occurrences": 243,
+          "nonempty_records": 0,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 0.0,
+          "redacted_example_values": [],
+          "approximate_unique_values": "0",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.EventID",
+          "data_types": {
+            "integer": 243
+          },
+          "records_present": 243,
+          "value_occurrences": 243,
+          "nonempty_records": 243,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "11"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.EventRecordID",
+          "data_types": {
+            "integer": 243
+          },
+          "records_present": 243,
+          "value_occurrences": 243,
+          "nonempty_records": 243,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "1695001",
+            "1695433",
+            "1695412"
+          ],
+          "approximate_unique_values": "243",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Execution",
+          "data_types": {},
+          "records_present": 243,
+          "value_occurrences": 243,
+          "nonempty_records": 0,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 0.0,
+          "redacted_example_values": [],
+          "approximate_unique_values": "0",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Execution.@ProcessID",
+          "data_types": {
+            "integer": 243
+          },
+          "records_present": 243,
+          "value_occurrences": 243,
+          "nonempty_records": 243,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "1936",
+            "1764",
+            "92"
+          ],
+          "approximate_unique_values": "3",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "System.Execution.@ThreadID",
+          "data_types": {
+            "integer": 243
+          },
+          "records_present": 243,
+          "value_occurrences": 243,
+          "nonempty_records": 243,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "3184",
+            "3112",
+            "2284"
+          ],
+          "approximate_unique_values": "3",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Keywords",
+          "data_types": {
+            "string": 243
+          },
+          "records_present": 243,
+          "value_occurrences": 243,
+          "nonempty_records": 243,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "0x8000000000000000"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Level",
+          "data_types": {
+            "integer": 243
+          },
+          "records_present": 243,
+          "value_occurrences": 243,
+          "nonempty_records": 243,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "4"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Opcode",
+          "data_types": {
+            "integer": 243
+          },
+          "records_present": 243,
+          "value_occurrences": 243,
+          "nonempty_records": 243,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "0"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Provider",
+          "data_types": {},
+          "records_present": 243,
+          "value_occurrences": 243,
+          "nonempty_records": 0,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 0.0,
+          "redacted_example_values": [],
+          "approximate_unique_values": "0",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Provider.@Guid",
+          "data_types": {
+            "guid": 243
+          },
+          "records_present": 243,
+          "value_occurrences": 243,
+          "nonempty_records": 243,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:259563d761]"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "System.Provider.@Name",
+          "data_types": {
+            "string": 243
+          },
+          "records_present": 243,
+          "value_occurrences": 243,
+          "nonempty_records": 243,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "Microsoft-Windows-Sysmon"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Security",
+          "data_types": {},
+          "records_present": 243,
+          "value_occurrences": 243,
+          "nonempty_records": 0,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 0.0,
+          "redacted_example_values": [],
+          "approximate_unique_values": "0",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Security.@UserID",
+          "data_types": {
+            "string": 243
+          },
+          "records_present": 243,
+          "value_occurrences": 243,
+          "nonempty_records": 243,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:593347bdfc]"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "System.Task",
+          "data_types": {
+            "integer": 243
+          },
+          "records_present": 243,
+          "value_occurrences": 243,
+          "nonempty_records": 243,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "11"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.TimeCreated",
+          "data_types": {},
+          "records_present": 243,
+          "value_occurrences": 243,
+          "nonempty_records": 0,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 0.0,
+          "redacted_example_values": [],
+          "approximate_unique_values": "0",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.TimeCreated.@SystemTime",
+          "data_types": {
+            "string": 243
+          },
+          "records_present": 243,
+          "value_occurrences": 243,
+          "nonempty_records": 243,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "2021-03-01T22:52:57.244759400Z",
+            "2021-03-01T22:53:20.754305900Z",
+            "2021-03-01T22:53:20.628718600Z"
+          ],
+          "approximate_unique_values": "243",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Version",
+          "data_types": {
+            "integer": 243
+          },
+          "records_present": 243,
+          "value_occurrences": 243,
+          "nonempty_records": 243,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "2"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        }
+      ]
+    },
+    "13": {
+      "event_count": 124,
+      "provider_distribution": {
+        "Microsoft-Windows-Sysmon": 124
+      },
+      "verified_meaning": "Registry Value Set",
+      "meaning_verification_status": "已由 Provider 与字段结构验证",
+      "signature_field_coverage": {
+        "EventData.ProcessGuid": 1.0,
+        "EventData.TargetObject": 1.0,
+        "EventData.Details": 1.0
+      },
+      "fields": [
+        {
+          "field": "EventData.Details",
+          "data_types": {
+            "string": 121,
+            "ip_address": 3
+          },
+          "records_present": 124,
+          "value_occurrences": 124,
+          "nonempty_records": 124,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "DWORD (0x00000006)",
+            "QWORD (0x00000000-0x10d049c4)",
+            "QWORD (0x01d70ee5-0x5e5ac078)"
+          ],
+          "approximate_unique_values": "63",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "EventData.EventType",
+          "data_types": {
+            "string": 124
+          },
+          "records_present": 124,
+          "value_occurrences": 124,
+          "nonempty_records": 124,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "SetValue"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "EventData.Image",
+          "data_types": {
+            "string": 124
+          },
+          "records_present": 124,
+          "value_occurrences": 124,
+          "nonempty_records": 124,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:ee6a7ef3db]",
+            "[REDACTED:6d7f6dfd4f]",
+            "[REDACTED:6d33e9f14c]"
+          ],
+          "approximate_unique_values": "4",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "EventData.ProcessGuid",
+          "data_types": {
+            "guid": 124
+          },
+          "records_present": 124,
+          "value_occurrences": 124,
+          "nonempty_records": 124,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:0a90665964]",
+            "[REDACTED:d9ecd626e7]",
+            "[REDACTED:aa4094927e]"
+          ],
+          "approximate_unique_values": "8",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "EventData.ProcessId",
+          "data_types": {
+            "integer": 124
+          },
+          "records_present": 124,
+          "value_occurrences": 124,
+          "nonempty_records": 124,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "852",
+            "1160",
+            "2516"
+          ],
+          "approximate_unique_values": "8",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "EventData.RuleName",
+          "data_types": {
+            "string": 124
+          },
+          "records_present": 124,
+          "value_occurrences": 124,
+          "nonempty_records": 124,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "-"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "EventData.TargetObject",
+          "data_types": {
+            "string": 124
+          },
+          "records_present": 124,
+          "value_occurrences": 124,
+          "nonempty_records": 124,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "HKLM\\System\\CurrentControlSet\\Services\\W32Time\\SecureTimeLimits\\RunTime\\SecureTimeConfidence",
+            "HKLM\\System\\CurrentControlSet\\Services\\W32Time\\SecureTimeLimits\\RunTime\\SecureTimeTickCount",
+            "HKLM\\System\\CurrentControlSet\\Services\\W32Time\\SecureTimeLimits\\SecureTimeLow"
+          ],
+          "approximate_unique_values": "35",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "EventData.UtcTime",
+          "data_types": {
+            "datetime": 124
+          },
+          "records_present": 124,
+          "value_occurrences": 124,
+          "nonempty_records": 124,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "2021-03-01 22:53:53.708",
+            "2021-03-02 16:53:43.013",
+            "2021-03-02 16:53:57.842"
+          ],
+          "approximate_unique_values": "20",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Channel",
+          "data_types": {
+            "string": 124
+          },
+          "records_present": 124,
+          "value_occurrences": 124,
+          "nonempty_records": 124,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "Microsoft-Windows-Sysmon/Operational"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Computer",
+          "data_types": {
+            "string": 124
+          },
+          "records_present": 124,
+          "value_occurrences": 124,
+          "nonempty_records": 124,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:71f7fb8e77]",
+            "[REDACTED:0c3bc1c35f]"
+          ],
+          "approximate_unique_values": "2",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "System.Correlation",
+          "data_types": {},
+          "records_present": 124,
+          "value_occurrences": 124,
+          "nonempty_records": 0,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 0.0,
+          "redacted_example_values": [],
+          "approximate_unique_values": "0",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.EventID",
+          "data_types": {
+            "integer": 124
+          },
+          "records_present": 124,
+          "value_occurrences": 124,
+          "nonempty_records": 124,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "13"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.EventRecordID",
+          "data_types": {
+            "integer": 124
+          },
+          "records_present": 124,
+          "value_occurrences": 124,
+          "nonempty_records": 124,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "1695906",
+            "1695905",
+            "1695904"
+          ],
+          "approximate_unique_values": "124",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Execution",
+          "data_types": {},
+          "records_present": 124,
+          "value_occurrences": 124,
+          "nonempty_records": 0,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 0.0,
+          "redacted_example_values": [],
+          "approximate_unique_values": "0",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Execution.@ProcessID",
+          "data_types": {
+            "integer": 124
+          },
+          "records_present": 124,
+          "value_occurrences": 124,
+          "nonempty_records": 124,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "1936",
+            "1764"
+          ],
+          "approximate_unique_values": "2",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "System.Execution.@ThreadID",
+          "data_types": {
+            "integer": 124
+          },
+          "records_present": 124,
+          "value_occurrences": 124,
+          "nonempty_records": 124,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "3184",
+            "3112"
+          ],
+          "approximate_unique_values": "2",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Keywords",
+          "data_types": {
+            "string": 124
+          },
+          "records_present": 124,
+          "value_occurrences": 124,
+          "nonempty_records": 124,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "0x8000000000000000"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Level",
+          "data_types": {
+            "integer": 124
+          },
+          "records_present": 124,
+          "value_occurrences": 124,
+          "nonempty_records": 124,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "4"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Opcode",
+          "data_types": {
+            "integer": 124
+          },
+          "records_present": 124,
+          "value_occurrences": 124,
+          "nonempty_records": 124,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "0"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Provider",
+          "data_types": {},
+          "records_present": 124,
+          "value_occurrences": 124,
+          "nonempty_records": 0,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 0.0,
+          "redacted_example_values": [],
+          "approximate_unique_values": "0",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Provider.@Guid",
+          "data_types": {
+            "guid": 124
+          },
+          "records_present": 124,
+          "value_occurrences": 124,
+          "nonempty_records": 124,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:259563d761]"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "System.Provider.@Name",
+          "data_types": {
+            "string": 124
+          },
+          "records_present": 124,
+          "value_occurrences": 124,
+          "nonempty_records": 124,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "Microsoft-Windows-Sysmon"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Security",
+          "data_types": {},
+          "records_present": 124,
+          "value_occurrences": 124,
+          "nonempty_records": 0,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 0.0,
+          "redacted_example_values": [],
+          "approximate_unique_values": "0",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Security.@UserID",
+          "data_types": {
+            "string": 124
+          },
+          "records_present": 124,
+          "value_occurrences": 124,
+          "nonempty_records": 124,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:593347bdfc]"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "System.Task",
+          "data_types": {
+            "integer": 124
+          },
+          "records_present": 124,
+          "value_occurrences": 124,
+          "nonempty_records": 124,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "13"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.TimeCreated",
+          "data_types": {},
+          "records_present": 124,
+          "value_occurrences": 124,
+          "nonempty_records": 0,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 0.0,
+          "redacted_example_values": [],
+          "approximate_unique_values": "0",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.TimeCreated.@SystemTime",
+          "data_types": {
+            "string": 124
+          },
+          "records_present": 124,
+          "value_occurrences": 124,
+          "nonempty_records": 124,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "2021-03-01T22:53:53.711429300Z",
+            "2021-03-01T22:53:53.711150600Z",
+            "2021-03-01T22:53:53.710779000Z"
+          ],
+          "approximate_unique_values": "124",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Version",
+          "data_types": {
+            "integer": 124
+          },
+          "records_present": 124,
+          "value_occurrences": 124,
+          "nonempty_records": 124,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "2"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        }
+      ]
+    },
+    "17": {
+      "event_count": 118,
+      "provider_distribution": {
+        "Microsoft-Windows-Sysmon": 118
+      },
+      "verified_meaning": "Named Pipe Created",
+      "meaning_verification_status": "已由 Provider 与字段结构验证",
+      "signature_field_coverage": {
+        "EventData.ProcessGuid": 1.0,
+        "EventData.PipeName": 1.0
+      },
+      "fields": [
+        {
+          "field": "EventData.EventType",
+          "data_types": {
+            "string": 118
+          },
+          "records_present": 118,
+          "value_occurrences": 118,
+          "nonempty_records": 118,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "CreatePipe"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "EventData.Image",
+          "data_types": {
+            "string": 118
+          },
+          "records_present": 118,
+          "value_occurrences": 118,
+          "nonempty_records": 118,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:53dadc40bb]",
+            "[REDACTED:675796b271]"
+          ],
+          "approximate_unique_values": "2",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "EventData.PipeName",
+          "data_types": {
+            "string": 118
+          },
+          "records_present": 118,
+          "value_occurrences": 118,
+          "nonempty_records": 118,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:e2a50b7b2d]",
+            "[REDACTED:e59d046c2d]",
+            "[REDACTED:1aaf8b9b18]"
+          ],
+          "approximate_unique_values": "118",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "EventData.ProcessGuid",
+          "data_types": {
+            "guid": 118
+          },
+          "records_present": 118,
+          "value_occurrences": 118,
+          "nonempty_records": 118,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:9df5b228bc]",
+            "[REDACTED:0bd3b3424f]",
+            "[REDACTED:daee16552a]"
+          ],
+          "approximate_unique_values": "118",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "EventData.ProcessId",
+          "data_types": {
+            "integer": 118
+          },
+          "records_present": 118,
+          "value_occurrences": 118,
+          "nonempty_records": 118,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "5784",
+            "7228",
+            "6908"
+          ],
+          "approximate_unique_values": "117",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "EventData.RuleName",
+          "data_types": {
+            "string": 118
+          },
+          "records_present": 118,
+          "value_occurrences": 118,
+          "nonempty_records": 118,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "-"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "EventData.UtcTime",
+          "data_types": {
+            "datetime": 118
+          },
+          "records_present": 118,
+          "value_occurrences": 118,
+          "nonempty_records": 118,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "2021-03-01 22:52:57.270",
+            "2021-03-01 22:53:21.585",
+            "2021-03-01 22:53:22.176"
+          ],
+          "approximate_unique_values": "118",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Channel",
+          "data_types": {
+            "string": 118
+          },
+          "records_present": 118,
+          "value_occurrences": 118,
+          "nonempty_records": 118,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "Microsoft-Windows-Sysmon/Operational"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Computer",
+          "data_types": {
+            "string": 118
+          },
+          "records_present": 118,
+          "value_occurrences": 118,
+          "nonempty_records": 118,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:71f7fb8e77]",
+            "[REDACTED:0c3bc1c35f]"
+          ],
+          "approximate_unique_values": "2",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "System.Correlation",
+          "data_types": {},
+          "records_present": 118,
+          "value_occurrences": 118,
+          "nonempty_records": 0,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 0.0,
+          "redacted_example_values": [],
+          "approximate_unique_values": "0",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.EventID",
+          "data_types": {
+            "integer": 118
+          },
+          "records_present": 118,
+          "value_occurrences": 118,
+          "nonempty_records": 118,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "17"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.EventRecordID",
+          "data_types": {
+            "integer": 118
+          },
+          "records_present": 118,
+          "value_occurrences": 118,
+          "nonempty_records": 118,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "1695098",
+            "1695467",
+            "1695490"
+          ],
+          "approximate_unique_values": "118",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Execution",
+          "data_types": {},
+          "records_present": 118,
+          "value_occurrences": 118,
+          "nonempty_records": 0,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 0.0,
+          "redacted_example_values": [],
+          "approximate_unique_values": "0",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Execution.@ProcessID",
+          "data_types": {
+            "integer": 118
+          },
+          "records_present": 118,
+          "value_occurrences": 118,
+          "nonempty_records": 118,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "1936",
+            "1764"
+          ],
+          "approximate_unique_values": "2",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "System.Execution.@ThreadID",
+          "data_types": {
+            "integer": 118
+          },
+          "records_present": 118,
+          "value_occurrences": 118,
+          "nonempty_records": 118,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "3184",
+            "3112"
+          ],
+          "approximate_unique_values": "2",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Keywords",
+          "data_types": {
+            "string": 118
+          },
+          "records_present": 118,
+          "value_occurrences": 118,
+          "nonempty_records": 118,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "0x8000000000000000"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Level",
+          "data_types": {
+            "integer": 118
+          },
+          "records_present": 118,
+          "value_occurrences": 118,
+          "nonempty_records": 118,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "4"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Opcode",
+          "data_types": {
+            "integer": 118
+          },
+          "records_present": 118,
+          "value_occurrences": 118,
+          "nonempty_records": 118,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "0"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Provider",
+          "data_types": {},
+          "records_present": 118,
+          "value_occurrences": 118,
+          "nonempty_records": 0,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 0.0,
+          "redacted_example_values": [],
+          "approximate_unique_values": "0",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Provider.@Guid",
+          "data_types": {
+            "guid": 118
+          },
+          "records_present": 118,
+          "value_occurrences": 118,
+          "nonempty_records": 118,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:259563d761]"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "System.Provider.@Name",
+          "data_types": {
+            "string": 118
+          },
+          "records_present": 118,
+          "value_occurrences": 118,
+          "nonempty_records": 118,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "Microsoft-Windows-Sysmon"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Security",
+          "data_types": {},
+          "records_present": 118,
+          "value_occurrences": 118,
+          "nonempty_records": 0,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 0.0,
+          "redacted_example_values": [],
+          "approximate_unique_values": "0",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Security.@UserID",
+          "data_types": {
+            "string": 118
+          },
+          "records_present": 118,
+          "value_occurrences": 118,
+          "nonempty_records": 118,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:593347bdfc]"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "System.Task",
+          "data_types": {
+            "integer": 118
+          },
+          "records_present": 118,
+          "value_occurrences": 118,
+          "nonempty_records": 118,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "17"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.TimeCreated",
+          "data_types": {},
+          "records_present": 118,
+          "value_occurrences": 118,
+          "nonempty_records": 0,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 0.0,
+          "redacted_example_values": [],
+          "approximate_unique_values": "0",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.TimeCreated.@SystemTime",
+          "data_types": {
+            "string": 118
+          },
+          "records_present": 118,
+          "value_occurrences": 118,
+          "nonempty_records": 118,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "2021-03-01T22:52:57.285363200Z",
+            "2021-03-01T22:53:21.585645200Z",
+            "2021-03-01T22:53:22.185464800Z"
+          ],
+          "approximate_unique_values": "118",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Version",
+          "data_types": {
+            "integer": 118
+          },
+          "records_present": 118,
+          "value_occurrences": 118,
+          "nonempty_records": 118,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "1"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        }
+      ]
+    },
+    "22": {
+      "event_count": 49,
+      "provider_distribution": {
+        "Microsoft-Windows-Sysmon": 49
+      },
+      "verified_meaning": "DNS Query",
+      "meaning_verification_status": "已由 Provider 与字段结构验证",
+      "signature_field_coverage": {
+        "EventData.ProcessGuid": 1.0,
+        "EventData.QueryName": 1.0,
+        "EventData.QueryStatus": 1.0
+      },
+      "fields": [
+        {
+          "field": "EventData.Image",
+          "data_types": {
+            "string": 49
+          },
+          "records_present": 49,
+          "value_occurrences": 49,
+          "nonempty_records": 49,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:4eda24bcfa]",
+            "[REDACTED:53dadc40bb]",
+            "[REDACTED:0051c315dd]"
+          ],
+          "approximate_unique_values": "4",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "EventData.ProcessGuid",
+          "data_types": {
+            "guid": 49
+          },
+          "records_present": 49,
+          "value_occurrences": 49,
+          "nonempty_records": 49,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:df306f3564]",
+            "[REDACTED:b03cba4129]",
+            "[REDACTED:01b197c5bf]"
+          ],
+          "approximate_unique_values": "10",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "EventData.ProcessId",
+          "data_types": {
+            "integer": 49
+          },
+          "records_present": 49,
+          "value_occurrences": 49,
+          "nonempty_records": 49,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "7228",
+            "6264",
+            "7076"
+          ],
+          "approximate_unique_values": "24",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "EventData.QueryName",
+          "data_types": {
+            "string": 49
+          },
+          "records_present": 49,
+          "value_occurrences": 49,
+          "nonempty_records": 49,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:1f6baa4a35]",
+            "[REDACTED:6125d14467]",
+            "[REDACTED:b92a46b3a7]"
+          ],
+          "approximate_unique_values": "10",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "EventData.QueryResults",
+          "data_types": {
+            "string": 49
+          },
+          "records_present": 49,
+          "value_occurrences": 49,
+          "nonempty_records": 49,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:658e161bf2]",
+            "[REDACTED:d1e795a424]",
+            "[REDACTED:5cb8e5583d]"
+          ],
+          "approximate_unique_values": "13",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "EventData.QueryStatus",
+          "data_types": {
+            "integer": 49
+          },
+          "records_present": 49,
+          "value_occurrences": 49,
+          "nonempty_records": 49,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:5feceb66ff]"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "EventData.RuleName",
+          "data_types": {
+            "string": 49
+          },
+          "records_present": 49,
+          "value_occurrences": 49,
+          "nonempty_records": 49,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "-"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "EventData.UtcTime",
+          "data_types": {
+            "datetime": 49
+          },
+          "records_present": 49,
+          "value_occurrences": 49,
+          "nonempty_records": 49,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "2021-03-01 22:53:15.151",
+            "2021-03-01 22:53:21.275",
+            "2021-03-01 22:53:26.942"
+          ],
+          "approximate_unique_values": "49",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Channel",
+          "data_types": {
+            "string": 49
+          },
+          "records_present": 49,
+          "value_occurrences": 49,
+          "nonempty_records": 49,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "Microsoft-Windows-Sysmon/Operational"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Computer",
+          "data_types": {
+            "string": 49
+          },
+          "records_present": 49,
+          "value_occurrences": 49,
+          "nonempty_records": 49,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:71f7fb8e77]",
+            "[REDACTED:0c3bc1c35f]"
+          ],
+          "approximate_unique_values": "2",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "System.Correlation",
+          "data_types": {},
+          "records_present": 49,
+          "value_occurrences": 49,
+          "nonempty_records": 0,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 0.0,
+          "redacted_example_values": [],
+          "approximate_unique_values": "0",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.EventID",
+          "data_types": {
+            "integer": 49
+          },
+          "records_present": 49,
+          "value_occurrences": 49,
+          "nonempty_records": 49,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "22"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.EventRecordID",
+          "data_types": {
+            "integer": 49
+          },
+          "records_present": 49,
+          "value_occurrences": 49,
+          "nonempty_records": 49,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "1695502",
+            "1695541",
+            "1695610"
+          ],
+          "approximate_unique_values": "49",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Execution",
+          "data_types": {},
+          "records_present": 49,
+          "value_occurrences": 49,
+          "nonempty_records": 0,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 0.0,
+          "redacted_example_values": [],
+          "approximate_unique_values": "0",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Execution.@ProcessID",
+          "data_types": {
+            "integer": 49
+          },
+          "records_present": 49,
+          "value_occurrences": 49,
+          "nonempty_records": 49,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "1936",
+            "1764"
+          ],
+          "approximate_unique_values": "2",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "System.Execution.@ThreadID",
+          "data_types": {
+            "integer": 49
+          },
+          "records_present": 49,
+          "value_occurrences": 49,
+          "nonempty_records": 49,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "3212",
+            "3136"
+          ],
+          "approximate_unique_values": "2",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Keywords",
+          "data_types": {
+            "string": 49
+          },
+          "records_present": 49,
+          "value_occurrences": 49,
+          "nonempty_records": 49,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "0x8000000000000000"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Level",
+          "data_types": {
+            "integer": 49
+          },
+          "records_present": 49,
+          "value_occurrences": 49,
+          "nonempty_records": 49,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "4"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Opcode",
+          "data_types": {
+            "integer": 49
+          },
+          "records_present": 49,
+          "value_occurrences": 49,
+          "nonempty_records": 49,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "0"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Provider",
+          "data_types": {},
+          "records_present": 49,
+          "value_occurrences": 49,
+          "nonempty_records": 0,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 0.0,
+          "redacted_example_values": [],
+          "approximate_unique_values": "0",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Provider.@Guid",
+          "data_types": {
+            "guid": 49
+          },
+          "records_present": 49,
+          "value_occurrences": 49,
+          "nonempty_records": 49,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:259563d761]"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "System.Provider.@Name",
+          "data_types": {
+            "string": 49
+          },
+          "records_present": 49,
+          "value_occurrences": 49,
+          "nonempty_records": 49,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "Microsoft-Windows-Sysmon"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Security",
+          "data_types": {},
+          "records_present": 49,
+          "value_occurrences": 49,
+          "nonempty_records": 0,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 0.0,
+          "redacted_example_values": [],
+          "approximate_unique_values": "0",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Security.@UserID",
+          "data_types": {
+            "string": 49
+          },
+          "records_present": 49,
+          "value_occurrences": 49,
+          "nonempty_records": 49,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:593347bdfc]"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "System.Task",
+          "data_types": {
+            "integer": 49
+          },
+          "records_present": 49,
+          "value_occurrences": 49,
+          "nonempty_records": 49,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "22"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.TimeCreated",
+          "data_types": {},
+          "records_present": 49,
+          "value_occurrences": 49,
+          "nonempty_records": 0,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 0.0,
+          "redacted_example_values": [],
+          "approximate_unique_values": "0",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.TimeCreated.@SystemTime",
+          "data_types": {
+            "string": 49
+          },
+          "records_present": 49,
+          "value_occurrences": 49,
+          "nonempty_records": 49,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "2021-03-01T22:53:23.802012100Z",
+            "2021-03-01T22:53:30.100393600Z",
+            "2021-03-01T22:53:35.552430800Z"
+          ],
+          "approximate_unique_values": "49",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Version",
+          "data_types": {
+            "integer": 49
+          },
+          "records_present": 49,
+          "value_occurrences": 49,
+          "nonempty_records": 49,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "5"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        }
+      ]
+    },
+    "23": {
+      "event_count": 3846,
+      "provider_distribution": {
+        "Microsoft-Windows-Sysmon": 3846
+      },
+      "verified_meaning": "File Delete Archived",
+      "meaning_verification_status": "已由 Provider 与字段结构验证",
+      "signature_field_coverage": {
+        "EventData.ProcessGuid": 1.0,
+        "EventData.TargetFilename": 1.0,
+        "EventData.Archived": 1.0
+      },
+      "fields": [
+        {
+          "field": "EventData.Archived",
+          "data_types": {
+            "boolean": 3846
+          },
+          "records_present": 3846,
+          "value_occurrences": 3846,
+          "nonempty_records": 3846,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "true"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "EventData.Hashes",
+          "data_types": {
+            "string": 3846
+          },
+          "records_present": 3846,
+          "value_occurrences": 3846,
+          "nonempty_records": 3846,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:b03324f004]",
+            "[REDACTED:ad5f6ee501]",
+            "[REDACTED:921bac159c]"
+          ],
+          "approximate_unique_values": "3334",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "EventData.Image",
+          "data_types": {
+            "string": 3846
+          },
+          "records_present": 3846,
+          "value_occurrences": 3846,
+          "nonempty_records": 3846,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:fae11edd28]",
+            "[REDACTED:61ed4f85c9]",
+            "[REDACTED:fccc51e180]"
+          ],
+          "approximate_unique_values": "11",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "EventData.IsExecutable",
+          "data_types": {
+            "boolean": 3846
+          },
+          "records_present": 3846,
+          "value_occurrences": 3846,
+          "nonempty_records": 3846,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "false",
+            "true"
+          ],
+          "approximate_unique_values": "2",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "EventData.ProcessGuid",
+          "data_types": {
+            "guid": 3846
+          },
+          "records_present": 3846,
+          "value_occurrences": 3846,
+          "nonempty_records": 3846,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:2b2ee29a59]",
+            "[REDACTED:bb376a034f]",
+            "[REDACTED:78f3ec8f59]"
+          ],
+          "approximate_unique_values": "151",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "EventData.ProcessId",
+          "data_types": {
+            "integer": 3846
+          },
+          "records_present": 3846,
+          "value_occurrences": 3846,
+          "nonempty_records": 3846,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "4328",
+            "1152",
+            "3144"
+          ],
+          "approximate_unique_values": "149",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "EventData.RuleName",
+          "data_types": {
+            "string": 3846
+          },
+          "records_present": 3846,
+          "value_occurrences": 3846,
+          "nonempty_records": 3846,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "-"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "EventData.TargetFilename",
+          "data_types": {
+            "string": 3846
+          },
+          "records_present": 3846,
+          "value_occurrences": 3846,
+          "nonempty_records": 3846,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:de551d51d6]",
+            "[REDACTED:5a7a037cfa]",
+            "[REDACTED:33c8cf8f35]"
+          ],
+          "approximate_unique_values": "322",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "EventData.User",
+          "data_types": {
+            "string": 3846
+          },
+          "records_present": 3846,
+          "value_occurrences": 3846,
+          "nonempty_records": 3846,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:08c7070d6a]",
+            "[REDACTED:7d26751aae]",
+            "[REDACTED:6537399ab5]"
+          ],
+          "approximate_unique_values": "3",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "EventData.UtcTime",
+          "data_types": {
+            "datetime": 3846
+          },
+          "records_present": 3846,
+          "value_occurrences": 3846,
+          "nonempty_records": 3846,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "2021-03-01 22:52:47.379",
+            "2021-03-01 22:52:48.952",
+            "2021-03-01 22:52:48.444"
+          ],
+          "approximate_unique_values": "3468",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Channel",
+          "data_types": {
+            "string": 3846
+          },
+          "records_present": 3846,
+          "value_occurrences": 3846,
+          "nonempty_records": 3846,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "Microsoft-Windows-Sysmon/Operational"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Computer",
+          "data_types": {
+            "string": 3846
+          },
+          "records_present": 3846,
+          "value_occurrences": 3846,
+          "nonempty_records": 3846,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:71f7fb8e77]",
+            "[REDACTED:0c3bc1c35f]",
+            "[REDACTED:79936e6ae4]"
+          ],
+          "approximate_unique_values": "3",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "System.Correlation",
+          "data_types": {},
+          "records_present": 3846,
+          "value_occurrences": 3846,
+          "nonempty_records": 0,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 0.0,
+          "redacted_example_values": [],
+          "approximate_unique_values": "0",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.EventID",
+          "data_types": {
+            "integer": 3846
+          },
+          "records_present": 3846,
+          "value_occurrences": 3846,
+          "nonempty_records": 3846,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "23"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": true,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.EventRecordID",
+          "data_types": {
+            "integer": 3846
+          },
+          "records_present": 3846,
+          "value_occurrences": 3846,
+          "nonempty_records": 3846,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "1694339",
+            "1694341",
+            "1694340"
+          ],
+          "approximate_unique_values": "3846",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Execution",
+          "data_types": {},
+          "records_present": 3846,
+          "value_occurrences": 3846,
+          "nonempty_records": 0,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 0.0,
+          "redacted_example_values": [],
+          "approximate_unique_values": "0",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Execution.@ProcessID",
+          "data_types": {
+            "integer": 3846
+          },
+          "records_present": 3846,
+          "value_occurrences": 3846,
+          "nonempty_records": 3846,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "1936",
+            "1764",
+            "92"
+          ],
+          "approximate_unique_values": "3",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "System.Execution.@ThreadID",
+          "data_types": {
+            "integer": 3846
+          },
+          "records_present": 3846,
+          "value_occurrences": 3846,
+          "nonempty_records": 3846,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "3184",
+            "3112",
+            "2284"
+          ],
+          "approximate_unique_values": "3",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Keywords",
+          "data_types": {
+            "string": 3846
+          },
+          "records_present": 3846,
+          "value_occurrences": 3846,
+          "nonempty_records": 3846,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "0x8000000000000000"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Level",
+          "data_types": {
+            "integer": 3846
+          },
+          "records_present": 3846,
+          "value_occurrences": 3846,
+          "nonempty_records": 3846,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "4"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Opcode",
+          "data_types": {
+            "integer": 3846
+          },
+          "records_present": 3846,
+          "value_occurrences": 3846,
+          "nonempty_records": 3846,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "0"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Provider",
+          "data_types": {},
+          "records_present": 3846,
+          "value_occurrences": 3846,
+          "nonempty_records": 0,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 0.0,
+          "redacted_example_values": [],
+          "approximate_unique_values": "0",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Provider.@Guid",
+          "data_types": {
+            "guid": 3846
+          },
+          "records_present": 3846,
+          "value_occurrences": 3846,
+          "nonempty_records": 3846,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:259563d761]"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "System.Provider.@Name",
+          "data_types": {
+            "string": 3846
+          },
+          "records_present": 3846,
+          "value_occurrences": 3846,
+          "nonempty_records": 3846,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "Microsoft-Windows-Sysmon"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Security",
+          "data_types": {},
+          "records_present": 3846,
+          "value_occurrences": 3846,
+          "nonempty_records": 0,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 0.0,
+          "redacted_example_values": [],
+          "approximate_unique_values": "0",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Security.@UserID",
+          "data_types": {
+            "string": 3846
+          },
+          "records_present": 3846,
+          "value_occurrences": 3846,
+          "nonempty_records": 3846,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "[REDACTED:593347bdfc]"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": true
+        },
+        {
+          "field": "System.Task",
+          "data_types": {
+            "integer": 3846
+          },
+          "records_present": 3846,
+          "value_occurrences": 3846,
+          "nonempty_records": 3846,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "23"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.TimeCreated",
+          "data_types": {},
+          "records_present": 3846,
+          "value_occurrences": 3846,
+          "nonempty_records": 0,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 0.0,
+          "redacted_example_values": [],
+          "approximate_unique_values": "0",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.TimeCreated.@SystemTime",
+          "data_types": {
+            "string": 3846
+          },
+          "records_present": 3846,
+          "value_occurrences": 3846,
+          "nonempty_records": 3846,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "2021-03-01T22:52:47.382490200Z",
+            "2021-03-01T22:52:48.957594900Z",
+            "2021-03-01T22:52:48.445000700Z"
+          ],
+          "approximate_unique_values": "3846",
+          "suitable_for_standardization": true,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        },
+        {
+          "field": "System.Version",
+          "data_types": {
+            "integer": 3846
+          },
+          "records_present": 3846,
+          "value_occurrences": 3846,
+          "nonempty_records": 3846,
+          "coverage_ratio": 1.0,
+          "nonempty_ratio": 1.0,
+          "redacted_example_values": [
+            "5"
+          ],
+          "approximate_unique_values": "1",
+          "suitable_for_standardization": false,
+          "suitable_for_detection": false,
+          "may_contain_sensitive_information": false
+        }
+      ]
+    }
+  },
+  "source_file": "D:\\Codex\\SecCopilot\\third_party\\attack_data\\datasets\\attack_techniques\\T1059.001\\atomic_red_team\\windows-sysmon.log",
+  "analysis_notes": [
+    "field coverage denominator is the corresponding Event ID count",
+    "unique counts use bounded hashes and are approximate",
+    "samples are redacted"
+  ]
+}
